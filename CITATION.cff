@@ -5,11 +5,19 @@ authors:
   - family-names: Vejendla
     given-names: Rakesh Ranjan
 version: 1.0.0
+doi: 10.5281/zenodo.25164614
 date-released: 2026-12-13
 license: MIT
 repository-code: "https://github.com/rakeshvicky7/voron-diagnostic-assistant"
 url: "https://voron-diagnostic-assistant.onrender.com"
 type: software
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25164613
+    description: "All versions (concept DOI)"
+  - type: doi
+    value: 10.5281/zenodo.25164614
+    description: "Version 1.0.0, submitted with the thesis"
 keywords:
   - fault diagnosis
   - large language models
