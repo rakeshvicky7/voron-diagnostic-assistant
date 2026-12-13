@@ -69,5 +69,7 @@ for cid in sorted(L, key=lambda c: (c[0], int(re.sub(r"\D", "", c) or 0))):
     if cid in mis: item["misleading"] = {"text": mis[cid].get("check", ""), "target": mis[cid].get("target", "")}
     out.append(item)
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
-open(OUT, "w", encoding="utf-8").write("window.REPLAY_DATA=" + json.dumps({"parts": names, "modes": mname, "mode_part": m2p, "cases": out}, ensure_ascii=False, separators=(",", ":")) + ";\n")
+js = "window.REPLAY_DATA=" + json.dumps({"parts": names, "modes": mname, "mode_part": m2p, "cases": out}, ensure_ascii=False, separators=(",", ":")) + ";\n"
+open(OUT, "w", encoding="utf-8").write(js)   # GitHub Pages copy
+open(os.path.join(os.path.dirname(H), "src", "assistant_v2", "static", "app", "replay_data.js"), "w", encoding="utf-8").write(js)   # copy served by the assistant at /results
 print(len(out), "cases ->", OUT, os.path.getsize(OUT) // 1024, "KB")

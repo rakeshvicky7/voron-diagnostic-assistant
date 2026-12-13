@@ -62,12 +62,8 @@ Render's free server is too small to run the model itself, so the online version
 - In the online app the language model re-ranks the suspects of the symptom graph (the assistant's own mode). This is not one of the configurations measured in the thesis; the thesis numbers for Gemini 3.5 Flash Lite (46 of 101 exact first) come from the single-call runs in `thesis/results/gemini_lite/`.
 - If the free quota runs out, the assistant falls back to the symptom graph answer.
 
-## Testbench page (online)
-`https://YOUR-SERVICE.onrender.com/testbench` (also in the top bar). Type any description and compare:
-- **Analyse: symptom graph only**: symptoms found, ranked parts, and the "why" table (prior x P of each symptom).
-- **Analyse: with language model**: the same, plus the language model's top 3 and the combined ranking. Works only after the Groq setup above; otherwise the button is greyed out.
-
-The online version has no test sets (part 2 is hidden, `TESTBENCH_SETS=0` in the Dockerfile) and no meaning matching (that needs a local Ollama). On your laptop all parts stay available.
+## Thesis results page (online)
+`https://YOUR-SERVICE.onrender.com/results` (also in the top bar; the old `/testbench` address redirects here). It shows every case of the thesis with the stored answer of every configuration and the three stages of Qwen3.5 27B. Nothing is computed live; the data file is `src/assistant_v2/static/app/replay_data.js`, rebuilt with `python thesis/build_replay.py`. The same page is also published at https://rakeshvicky7.github.io/voron-diagnostic-assistant/.
 
 ## Make it load faster
 - **Compression (built in):** the server sends the 3D model compressed (23 MB -> about 7 MB) and the browser keeps it for a week, so a second visit loads the 3D view from the browser's own cache.

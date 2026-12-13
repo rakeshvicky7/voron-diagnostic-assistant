@@ -14,7 +14,7 @@ LOGS = E.A / "eval" / "assistant_v2_sessions"
 SESS, LOCK = {}, threading.Lock()
 FMEA = {}
 MEMORY = None
-PAGES = {"/testbench": "testbench.html", "/": "home.html", "/assembly": "assembly.html", "/repair": "repair.html", "/twin": "twin.html", "/classic": "index.html"}
+PAGES = {"/results": "results.html", "/": "home.html", "/assembly": "assembly.html", "/repair": "repair.html", "/twin": "twin.html", "/classic": "index.html"}
 
 SHOW_LABEL = {"when": "When", "stop_type": "How it stops", "temp_behaviour": "Temperature", "which_temp": "Which temperature", "fan_state": "Hotend fan spins", "part_fan_state": "Part fan spins",
               "flow_state": "Plastic flow", "motor_behaviour": "Extruder motor", "shift_axis": "Shift direction", "noise": "Noise", "move_by_hand": "Moved by hand", "z_home": "Z homing",
@@ -123,17 +123,8 @@ class H(BaseHTTPRequestHandler):
             rel = self.path.split("?")[0][8:]; f = (HERE / "static" / "vendor" / rel).resolve()
             if ".." in rel or not str(f).startswith(str((HERE / "static" / "vendor").resolve())) or not f.is_file(): return self._send(404, b"not found", "text/plain")
             return self._static(f, "text/javascript; charset=utf-8", "public, max-age=604800")   # three.js never changes: browser keeps it a week
-        if path0 == "/api/tb/cases":           # testbench: all test cases + part names
-            from assistant_v2 import testbench as TB
-            from fmea.engine import PARTS
-            from config import EMBED_STUB
-            # TESTBENCH_SETS=0 (online version): only part 1 (free descriptions); the test sets are not offered
-            sets = os.environ.get("TESTBENCH_SETS", "1") == "1"
-            llm = (not E.STUB) and os.environ.get("FMEA_G", "1") == "1" and ollama_up()
-            sem = (not EMBED_STUB) and os.environ.get("PROVIDER", "").lower() != "openai" and _ollama_up()   # embeddings need a local Ollama
-            return self._json({"cases": list(TB.cases().values()) if sets else [], "names": {p: PART_NAME(p) for p in PARTS},
-                               "sets": sets, "llm": llm, "sem": sem,
-                               "model": (E.LLM_MODEL + (" (cloud)" if os.environ.get("PROVIDER", "").lower() == "openai" else " (Ollama)")) if llm else ""})
+        if path0 in ("/testbench", "/thesis"):     # old testbench address and a short alias lead to the thesis results page
+            self.send_response(301); self.send_header("Location", "/results"); self.send_header("Content-Length", "0"); self.end_headers(); return
         if self.path == "/api/info":
             up = (not E.STUB) and ollama_up()
             return self._json({"model": "offline demo (rules only)" if E.STUB else E.LLM_MODEL + (" (cloud)" if os.environ.get("PROVIDER", "").lower() == "openai" else ""), "ollama": up, "learn": os.environ.get("FMEA_NO_LEARN") != "1",
@@ -184,13 +175,6 @@ class H(BaseHTTPRequestHandler):
                 with LOCK: r = E.explain(case)
                 r["secs"] = round(time.time() - t, 1); case["log"].append({"time": time.strftime("%H:%M:%S"), "user": None, "reply_type": "explain", "secs": r["secs"]})
                 save(case); return self._json(r)
-            if self.path in ("/api/tb/analyze", "/api/tb/case"):     # testbench: symptom graph with / without the language model
-                from assistant_v2 import testbench as TB
-                ok = (not E.STUB) and os.environ.get("FMEA_G", "1") == "1" and ollama_up()
-                if self.path == "/api/tb/case" and os.environ.get("TESTBENCH_SETS", "1") != "1": return self._json({"error": "test sets are not available in this version"})
-                if self.path == "/api/tb/analyze":
-                    return self._json(TB.analyze(d.get("text", ""), bool(d.get("llm")), d.get("case"), True, ok, bool(d.get("sem"))))
-                return self._json(TB.run_case(d["id"], d.get("llm", "none"), ok, bool(d.get("sem"))))
             if self.path == "/api/fmea":            # the final assistant: symptom graph + case memory + arm G reading
                 from fmea.engine import Session, S as SYM, check_input, boost_from_ranking
                 from fmea import cases as CB

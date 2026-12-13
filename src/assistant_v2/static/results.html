@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Thesis results: every case, every configuration</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/app/ui.css">
+<style>
+main{max-width:1320px;margin:0 auto;padding:24px 20px 60px}
+h1{font-size:24px}.lead{margin:6px 0 0;max-width:900px}
+.lead a,.det a{color:var(--acc);text-decoration:underline}
+.wrap{display:grid;grid-template-columns:340px 1fr;gap:18px;margin-top:18px}@media(max-width:920px){.wrap{grid-template-columns:1fr}}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;box-shadow:var(--shadow)}
+.box+.box{margin-top:16px}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.filters select,.filters input{width:100%;padding:7px 9px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:14px;background:#fff}
+#list{max-height:62vh;overflow:auto;border-top:1px solid var(--line)}
+.item{padding:9px 6px;border-bottom:1px solid var(--line);cursor:pointer;font-size:13.5px}.item:hover{background:#fbf7f4}.item.sel{background:var(--acc-soft)}
+.item b{font-family:ui-monospace,Consolas,monospace}
+.tag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:10px;margin-left:4px;background:#f0f0ec;color:var(--mut)}
+.tag.hit{background:#e3f4ea;color:var(--ok)}.tag.miss{background:#fde8e6;color:var(--bad)}
+.det h2{font-size:19px;margin-bottom:8px}.det h3{font-size:15px;margin:18px 0 6px;color:var(--acc)}
+.report{background:var(--bg);border-left:3px solid var(--acc);padding:9px 12px;border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--mut);font-weight:600;background:#fafaf8}
+.p{display:inline-block;padding:1px 8px;border-radius:6px;margin:1px 3px 1px 0;background:#f0f0ec}.p.ex{background:#e3f4ea;color:var(--ok);font-weight:600}.p.ac{background:#fdf2dc;color:var(--warn)}
+#summary td:nth-child(2),#summary td:nth-child(3){text-align:right;font-variant-numeric:tabular-nums}
+details{margin-top:8px}summary{cursor:pointer;color:var(--acc);font-weight:600}
+.note{font-size:12.5px;color:var(--mut);margin-top:8px}
+</style></head><body>
+<header id="top"></header>
+<main>
+  <h1>Thesis results: every case, every configuration</h1>
+  <p class="mut lead">The stored answers of all configurations evaluated in the M.Sc. thesis <i>Can AI Diagnose a Machine from Its Design Documentation?</i>, for each of the 144 fault cases. Nothing on this page is computed live. Code, data and the script that recomputes every number: <a href="https://github.com/rakeshvicky7/voron-diagnostic-assistant" target="_blank" rel="noopener">repository</a> (<a href="https://doi.org/10.5281/zenodo.25164614" target="_blank" rel="noopener">archived version</a>).</p>
+  <div class="wrap">
+    <div>
+      <section class="box">
+        <div class="filters">
+          <select id="fset"><option value="">All sets (144)</option><option value="dev">Development (43)</option><option value="held">Held-out (101)</option><option value="test_H">Final batch test_H (32)</option></select>
+          <select id="fkind"><option value="">Real and constructed</option><option value="real">Real only</option><option value="constructed">Constructed only</option></select>
+          <select id="fm7"><option value="">Any outcome</option><option value="hit">Three-step Qwen3.5 27B: exact first</option><option value="miss">Three-step Qwen3.5 27B: missed</option></select>
+          <input id="q" placeholder="Search id, part or words">
+        </div>
+        <div class="mut small" id="count"></div>
+        <div id="list"></div>
+      </section>
+      <section class="box">
+        <h2 style="font-size:16px">Exact part first, current selection</h2>
+        <table id="summary"></table>
+        <p class="note">Counted over the cases in the list on which the configuration was run.</p>
+      </section>
+    </div>
+    <section class="box det" id="detail"><p class="mut">Loading…</p></section>
+  </div>
+</main>
+<script src="/app/replay_data.js"></script>
+<script type="module">
+import { topbar } from '/app/common.js';
+topbar('results');
+const D = window.REPLAY_DATA; let cur = null;
+const $ = id => document.getElementById(id);
+const esc = x => String(x ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const N = p => D.parts[p] || p;
+const chip = (p, c) => `<span class="p ${p === c.primary ? 'ex' : (c.accepted.includes(p) ? 'ac' : '')}" title="${esc(p)}">${esc(N(p))}</span>`;
+const first = (c, name) => { const x = c.configs.find(k => k[0] === name); return x ? x[1][0] : undefined; };
+const M7 = 'M7 Qwen3.5 27B, three steps';
+function filtered() {
+  const s = $('fset').value, k = $('fkind').value, m = $('fm7').value, q = $('q').value.toLowerCase();
+  return D.cases.filter(c => {
+    const dev = c.set === 'practice' || c.set === 'test_A';
+    if (s === 'dev' && !dev) return false; if (s === 'held' && dev) return false; if (s === 'test_H' && c.set !== 'test_H') return false;
+    if (k && c.kind !== k) return false;
+    const f = first(c, M7);
+    if (m === 'hit' && f !== c.primary) return false; if (m === 'miss' && (f === undefined || f === c.primary)) return false;
+    if (q && !(c.id.toLowerCase().includes(q) || c.report.toLowerCase().includes(q) || c.primary.includes(q) || N(c.primary).toLowerCase().includes(q))) return false;
+    return true; });
+}
+function render() {
+  const L = filtered(); $('count').textContent = L.length + ' cases';
+  $('list').innerHTML = L.map(c => { const f = first(c, M7);
+    const t = f === undefined ? '' : (f === c.primary ? '<span class="tag hit">M7 hit</span>' : '<span class="tag miss">M7 miss</span>');
+    return `<div class="item ${cur === c.id ? 'sel' : ''}" data-id="${c.id}"><b>${c.id}</b><span class="tag">${c.set}</span><span class="tag">${c.kind}</span>${t}<br>${esc(c.report.slice(0, 110))}${c.report.length > 110 ? '…' : ''}</div>`; }).join('');
+  $('list').querySelectorAll('.item').forEach(e => e.onclick = () => show(e.dataset.id));
+  const names = [...new Set(D.cases.flatMap(c => c.configs.map(k => k[0])))];
+  $('summary').innerHTML = '<tr><th>Configuration</th><th>Exact first</th><th>Cases</th></tr>' + names.map(n => { let h = 0, t = 0;
+    L.forEach(c => { const f = first(c, n); if (f !== undefined) { t++; if (f === c.primary) h++; } });
+    return t ? `<tr><td>${esc(n)}</td><td>${h}</td><td>${t}</td></tr>` : ''; }).join('');
+}
+function show(id) {
+  cur = id; const c = D.cases.find(x => x.id === id);
+  const src = c.source && String(c.source).startsWith('http') ? `<a href="${esc(c.source)}" target="_blank" rel="noopener">source thread</a>` : (c.source ? 'Grounding: ' + esc(c.source) : '');
+  let h = `<h2>${c.id} <span class="tag">${c.set}</span><span class="tag">${c.kind}</span></h2>
+    <div class="report">${esc(c.report)}</div>
+    <p><b>Label:</b> ${chip(c.primary, c)} ${c.accepted.length ? ' accepted alternatives: ' + c.accepted.map(p => chip(p, c)).join('') : ''}<br>
+    <span class="mut small">${c.cause ? 'Recorded cause: ' + esc(c.cause) + '. ' : ''}${c.evidence ? 'Evidence: ' + esc(c.evidence) + '. ' : ''}${src}</span></p>
+    <p class="note"><span class="p ex">exact part</span> <span class="p ac">accepted alternative</span> <span class="p">other</span></p>`;
+  if (Object.keys(c.study1).length) h += '<h3>Study 1 (Qwen2.5 7B, first three candidates)</h3><table><tr><th>Configuration</th><th>Answer</th></tr>' +
+    Object.entries(c.study1).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${v.length ? v.map(p => chip(p, c)).join('') : '<span class="mut">no valid part</span>'}</td></tr>`).join('') + '</table>';
+  if (c.configs.length) h += '<h3>From the initial report and with added evidence (first three parts)</h3><table><tr><th>Configuration</th><th>Answer</th></tr>' +
+    c.configs.map(([k, v]) => `<tr><td>${esc(k)}</td><td>${v.map(p => chip(p, c)).join('')}</td></tr>`).join('') + '</table>';
+  if (c.m7) { const m = c.m7, mn = x => `${esc(D.modes[x] || x)} <span class="mut">(${esc(N(D.mode_part[x] || ''))})</span>`;
+    h += `<h3>Three-step Qwen3.5 27B: what happened at each stage</h3>
+      <p><b>1 Analyse.</b> Observations: ${m.observations.map(o => '“' + esc(o) + '”').join('; ')}</p>
+      <p>Candidates: ${m.candidates.map(x => mn(x[0])).join('; ')}</p>${m.question ? `<p class="mut small">Question it would ask: ${esc(m.question)}</p>` : ''}
+      <p><b>2 Check.</b> ${m.scores.map(x => `${esc(D.modes[x[0]] || x[0])}: ${x[1]}`).join('; ')}<br>Ranking: ${m.ranking.map(mn).join(' → ')}</p>
+      <p><b>3 Self-critique.</b> ${m.critique && m.critique !== 'none' ? esc(m.critique) : 'No change requested.'}<br>${m.revised && m.revised.length ? 'Revised ranking: ' + m.revised.map(mn).join(' → ') : ''}</p>`; }
+  if (c.detailed) h += `<details><summary>Detailed report (owner's later observations)</summary><p>${esc(c.detailed)}</p></details>`;
+  if (c.check) h += `<details><summary>Targeted check (written with knowledge of the cause)</summary><p>${esc(c.check)}</p></details>`;
+  if (c.misleading) h += `<details><summary>Misleading check (control, points to ${esc(N(c.misleading.target))})</summary><p>${esc(c.misleading.text)}</p></details>`;
+  $('detail').innerHTML = h; render();
+}
+if (!D) $('detail').innerHTML = '<p>The results data could not be loaded.</p>';
+else { ['fset', 'fkind', 'fm7', 'q'].forEach(i => $(i).oninput = render); render(); show(new URLSearchParams(location.search).get('case') || 'R15'); }
+</script>
+</body></html>
