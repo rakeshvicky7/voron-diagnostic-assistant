@@ -18,3 +18,5 @@ data/indexes/emb_C_nomic-embed-text.npy
 data/indexes/emb_C2_*
 data/indexes/emb_D_*
 data/indexes/emb_V2_nomic-embed-text.npy
+thesis
+docs

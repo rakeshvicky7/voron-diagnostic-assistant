@@ -2,7 +2,7 @@
 
 A document-grounded assistant that helps a technician find the faulty part of a Voron 0.2r1 3D printer from a description in plain words, and guides the repair. It is the research artefact of the M.Sc. thesis *Can AI Diagnose a Machine from Its Design Documentation? An Exploratory Study of Language-Model Methods, Their Behaviour and Their Limits* (IU International University of Applied Sciences, 2026). Runs fully offline on a Windows laptop.
 
-- **Thesis replay (every case, every configuration, stored answers):** https://rakeshvicky7.github.io/voron-diagnostic-assistant-public/
+- **Thesis replay (every case, every configuration, stored answers):** https://rakeshvicky7.github.io/voron-diagnostic-assistant/
 - **Live demo:** https://voron-diagnostic-assistant.onrender.com (free hosting: the first visit after a quiet period takes about a minute to wake up)
 - **Thesis evidence:** the [`thesis/`](thesis/) folder holds the research code as used in the experiments, the 144 cases, the protocols and every stored model output. `python thesis/reproduce_all.py` re-checks the main results in about a minute without a GPU; [`thesis/REPRODUCE.md`](thesis/REPRODUCE.md) maps each table of the thesis to its data and script.
 

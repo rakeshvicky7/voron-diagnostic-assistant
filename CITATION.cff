@@ -7,7 +7,7 @@ authors:
 version: 1.0.0
 date-released: 2026-12-13
 license: MIT
-repository-code: "https://github.com/rakeshvicky7/voron-diagnostic-assistant-public"
+repository-code: "https://github.com/rakeshvicky7/voron-diagnostic-assistant"
 url: "https://voron-diagnostic-assistant.onrender.com"
 type: software
 keywords:
