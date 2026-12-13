@@ -1,0 +1,145 @@
+P01 F1 ['heatbreak_ptfe', 'hotend_fan', 'filament_material'] 111s
+P02 F1 ['umbilical_wiring', 'hotend_thermistor'] 8s
+P03 F1 ['xy_belts', 'xy_pulleys_idlers', 'x_linear_rail'] 9s
+P04 F1 ['firmware_config_macros', 'slicer_settings', 'extruder_gears_guidler'] 9s
+P05 F1 ['host_computer', 'controller_board', 'dc_power_wiring'] 9s
+P06 F1 ['umbilical_wiring', 'hotend_thermistor', 'part_cooling_fan'] 9s
+P07 F1 ['firmware_config_macros', 'bed_plate_carrier', 'z_endstop'] 7s
+P08 F1 ['filament_material', 'hotend_fan', 'extruder_gears_guidler'] 9s
+P09 F1 ['xy_belts', 'xy_pulleys_idlers'] 8s
+P10 F1 ['xy_belts', 'xy_pulleys_idlers'] 6s
+P11 F1 ['xy_belts', 'xy_pulleys_idlers'] 6s
+P12 F1 ['hotend_fan', 'umbilical_wiring', 'hotend_heater'] 9s
+P13 F1 ['z_motor_leadscrew', 'y_linear_rails', 'x_linear_rail'] 9s
+P14 F1 ['z_motor_leadscrew', 'z_rails'] 6s
+P15 F1 ['umbilical_wiring', 'controller_board', 'dc_power_wiring'] 9s
+R01 F1 ['firmware_config_macros', 'xy_motors_drivers'] 7s
+R02 F1 ['firmware_config_macros', 'controller_board', 'umbilical_wiring'] 7s
+R03 F1 ['firmware_config_macros'] 6s
+R04 F1 ['controller_board', 'dc_power_wiring', 'host_computer'] 9s
+R05 F1 ['bed_plate_carrier', 'z_endstop'] 7s
+R06 F1 ['hotend_thermistor'] 7s
+R07 F1 ['toolhead', 'xy_pulleys_idlers'] 8s
+R08 F1 ['umbilical_wiring', 'part_cooling_fan', 'controller_board'] 8s
+R09 F1 ['firmware_config_macros', 'controller_board'] 7s
+R10 F1 ['bed_plate_carrier', 'z_motor_leadscrew', 'z_endstop'] 9s
+R11 F1 ['hotend_thermistor', 'umbilical_wiring'] 7s
+R12 F1 ['xy_belts', 'x_linear_rail', 'y_linear_rails'] 9s
+R13 F1 ['mains_power_input', 'power_supply', 'dc_power_wiring'] 7s
+R14 F1 ['umbilical_wiring', 'part_cooling_fan', 'controller_board'] 7s
+C01 F1 ['slicer_settings', 'firmware_config_macros', 'filament_material'] 9s
+C02 F1 ['hotend_thermistor', 'umbilical_wiring'] 8s
+C03 F1 ['hotend_fan', 'hotend_heater', 'hotend_thermistor'] 9s
+C04 F1 ['bed_thermistor', 'umbilical_wiring'] 7s
+C05 F1 ['bed_heater', 'bed_thermal_fuse', 'bed_thermistor'] 7s
+C06 F1 ['firmware_config_macros', 'bed_plate_carrier', 'z_endstop'] 9s
+C07 F1 ['bed_plate_carrier', 'z_endstop', 'toolhead'] 8s
+C08 F1 ['xy_belts', 'xy_pulleys_idlers', 'xy_motors_drivers'] 8s
+C09 F1 ['xy_motors_drivers', 'xy_belts', 'xy_pulleys_idlers'] 8s
+C10 F1 ['xy_motors_drivers', 'xy_belts', 'xy_pulleys_idlers'] 8s
+C11 F1 ['part_cooling_fan', 'slicer_settings', 'hotend_fan'] 7s
+C12 F1 ['hotend_fan', 'extruder_gears_guidler', 'extruder_motor'] 9s
+C13 F1 ['nozzle', 'heatbreak_ptfe', 'extruder_gears_guidler'] 9s
+C14 F1 ['hotend_fan', 'extruder_gears_guidler', 'filament_material'] 7s
+C15 F1 ['extruder_motor', 'extruder_gears_guidler', 'filament_material'] 7s
+C16 F1 ['z_motor_leadscrew', 'z_endstop', 'firmware_config_macros'] 7s
+C17 F1 ['bed_plate_carrier', 'z_endstop'] 7s
+C18 F1 ['z_motor_leadscrew', 'y_linear_rails', 'x_linear_rail'] 7s
+C19 F1 ['hotend_thermistor', 'firmware_config_macros'] 7s
+C20 F1 ['firmware_config_macros', 'hotend_thermistor', 'hotend_heater'] 8s
+C21 F1 ['xy_belts', 'toolhead', 'x_linear_rail'] 9s
+C22 F1 ['extruder_motor', 'extruder_gears_guidler', 'nozzle'] 9s
+C23 F1 ['hotend_thermistor', 'hotend_heater', 'firmware_config_macros'] 8s
+C24 F1 ['firmware_config_macros', 'xy_motors_drivers', 'xy_belts'] 8s
+C25 F1 ['heatbreak_ptfe', 'nozzle', 'hotend_fan'] 7s
+C26 F1 ['umbilical_wiring', 'controller_board', 'dc_power_wiring'] 8s
+C27 F1 ['filament_runout_sensor', 'umbilical_wiring', 'controller_board'] 8s
+C28 F1 ['filament_material', 'slicer_settings', 'nozzle'] 7s
+R15 F1 ['filament_runout_sensor', 'umbilical_wiring', 'controller_board'] 8s
+R16 F1 ['xy_belts', 'x_linear_rail', 'y_linear_rails'] 9s
+R17 F1 ['power_supply', 'dc_power_wiring', 'mains_power_input'] 7s
+R18 F1 ['umbilical_wiring'] 6s
+R19 F1 ['xy_motors_drivers'] 6s
+R20 F1 ['xy_belts', 'xy_pulleys_idlers', 'firmware_config_macros'] 8s
+R21 F1 ['xy_belts', 'x_linear_rail', 'toolhead'] 9s
+R22 F1 ['hotend_fan', 'hotend_heater', 'nozzle'] 8s
+R23 F1 ['z_motor_leadscrew', 'z_endstop', 'z_rails'] 8s
+R24 F1 ['extruder_gears_guidler', 'nozzle', 'hotend_fan'] 9s
+R25 F1 ['z_motor_leadscrew', 'z_endstop'] 8s
+R26 F1 ['firmware_config_macros', 'xy_motors_drivers', 'xy_belts'] 8s
+R27 F1 ['xy_motors_drivers', 'controller_board', 'power_supply'] 8s
+R28 F1 ['umbilical_wiring', 'hotend_thermistor', 'controller_board'] 8s
+R29 F1 ['extruder_gears_guidler', 'filament_material'] 7s
+R30 F1 ['umbilical_wiring', 'controller_board'] 7s
+H01 F1 ['hotend_fan', 'hotend_heater', 'umbilical_wiring'] 9s
+H02 F1 ['umbilical_wiring', 'hotend_heater', 'firmware_config_macros'] 9s
+H03 F1 ['hotend_thermistor', 'umbilical_wiring'] 7s
+H04 F1 ['bed_heater', 'firmware_config_macros', 'bed_thermal_fuse'] 9s
+H05 F1 ['firmware_config_macros', 'extruder_gears_guidler', 'filament_material'] 9s
+H06 F1 ['firmware_config_macros', 'bed_plate_carrier', 'z_endstop'] 7s
+H07 F1 ['xy_belts', 'xy_motors_drivers', 'toolhead'] 9s
+H08 F1 ['y_linear_rails', 'x_linear_rail'] 6s
+H09 F1 ['hotend_thermistor', 'umbilical_wiring'] 7s
+H10 F1 ['umbilical_wiring', 'part_cooling_fan', 'controller_board'] 8s
+H11 F1 ['umbilical_wiring', 'hotend_thermistor', 'controller_board'] 8s
+H12 F1 ['bed_heater', 'bed_thermal_fuse', 'bed_thermistor'] 9s
+H13 F1 ['extruder_gears_guidler', 'filament_material', 'heatbreak_ptfe'] 9s
+H14 F1 ['extruder_motor', 'extruder_gears_guidler', 'umbilical_wiring'] 9s
+H15 F1 ['xy_motors_drivers', 'xy_pulleys_idlers', 'xy_belts'] 8s
+H16 F1 ['xy_belts', 'x_linear_rail', 'y_linear_rails'] 9s
+H17 F1 ['controller_board', 'dc_power_wiring', 'umbilical_wiring'] 9s
+H18 F1 ['slicer_settings', 'extruder_motor', 'filament_material'] 9s
+H19 F1 ['z_motor_leadscrew', 'z_endstop', 'controller_board'] 8s
+H20 F1 ['umbilical_wiring', 'hotend_heater', 'power_supply'] 8s
+H21 F1 ['umbilical_wiring', 'hotend_thermistor', 'controller_board'] 8s
+H22 F1 ['z_motor_leadscrew', 'umbilical_wiring', 'controller_board'] 8s
+H23 F1 ['bed_plate_carrier', 'z_endstop', 'z_motor_leadscrew'] 8s
+H24 F1 ['z_motor_leadscrew', 'z_endstop', 'z_rails'] 8s
+H25 F1 ['heatbreak_ptfe', 'filament_material', 'hotend_heater'] 7s
+H26 F1 ['xy_belts', 'x_linear_rail', 'y_linear_rails'] 9s
+H27 F1 ['host_computer'] 6s
+H28 F1 ['slicer_settings', 'filament_material', 'nozzle'] 9s
+H29 F1 ['hotend_thermistor', 'umbilical_wiring'] 7s
+H30 F1 ['xy_belts', 'xy_pulleys_idlers', 'toolhead'] 7s
+H31 F1 ['extruder_motor', 'umbilical_wiring', 'controller_board'] 7s
+H32 F1 ['bed_heater', 'bed_plate_carrier'] 7s
+H33 F1 ['bed_plate_carrier', 'z_endstop'] 7s
+H34 F1 ['umbilical_wiring', 'dc_power_wiring', 'controller_board'] 8s
+H35 F1 ['nozzle', 'heatbreak_ptfe'] 7s
+H36 F1 ['extruder_gears_guidler', 'extruder_motor', 'slicer_settings'] 9s
+H37 F1 ['hotend_fan', 'heatbreak_ptfe', 'nozzle'] 8s
+H38 F1 ['host_computer', 'controller_board', 'umbilical_wiring'] 8s
+H39 F1 ['hotend_fan', 'hotend_heater', 'part_cooling_fan'] 8s
+H40 F1 ['mains_power_input', 'power_supply'] 9s
+H41 F1 ['xy_belts', 'xy_pulleys_idlers', 'x_linear_rail'] 8s
+H42 F1 ['dc_power_wiring', 'power_supply', 'mains_power_input'] 8s
+H43 F1 ['slicer_settings', 'firmware_config_macros', 'nozzle'] 9s
+H44 F1 ['hotend_fan', 'extruder_gears_guidler', 'slicer_settings'] 8s
+H45 F1 ['extruder_motor', 'firmware_config_macros'] 7s
+H46 F1 ['umbilical_wiring', 'power_supply', 'controller_board'] 8s
+H47 F1 ['xy_belts', 'xy_pulleys_idlers', 'firmware_config_macros'] 8s
+H48 F1 ['xy_belts', 'firmware_config_macros', 'xy_motors_drivers'] 8s
+H49 F1 ['xy_belts', 'firmware_config_macros'] 7s
+H50 F1 ['xy_motors_drivers', 'xy_belts', 'slicer_settings'] 8s
+H51 F1 ['hotend_fan', 'part_cooling_fan', 'slicer_settings'] 8s
+H52 F1 ['xy_belts', 'xy_pulleys_idlers', 'x_linear_rail'] 7s
+H53 F1 ['xy_belts', 'xy_pulleys_idlers', 'xy_motors_drivers'] 9s
+H54 F1 ['xy_belts', 'toolhead', 'x_linear_rail'] 9s
+H55 F1 ['umbilical_wiring', 'controller_board', 'firmware_config_macros'] 8s
+H56 F1 ['xy_belts', 'xy_motors_drivers'] 8s
+H57 F1 ['umbilical_wiring', 'host_computer', 'part_cooling_fan'] 7s
+H58 F1 ['host_computer', 'controller_board', 'dc_power_wiring'] 7s
+H59 F1 ['xy_belts', 'x_linear_rail', 'y_linear_rails'] 8s
+H60 F1 ['heatbreak_ptfe', 'hotend_fan', 'nozzle'] 8s
+H61 F1 ['hotend_fan', 'hotend_heater', 'umbilical_wiring'] 9s
+H62 F1 ['umbilical_wiring', 'dc_power_wiring', 'power_supply'] 8s
+H63 F1 ['hotend_fan', 'umbilical_wiring', 'hotend_heater'] 8s
+H64 F1 ['hotend_heater', 'part_cooling_fan', 'umbilical_wiring'] 8s
+H65 F1 ['extruder_motor', 'extruder_gears_guidler', 'heatbreak_ptfe'] 8s
+H66 F1 ['controller_board', 'firmware_config_macros', 'umbilical_wiring'] 8s
+H67 F1 ['dc_power_wiring', 'umbilical_wiring', 'controller_board'] 8s
+H68 F1 ['umbilical_wiring', 'part_cooling_fan', 'controller_board'] 8s
+H69 F1 ['umbilical_wiring', 'part_cooling_fan', 'controller_board'] 8s
+H70 F1 ['host_computer', 'controller_board', 'power_supply'] 8s
+H71 F1 ['extruder_gears_guidler', 'filament_material', 'heatbreak_ptfe'] 8s
+F1 (normal, direct, qwen3.5:27b): 144 cases, exact first 61, accepted first 90, 21 min

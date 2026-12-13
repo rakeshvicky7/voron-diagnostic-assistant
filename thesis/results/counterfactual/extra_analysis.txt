@@ -1,0 +1,18 @@
+F1 F3 unaffected exact 49 48 lost 9 gained 8 p=1.000
+F5 F6 unaffected exact 36 43 lost 4 gained 11 p=0.118
+F1 F2 unaffected exact 49 49 lost 12 gained 12 p=1.000
+F3 unaffected cases whose first mode is a NEW mode: 17 ['P02', 'P12', 'R11', 'C04', 'C22', 'C23', 'R28', 'H01', 'H02', 'H12', 'H14', 'H21']
+F4 unaffected cases whose first mode is a NEW mode: 22 ['P02', 'P06', 'P12', 'R10', 'R11', 'R14', 'C13', 'C14', 'R25', 'R28', 'H01', 'H12']
+F6 unaffected cases whose first mode is a NEW mode: 12 ['P06', 'P07', 'P12', 'R28', 'H01', 'H02', 'H12', 'H21', 'H32', 'H62', 'H63', 'H64']
+F1 doc first dev 0 / 9 held 1 / 12
+F3 doc first dev 5 / 9 held 8 / 12
+F4 doc first dev 4 / 9 held 6 / 12
+F6 doc first dev 4 / 9 held 9 / 12
+three-step baseline cases 101
+F4 vs normal three-step baseline: same first part on unaffected 46 / 89
+normal three-step doc first on affected 1 / 12 habit None
+unaffected exact: base3step 32 F4 38
+---leak detail
+F3 17 leak first part = label 4 ; baseline right on these 5 Counter({'toolcable_temp_signal': 6, 'psu_sag_heating': 6, 'bed_relay_fault': 3, 'toolcable_extruder_link': 2})
+F4 22 leak first part = label 4 ; baseline right on these 8 Counter({'psu_sag_heating': 8, 'toolcable_temp_signal': 4, 'fan_supply_wiring': 4, 'nozzle_probe_fault': 3, 'bed_relay_fault': 1, 'toolcable_extruder_link': 1, 'door_pause_macro': 1})
+F6 12 leak first part = label 2 ; baseline right on these 2 Counter({'psu_sag_heating': 7, 'toolcable_temp_signal': 3, 'bed_relay_fault': 2})

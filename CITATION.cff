@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Voron 0.2 diagnostic assistant: code, cases and results of the M.Sc. thesis 'Can AI Diagnose a Machine from Its Design Documentation?'"
+authors:
+  - family-names: Vejendla
+    given-names: Rakesh Ranjan
+version: 1.0.0
+date-released: 2026-12-13
+license: MIT
+repository-code: "https://github.com/rakeshvicky7/voron-diagnostic-assistant-public"
+url: "https://voron-diagnostic-assistant.onrender.com"
+type: software
+keywords:
+  - fault diagnosis
+  - large language models
+  - design documentation
+  - 3D printer

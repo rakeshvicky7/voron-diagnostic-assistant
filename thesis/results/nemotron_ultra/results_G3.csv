@@ -1,0 +1,22 @@
+id,set,primary,ok,top1,top3,model,run
+P01,practice,hotend_fan,hotend_fan,heatbreak_ptfe,heatbreak_ptfe dc_power_wiring filament_material,nvidia/nemotron-3-ultra-550b-a55b,G3
+R06,test_A,hotend_thermistor,hotend_thermistor,umbilical_wiring,umbilical_wiring firmware_config_macros controller_board,nvidia/nemotron-3-ultra-550b-a55b,G3
+C01,test_A,extruder_motor,extruder_gears_guidler extruder_motor,slicer_settings,slicer_settings nozzle heatbreak_ptfe,nvidia/nemotron-3-ultra-550b-a55b,G3
+C02,test_A,hotend_thermistor,hotend_thermistor umbilical_wiring,umbilical_wiring,umbilical_wiring controller_board firmware_config_macros,nvidia/nemotron-3-ultra-550b-a55b,G3
+C03,test_A,hotend_heater,hotend_heater,power_supply,power_supply umbilical_wiring firmware_config_macros,nvidia/nemotron-3-ultra-550b-a55b,G3
+C05,test_A,bed_heater,bed_heater controller_board,controller_board,controller_board dc_power_wiring power_supply,nvidia/nemotron-3-ultra-550b-a55b,G3
+C06,test_A,z_endstop,z_endstop,firmware_config_macros,firmware_config_macros toolhead bed_plate_carrier,nvidia/nemotron-3-ultra-550b-a55b,G3
+C07,test_A,z_endstop,z_endstop,toolhead,toolhead bed_plate_carrier z_rails,nvidia/nemotron-3-ultra-550b-a55b,G3
+C12,test_A,hotend_fan,heatbreak_ptfe hotend_fan,umbilical_wiring,umbilical_wiring heatbreak_ptfe nozzle,nvidia/nemotron-3-ultra-550b-a55b,G3
+C15,test_B,extruder_motor,extruder_motor,umbilical_wiring,umbilical_wiring firmware_config_macros extruder_motor,nvidia/nemotron-3-ultra-550b-a55b,G3
+C27,test_B,filament_runout_sensor,filament_runout_sensor,firmware_config_macros,firmware_config_macros filament_runout_sensor,nvidia/nemotron-3-ultra-550b-a55b,G3
+R15,test_B,filament_runout_sensor,filament_runout_sensor firmware_config_macros,firmware_config_macros,firmware_config_macros controller_board umbilical_wiring,nvidia/nemotron-3-ultra-550b-a55b,G3
+R17,test_B,hotend_heater,hotend_heater umbilical_wiring,power_supply,power_supply dc_power_wiring mains_power_input,nvidia/nemotron-3-ultra-550b-a55b,G3
+R22,test_B,hotend_fan,heatbreak_ptfe hotend_fan umbilical_wiring,power_supply,power_supply umbilical_wiring firmware_config_macros,nvidia/nemotron-3-ultra-550b-a55b,G3
+H03,test_C,hotend_thermistor,hotend_thermistor umbilical_wiring,umbilical_wiring,umbilical_wiring bed_thermistor firmware_config_macros,nvidia/nemotron-3-ultra-550b-a55b,G3
+H04,test_C,bed_heater,bed_heater controller_board dc_power_wiring,controller_board,controller_board firmware_config_macros bed_thermal_fuse,nvidia/nemotron-3-ultra-550b-a55b,G3
+H09,test_C,hotend_thermistor,bed_thermistor hotend_thermistor,umbilical_wiring,umbilical_wiring firmware_config_macros controller_board,nvidia/nemotron-3-ultra-550b-a55b,G3
+H18,test_D,hotend_fan,heatbreak_ptfe hotend_fan,slicer_settings,slicer_settings heatbreak_ptfe umbilical_wiring,nvidia/nemotron-3-ultra-550b-a55b,G3
+H20,test_E,hotend_heater,hotend_heater umbilical_wiring,power_supply,power_supply umbilical_wiring,nvidia/nemotron-3-ultra-550b-a55b,G3
+H31,test_F,extruder_motor,extruder_motor umbilical_wiring,umbilical_wiring,umbilical_wiring extruder_motor,nvidia/nemotron-3-ultra-550b-a55b,G3
+H61,test_H,hotend_heater,hotend_heater,power_supply,power_supply umbilical_wiring firmware_config_macros,nvidia/nemotron-3-ultra-550b-a55b,G3

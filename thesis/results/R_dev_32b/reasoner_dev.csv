@@ -1,0 +1,44 @@
+id,set,answer,graph,R,graph+R,graph+G,R_top3,enough_info,revised,secs
+P01,practice,hotend_fan,1,3,1,,filament_material extruder_gears_guidler hotend_fan,False,True,294
+P02,practice,umbilical_wiring,1,1,1,,hotend_thermistor umbilical_wiring,False,True,183
+P03,practice,umbilical_wiring,2,1,2,,umbilical_wiring toolhead xy_belts,False,True,210
+P04,practice,firmware_config_macros,3,1,1,,firmware_config_macros filament_material extruder_motor,False,True,200
+P05,practice,host_computer,1,2,1,,controller_board host_computer power_supply,False,True,224
+P06,practice,umbilical_wiring,1,1,1,,umbilical_wiring hotend_heater hotend_thermistor,False,True,215
+P07,practice,firmware_config_macros,1,1,1,,firmware_config_macros mains_power_input power_supply,False,True,172
+P08,practice,filament_material,4,,4,,xy_belts xy_motors_drivers hotend_fan,False,True,254
+P09,practice,xy_belts,1,1,1,,xy_belts xy_pulleys_idlers,False,True,165
+P10,practice,xy_pulleys_idlers,1,1,1,,xy_belts xy_pulleys_idlers,False,False,188
+P11,practice,xy_pulleys_idlers,1,1,1,,xy_belts xy_pulleys_idlers,False,True,182
+P12,practice,firmware_config_macros,1,1,1,,firmware_config_macros hotend_thermistor power_supply,False,True,247
+P13,practice,bed_plate_carrier,4,,4,,z_motor_leadscrew z_rails x_linear_rail,False,True,205
+P14,practice,z_motor_leadscrew,1,1,1,,z_motor_leadscrew z_rails mains_power_input,False,True,164
+P15,practice,umbilical_wiring,1,1,1,,umbilical_wiring controller_board power_supply,False,True,159
+R01,test_A,xy_motors_drivers,1,1,1,1,xy_motors_drivers,False,True,180
+R02,test_A,firmware_config_macros,1,1,1,1,firmware_config_macros controller_board mains_power_input,False,True,210
+R03,test_A,hotend_thermistor,1,1,1,1,firmware_config_macros host_computer,False,True,158
+R04,test_A,power_supply,2,1,1,2,host_computer power_supply controller_board,False,True,246
+R05,test_A,bed_plate_carrier,1,2,1,1,z_endstop bed_plate_carrier z_rails,False,True,212
+R06,test_A,hotend_thermistor,1,1,1,1,hotend_thermistor firmware_config_macros,False,True,161
+R07,test_A,extruder_motor,3,,3,3,toolhead xy_belts umbilical_wiring,False,True,241
+R08,test_A,part_cooling_fan,1,3,1,1,umbilical_wiring power_supply part_cooling_fan,False,True,199
+R09,test_A,xy_motors_drivers,3,,4,5,firmware_config_macros z_endstop,False,True,154
+R10,test_A,x_linear_rail,1,3,1,1,xy_belts y_linear_rails toolhead,False,True,221
+R11,test_A,umbilical_wiring,1,2,1,1,firmware_config_macros hotend_thermistor hotend_heater,False,True,186
+R12,test_A,slicer_settings,5,,,,heatbreak_ptfe nozzle part_cooling_fan,False,True,202
+R13,test_A,host_computer,2,2,2,2,controller_board power_supply host_computer,False,True,198
+R14,test_A,umbilical_wiring,1,1,1,1,umbilical_wiring power_supply extruder_motor,False,True,193
+C01,test_A,extruder_motor,2,2,3,2,filament_material extruder_motor hotend_fan,False,True,252
+C02,test_A,hotend_thermistor,1,2,1,1,power_supply hotend_thermistor hotend_heater,False,True,180
+C03,test_A,hotend_heater,1,3,1,1,power_supply bed_thermal_fuse hotend_heater,False,True,233
+C04,test_A,bed_thermistor,1,2,1,1,firmware_config_macros bed_thermistor bed_thermal_fuse,False,True,173
+C05,test_A,bed_heater,2,2,2,1,bed_thermal_fuse bed_heater firmware_config_macros,False,True,176
+C06,test_A,z_endstop,5,2,3,5,firmware_config_macros z_endstop bed_plate_carrier,False,True,201
+C07,test_A,z_endstop,2,2,1,4,bed_plate_carrier z_endstop z_motor_leadscrew,False,True,223
+C08,test_A,xy_belts,3,1,3,1,xy_belts xy_pulleys_idlers xy_motors_drivers,False,True,190
+C09,test_A,xy_pulleys_idlers,2,2,2,1,xy_motors_drivers xy_pulleys_idlers xy_belts,False,True,228
+C10,test_A,xy_motors_drivers,1,1,1,1,xy_motors_drivers xy_belts firmware_config_macros,False,True,162
+C11,test_A,part_cooling_fan,1,1,1,1,part_cooling_fan slicer_settings hotend_heater,False,True,205
+C12,test_A,hotend_fan,1,2,1,1,extruder_motor hotend_fan power_supply,False,True,250
+C13,test_A,nozzle,1,1,1,1,nozzle hotend_fan extruder_motor,False,True,253
+C14,test_A,extruder_gears_guidler,1,3,1,1,hotend_fan hotend_heater extruder_motor,False,True,222

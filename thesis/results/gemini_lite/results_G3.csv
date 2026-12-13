@@ -1,0 +1,22 @@
+id,set,primary,ok,top1,top3,model,run
+P01,practice,hotend_fan,hotend_fan,dc_power_wiring,dc_power_wiring heatbreak_ptfe,gemini-3.5-flash-lite,G3
+R06,test_A,hotend_thermistor,hotend_thermistor,umbilical_wiring,umbilical_wiring,gemini-3.5-flash-lite,G3
+C01,test_A,extruder_motor,extruder_gears_guidler extruder_motor,slicer_settings,slicer_settings nozzle extruder_gears_guidler,gemini-3.5-flash-lite,G3
+C02,test_A,hotend_thermistor,hotend_thermistor umbilical_wiring,umbilical_wiring,umbilical_wiring,gemini-3.5-flash-lite,G3
+C03,test_A,hotend_heater,hotend_heater,power_supply,power_supply firmware_config_macros part_cooling_fan,gemini-3.5-flash-lite,G3
+C05,test_A,bed_heater,bed_heater controller_board,bed_thermistor,bed_thermistor controller_board bed_heater,gemini-3.5-flash-lite,G3
+C06,test_A,z_endstop,z_endstop,firmware_config_macros,firmware_config_macros toolhead bed_plate_carrier,gemini-3.5-flash-lite,G3
+C07,test_A,z_endstop,z_endstop,toolhead,toolhead bed_plate_carrier z_motor_leadscrew,gemini-3.5-flash-lite,G3
+C12,test_A,hotend_fan,heatbreak_ptfe hotend_fan,dc_power_wiring,dc_power_wiring heatbreak_ptfe umbilical_wiring,gemini-3.5-flash-lite,G3
+C15,test_B,extruder_motor,extruder_motor,umbilical_wiring,umbilical_wiring,gemini-3.5-flash-lite,G3
+C27,test_B,filament_runout_sensor,filament_runout_sensor,firmware_config_macros,firmware_config_macros,gemini-3.5-flash-lite,G3
+R15,test_B,filament_runout_sensor,filament_runout_sensor firmware_config_macros,firmware_config_macros,firmware_config_macros,gemini-3.5-flash-lite,G3
+R17,test_B,hotend_heater,hotend_heater umbilical_wiring,power_supply,power_supply dc_power_wiring mains_power_input,gemini-3.5-flash-lite,G3
+R22,test_B,hotend_fan,heatbreak_ptfe hotend_fan umbilical_wiring,dc_power_wiring,dc_power_wiring,gemini-3.5-flash-lite,G3
+H03,test_C,hotend_thermistor,hotend_thermistor umbilical_wiring,umbilical_wiring,umbilical_wiring,gemini-3.5-flash-lite,G3
+H04,test_C,bed_heater,bed_heater controller_board dc_power_wiring,controller_board,controller_board bed_thermistor dc_power_wiring,gemini-3.5-flash-lite,G3
+H09,test_C,hotend_thermistor,bed_thermistor hotend_thermistor,umbilical_wiring,umbilical_wiring,gemini-3.5-flash-lite,G3
+H18,test_D,hotend_fan,heatbreak_ptfe hotend_fan,dc_power_wiring,dc_power_wiring filament_material heatbreak_ptfe,gemini-3.5-flash-lite,G3
+H20,test_E,hotend_heater,hotend_heater umbilical_wiring,umbilical_wiring,umbilical_wiring dc_power_wiring power_supply,gemini-3.5-flash-lite,G3
+H31,test_F,extruder_motor,extruder_motor umbilical_wiring,umbilical_wiring,umbilical_wiring,gemini-3.5-flash-lite,G3
+H61,test_H,hotend_heater,hotend_heater,power_supply,power_supply umbilical_wiring controller_board,gemini-3.5-flash-lite,G3

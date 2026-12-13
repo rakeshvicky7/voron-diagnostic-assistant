@@ -1,0 +1,1012 @@
+Couldn't find '/root/.ollama/id_ed25519'. Generating new private key.
+Your new public key is: 
+
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEaU/iUoIPwLylzsb5vXfL56q1OkHAyutKvNiDKNNGyd
+
+2026/11/30 18:57:59 routes.go:1233: INFO server config env="map[CUDA_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: NO_PROXY: OLLAMA_CONTEXT_LENGTH:4096 OLLAMA_DEBUG:false OLLAMA_FLASH_ATTENTION:false OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://127.0.0.1:11434 OLLAMA_INTEL_GPU:false OLLAMA_KEEP_ALIVE:2h0m0s OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:0 OLLAMA_MAX_QUEUE:512 OLLAMA_MODELS:/root/.ollama/models OLLAMA_MULTIUSER_CACHE:false OLLAMA_NEW_ENGINE:false OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NUM_PARALLEL:1 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_SCHED_SPREAD:false ROCR_VISIBLE_DEVICES: http_proxy: https_proxy: no_proxy:]"
+time=2026-11-30T18:57:59.545Z level=INFO source=images.go:463 msg="total blobs: 0"
+time=2026-11-30T18:57:59.545Z level=INFO source=images.go:470 msg="total unused blobs removed: 0"
+time=2026-11-30T18:57:59.545Z level=INFO source=routes.go:1300 msg="Listening on 127.0.0.1:11434 (version 0.6.8)"
+time=2026-11-30T18:57:59.545Z level=INFO source=gpu.go:217 msg="looking for compatible GPUs"
+time=2026-11-30T18:58:00.404Z level=INFO source=types.go:130 msg="inference compute" id=GPU-20024800-4e89-d1b6-810f-61a4e6bdf6d3 library=cuda variant=v12 compute=7.5 driver=13.0 name="Tesla T4" total="14.6 GiB" available="14.5 GiB"
+time=2026-11-30T18:58:00.404Z level=INFO source=types.go:130 msg="inference compute" id=GPU-55f5924c-1fa9-ed82-9e1e-452f94cbb7f4 library=cuda variant=v12 compute=7.5 driver=13.0 name="Tesla T4" total="14.6 GiB" available="14.5 GiB"
+[GIN] 2026/11/30 - 18:58:00 | 200 |     492.664µs |       127.0.0.1 | GET      "/api/tags"
+[GIN] 2026/11/30 - 18:58:00 | 200 |      36.498µs |       127.0.0.1 | HEAD     "/"
+time=2026-11-30T18:58:01.002Z level=INFO source=download.go:177 msg="downloading eabc98a9bcbf in 20 1 GB part(s)"
+time=2026-11-30T18:59:32.402Z level=INFO source=download.go:177 msg="downloading 66b9ea09bd5b in 1 68 B part(s)"
+time=2026-11-30T18:59:33.588Z level=INFO source=download.go:177 msg="downloading eb4402837c78 in 1 1.5 KB part(s)"
+time=2026-11-30T18:59:35.070Z level=INFO source=download.go:177 msg="downloading 832dd9e00a68 in 1 11 KB part(s)"
+time=2026-11-30T18:59:39.594Z level=WARN source=download.go:256 msg="failed to get direct URL; backing off and retrying" err="503: upstream connect error or disconnect/reset before headers. reset reason: connection timeout"
+time=2026-11-30T18:59:40.743Z level=INFO source=download.go:177 msg="downloading 833f525ce183 in 1 488 B part(s)"
+[GIN] 2026/11/30 - 19:00:59 | 200 |         2m59s |       127.0.0.1 | POST     "/api/pull"
+time=2026-11-30T19:00:59.705Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+time=2026-11-30T19:01:00.316Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+time=2026-11-30T19:01:00.337Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+time=2026-11-30T19:01:00.340Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.vision.block_count default=0
+time=2026-11-30T19:01:00.340Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.attention.key_length default=128
+time=2026-11-30T19:01:00.340Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.attention.value_length default=128
+time=2026-11-30T19:01:00.341Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.vision.block_count default=0
+time=2026-11-30T19:01:00.341Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.attention.key_length default=128
+time=2026-11-30T19:01:00.341Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.attention.value_length default=128
+time=2026-11-30T19:01:00.342Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.vision.block_count default=0
+time=2026-11-30T19:01:00.342Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.attention.key_length default=128
+time=2026-11-30T19:01:00.342Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.attention.value_length default=128
+time=2026-11-30T19:01:00.822Z level=INFO source=server.go:106 msg="system memory" total="31.3 GiB" free="29.8 GiB" free_swap="0 B"
+time=2026-11-30T19:01:00.822Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.vision.block_count default=0
+time=2026-11-30T19:01:00.823Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.attention.key_length default=128
+time=2026-11-30T19:01:00.823Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.attention.value_length default=128
+time=2026-11-30T19:01:00.824Z level=INFO source=server.go:139 msg=offload library=cuda layers.requested=-1 layers.model=65 layers.offload=64 layers.split=32,32 memory.available="[14.5 GiB 14.5 GiB]" memory.gpu_overhead="0 B" memory.required.full="28.7 GiB" memory.required.partial="28.1 GiB" memory.required.kv="5.0 GiB" memory.required.allocations="[14.1 GiB 14.1 GiB]" memory.weights.total="18.1 GiB" memory.weights.repeating="17.5 GiB" memory.weights.nonrepeating="609.1 MiB" memory.graph.full="2.0 GiB" memory.graph.partial="2.0 GiB"
+llama_model_loader: loaded meta data with 34 key-value pairs and 771 tensors from /root/.ollama/models/blobs/sha256-eabc98a9bcbfce7fd70f3e07de599f8fda98120fefed5881934161ede8bd1a41 (version GGUF V3 (latest))
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = qwen2
+llama_model_loader: - kv   1:                               general.type str              = model
+llama_model_loader: - kv   2:                               general.name str              = Qwen2.5 32B Instruct
+llama_model_loader: - kv   3:                           general.finetune str              = Instruct
+llama_model_loader: - kv   4:                           general.basename str              = Qwen2.5
+llama_model_loader: - kv   5:                         general.size_label str              = 32B
+llama_model_loader: - kv   6:                            general.license str              = apache-2.0
+llama_model_loader: - kv   7:                       general.license.link str              = https://huggingface.co/Qwen/Qwen2.5-3...
+llama_model_loader: - kv   8:                   general.base_model.count u32              = 1
+llama_model_loader: - kv   9:                  general.base_model.0.name str              = Qwen2.5 32B
+llama_model_loader: - kv  10:          general.base_model.0.organization str              = Qwen
+llama_model_loader: - kv  11:              general.base_model.0.repo_url str              = https://huggingface.co/Qwen/Qwen2.5-32B
+llama_model_loader: - kv  12:                               general.tags arr[str,2]       = ["chat", "text-generation"]
+llama_model_loader: - kv  13:                          general.languages arr[str,1]       = ["en"]
+llama_model_loader: - kv  14:                          qwen2.block_count u32              = 64
+llama_model_loader: - kv  15:                       qwen2.context_length u32              = 32768
+llama_model_loader: - kv  16:                     qwen2.embedding_length u32              = 5120
+llama_model_loader: - kv  17:                  qwen2.feed_forward_length u32              = 27648
+llama_model_loader: - kv  18:                 qwen2.attention.head_count u32              = 40
+llama_model_loader: - kv  19:              qwen2.attention.head_count_kv u32              = 8
+llama_model_loader: - kv  20:                       qwen2.rope.freq_base f32              = 1000000.000000
+llama_model_loader: - kv  21:     qwen2.attention.layer_norm_rms_epsilon f32              = 0.000001
+llama_model_loader: - kv  22:                          general.file_type u32              = 15
+llama_model_loader: - kv  23:                       tokenizer.ggml.model str              = gpt2
+llama_model_loader: - kv  24:                         tokenizer.ggml.pre str              = qwen2
+llama_model_loader: - kv  25:                      tokenizer.ggml.tokens arr[str,152064]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+llama_model_loader: - kv  26:                  tokenizer.ggml.token_type arr[i32,152064]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+llama_model_loader: - kv  27:                      tokenizer.ggml.merges arr[str,151387]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+llama_model_loader: - kv  28:                tokenizer.ggml.eos_token_id u32              = 151645
+llama_model_loader: - kv  29:            tokenizer.ggml.padding_token_id u32              = 151643
+llama_model_loader: - kv  30:                tokenizer.ggml.bos_token_id u32              = 151643
+llama_model_loader: - kv  31:               tokenizer.ggml.add_bos_token bool             = false
+llama_model_loader: - kv  32:                    tokenizer.chat_template str              = {%- if tools %}\n    {{- '<|im_start|>...
+llama_model_loader: - kv  33:               general.quantization_version u32              = 2
+llama_model_loader: - type  f32:  321 tensors
+llama_model_loader: - type q4_K:  385 tensors
+llama_model_loader: - type q6_K:   65 tensors
+print_info: file format = GGUF V3 (latest)
+print_info: file type   = Q4_K - Medium
+print_info: file size   = 18.48 GiB (4.85 BPW) 
+load: special tokens cache size = 22
+load: token to piece cache size = 0.9310 MB
+print_info: arch             = qwen2
+print_info: vocab_only       = 1
+print_info: model type       = ?B
+print_info: model params     = 32.76 B
+print_info: general.name     = Qwen2.5 32B Instruct
+print_info: vocab type       = BPE
+print_info: n_vocab          = 152064
+print_info: n_merges         = 151387
+print_info: BOS token        = 151643 '<|endoftext|>'
+print_info: EOS token        = 151645 '<|im_end|>'
+print_info: EOT token        = 151645 '<|im_end|>'
+print_info: PAD token        = 151643 '<|endoftext|>'
+print_info: LF token         = 198 'Ċ'
+print_info: FIM PRE token    = 151659 '<|fim_prefix|>'
+print_info: FIM SUF token    = 151661 '<|fim_suffix|>'
+print_info: FIM MID token    = 151660 '<|fim_middle|>'
+print_info: FIM PAD token    = 151662 '<|fim_pad|>'
+print_info: FIM REP token    = 151663 '<|repo_name|>'
+print_info: FIM SEP token    = 151664 '<|file_sep|>'
+print_info: EOG token        = 151643 '<|endoftext|>'
+print_info: EOG token        = 151645 '<|im_end|>'
+print_info: EOG token        = 151662 '<|fim_pad|>'
+print_info: EOG token        = 151663 '<|repo_name|>'
+print_info: EOG token        = 151664 '<|file_sep|>'
+print_info: max token length = 256
+llama_model_load: vocab only - skipping tensors
+time=2026-11-30T19:01:01.114Z level=INFO source=server.go:410 msg="starting llama server" cmd="/usr/local/bin/ollama runner --model /root/.ollama/models/blobs/sha256-eabc98a9bcbfce7fd70f3e07de599f8fda98120fefed5881934161ede8bd1a41 --ctx-size 20480 --batch-size 512 --n-gpu-layers 64 --threads 2 --parallel 1 --tensor-split 32,32 --port 34449"
+time=2026-11-30T19:01:01.115Z level=INFO source=sched.go:452 msg="loaded runners" count=1
+time=2026-11-30T19:01:01.115Z level=INFO source=server.go:589 msg="waiting for llama runner to start responding"
+time=2026-11-30T19:01:01.115Z level=INFO source=server.go:623 msg="waiting for server to become available" status="llm server not responding"
+time=2026-11-30T19:01:01.136Z level=INFO source=runner.go:853 msg="starting go runner"
+load_backend: loaded CPU backend from /usr/local/lib/ollama/libggml-cpu-skylakex.so
+ggml_cuda_init: GGML_CUDA_FORCE_MMQ:    no
+ggml_cuda_init: GGML_CUDA_FORCE_CUBLAS: no
+ggml_cuda_init: found 2 CUDA devices:
+  Device 0: Tesla T4, compute capability 7.5, VMM: yes
+  Device 1: Tesla T4, compute capability 7.5, VMM: yes
+load_backend: loaded CUDA backend from /usr/local/lib/ollama/cuda_v12/libggml-cuda.so
+time=2026-11-30T19:01:03.309Z level=INFO source=ggml.go:103 msg=system CPU.0.SSE3=1 CPU.0.SSSE3=1 CPU.0.AVX=1 CPU.0.AVX2=1 CPU.0.F16C=1 CPU.0.FMA=1 CPU.0.BMI2=1 CPU.0.AVX512=1 CPU.0.LLAMAFILE=1 CPU.1.LLAMAFILE=1 CUDA.0.ARCHS=500,600,610,700,750,800,860,870,890,900,1200 CUDA.0.USE_GRAPHS=1 CUDA.0.PEER_MAX_BATCH_SIZE=128 CUDA.1.ARCHS=500,600,610,700,750,800,860,870,890,900,1200 CUDA.1.USE_GRAPHS=1 CUDA.1.PEER_MAX_BATCH_SIZE=128 compiler=cgo(gcc)
+time=2026-11-30T19:01:03.323Z level=INFO source=runner.go:913 msg="Server listening on 127.0.0.1:34449"
+time=2026-11-30T19:01:03.373Z level=INFO source=server.go:623 msg="waiting for server to become available" status="llm server loading model"
+llama_model_load_from_file_impl: using device CUDA0 (Tesla T4) - 14806 MiB free
+llama_model_load_from_file_impl: using device CUDA1 (Tesla T4) - 14806 MiB free
+llama_model_loader: loaded meta data with 34 key-value pairs and 771 tensors from /root/.ollama/models/blobs/sha256-eabc98a9bcbfce7fd70f3e07de599f8fda98120fefed5881934161ede8bd1a41 (version GGUF V3 (latest))
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = qwen2
+llama_model_loader: - kv   1:                               general.type str              = model
+llama_model_loader: - kv   2:                               general.name str              = Qwen2.5 32B Instruct
+llama_model_loader: - kv   3:                           general.finetune str              = Instruct
+llama_model_loader: - kv   4:                           general.basename str              = Qwen2.5
+llama_model_loader: - kv   5:                         general.size_label str              = 32B
+llama_model_loader: - kv   6:                            general.license str              = apache-2.0
+llama_model_loader: - kv   7:                       general.license.link str              = https://huggingface.co/Qwen/Qwen2.5-3...
+llama_model_loader: - kv   8:                   general.base_model.count u32              = 1
+llama_model_loader: - kv   9:                  general.base_model.0.name str              = Qwen2.5 32B
+llama_model_loader: - kv  10:          general.base_model.0.organization str              = Qwen
+llama_model_loader: - kv  11:              general.base_model.0.repo_url str              = https://huggingface.co/Qwen/Qwen2.5-32B
+llama_model_loader: - kv  12:                               general.tags arr[str,2]       = ["chat", "text-generation"]
+llama_model_loader: - kv  13:                          general.languages arr[str,1]       = ["en"]
+llama_model_loader: - kv  14:                          qwen2.block_count u32              = 64
+llama_model_loader: - kv  15:                       qwen2.context_length u32              = 32768
+llama_model_loader: - kv  16:                     qwen2.embedding_length u32              = 5120
+llama_model_loader: - kv  17:                  qwen2.feed_forward_length u32              = 27648
+llama_model_loader: - kv  18:                 qwen2.attention.head_count u32              = 40
+llama_model_loader: - kv  19:              qwen2.attention.head_count_kv u32              = 8
+llama_model_loader: - kv  20:                       qwen2.rope.freq_base f32              = 1000000.000000
+llama_model_loader: - kv  21:     qwen2.attention.layer_norm_rms_epsilon f32              = 0.000001
+llama_model_loader: - kv  22:                          general.file_type u32              = 15
+llama_model_loader: - kv  23:                       tokenizer.ggml.model str              = gpt2
+llama_model_loader: - kv  24:                         tokenizer.ggml.pre str              = qwen2
+llama_model_loader: - kv  25:                      tokenizer.ggml.tokens arr[str,152064]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+llama_model_loader: - kv  26:                  tokenizer.ggml.token_type arr[i32,152064]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+llama_model_loader: - kv  27:                      tokenizer.ggml.merges arr[str,151387]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+llama_model_loader: - kv  28:                tokenizer.ggml.eos_token_id u32              = 151645
+llama_model_loader: - kv  29:            tokenizer.ggml.padding_token_id u32              = 151643
+llama_model_loader: - kv  30:                tokenizer.ggml.bos_token_id u32              = 151643
+llama_model_loader: - kv  31:               tokenizer.ggml.add_bos_token bool             = false
+llama_model_loader: - kv  32:                    tokenizer.chat_template str              = {%- if tools %}\n    {{- '<|im_start|>...
+llama_model_loader: - kv  33:               general.quantization_version u32              = 2
+llama_model_loader: - type  f32:  321 tensors
+llama_model_loader: - type q4_K:  385 tensors
+llama_model_loader: - type q6_K:   65 tensors
+print_info: file format = GGUF V3 (latest)
+print_info: file type   = Q4_K - Medium
+print_info: file size   = 18.48 GiB (4.85 BPW) 
+load: special tokens cache size = 22
+load: token to piece cache size = 0.9310 MB
+print_info: arch             = qwen2
+print_info: vocab_only       = 0
+print_info: n_ctx_train      = 32768
+print_info: n_embd           = 5120
+print_info: n_layer          = 64
+print_info: n_head           = 40
+print_info: n_head_kv        = 8
+print_info: n_rot            = 128
+print_info: n_swa            = 0
+print_info: n_swa_pattern    = 1
+print_info: n_embd_head_k    = 128
+print_info: n_embd_head_v    = 128
+print_info: n_gqa            = 5
+print_info: n_embd_k_gqa     = 1024
+print_info: n_embd_v_gqa     = 1024
+print_info: f_norm_eps       = 0.0e+00
+print_info: f_norm_rms_eps   = 1.0e-06
+print_info: f_clamp_kqv      = 0.0e+00
+print_info: f_max_alibi_bias = 0.0e+00
+print_info: f_logit_scale    = 0.0e+00
+print_info: f_attn_scale     = 0.0e+00
+print_info: n_ff             = 27648
+print_info: n_expert         = 0
+print_info: n_expert_used    = 0
+print_info: causal attn      = 1
+print_info: pooling type     = 0
+print_info: rope type        = 2
+print_info: rope scaling     = linear
+print_info: freq_base_train  = 1000000.0
+print_info: freq_scale_train = 1
+print_info: n_ctx_orig_yarn  = 32768
+print_info: rope_finetuned   = unknown
+print_info: ssm_d_conv       = 0
+print_info: ssm_d_inner      = 0
+print_info: ssm_d_state      = 0
+print_info: ssm_dt_rank      = 0
+print_info: ssm_dt_b_c_rms   = 0
+print_info: model type       = 32B
+print_info: model params     = 32.76 B
+print_info: general.name     = Qwen2.5 32B Instruct
+print_info: vocab type       = BPE
+print_info: n_vocab          = 152064
+print_info: n_merges         = 151387
+print_info: BOS token        = 151643 '<|endoftext|>'
+print_info: EOS token        = 151645 '<|im_end|>'
+print_info: EOT token        = 151645 '<|im_end|>'
+print_info: PAD token        = 151643 '<|endoftext|>'
+print_info: LF token         = 198 'Ċ'
+print_info: FIM PRE token    = 151659 '<|fim_prefix|>'
+print_info: FIM SUF token    = 151661 '<|fim_suffix|>'
+print_info: FIM MID token    = 151660 '<|fim_middle|>'
+print_info: FIM PAD token    = 151662 '<|fim_pad|>'
+print_info: FIM REP token    = 151663 '<|repo_name|>'
+print_info: FIM SEP token    = 151664 '<|file_sep|>'
+print_info: EOG token        = 151643 '<|endoftext|>'
+print_info: EOG token        = 151645 '<|im_end|>'
+print_info: EOG token        = 151662 '<|fim_pad|>'
+print_info: EOG token        = 151663 '<|repo_name|>'
+print_info: EOG token        = 151664 '<|file_sep|>'
+print_info: max token length = 256
+load_tensors: loading model tensors, this can take a while... (mmap = true)
+load_tensors: offloading 64 repeating layers to GPU
+load_tensors: offloaded 64/65 layers to GPU
+load_tensors:        CUDA0 model buffer size =  8949.62 MiB
+load_tensors:        CUDA1 model buffer size =  8949.62 MiB
+load_tensors:   CPU_Mapped model buffer size = 18926.01 MiB
+llama_context: constructing llama_context
+llama_context: n_seq_max     = 1
+llama_context: n_ctx         = 20480
+llama_context: n_ctx_per_seq = 20480
+llama_context: n_batch       = 512
+llama_context: n_ubatch      = 512
+llama_context: causal_attn   = 1
+llama_context: flash_attn    = 0
+llama_context: freq_base     = 1000000.0
+llama_context: freq_scale    = 1
+llama_context: n_ctx_per_seq (20480) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+llama_context:        CPU  output buffer size =     0.60 MiB
+init: kv_size = 20480, offload = 1, type_k = 'f16', type_v = 'f16', n_layer = 64, can_shift = 1
+init:      CUDA0 KV buffer size =  2560.00 MiB
+init:      CUDA1 KV buffer size =  2560.00 MiB
+llama_context: KV self size  = 5120.00 MiB, K (f16): 2560.00 MiB, V (f16): 2560.00 MiB
+llama_context:      CUDA0 compute buffer size =  1680.00 MiB
+llama_context:      CUDA1 compute buffer size =  1680.00 MiB
+llama_context:  CUDA_Host compute buffer size =    50.01 MiB
+llama_context: graph nodes  = 2374
+llama_context: graph splits = 5 (with bs=512), 4 (with bs=1)
+time=2026-11-30T19:01:51.074Z level=INFO source=server.go:628 msg="llama runner started in 49.96 seconds"
+[GIN] 2026/11/30 - 19:01:52 | 200 | 52.479632473s |       127.0.0.1 | POST     "/api/generate"
+time=2026-11-30T19:01:53.153Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:05:23 | 200 |         3m30s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:05:23.553Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:06:10 | 200 | 46.703633558s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:06:10.256Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:06:46 | 200 | 36.532284061s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:06:46.806Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:08:27 | 200 |         1m40s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:08:27.272Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:09:15 | 200 | 48.626093206s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:09:15.904Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:09:49 | 200 | 33.823760648s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:09:49.730Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:12:04 | 200 |         2m14s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:12:04.615Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:12:53 | 200 | 49.242803211s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:12:53.861Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:13:19 | 200 |  26.03081094s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:13:19.899Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:15:11 | 200 |         1m51s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:15:11.355Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:16:11 | 200 |          1m0s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:16:11.523Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:16:39 | 200 | 28.305409743s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:16:39.839Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:18:49 | 200 |         2m10s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:18:49.875Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:19:48 | 200 | 58.914352516s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:19:48.789Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:20:24 | 200 | 35.470702104s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:20:24.271Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:22:22 | 200 |         1m58s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:22:22.335Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:23:20 | 200 | 57.979533545s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:23:20.316Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:23:59 | 200 | 39.434954845s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:23:59.762Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:25:40 | 200 |         1m40s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:25:40.233Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:26:27 | 200 | 47.148747057s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:26:27.383Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:26:51 | 200 | 23.975761756s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:26:51.366Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:29:23 | 200 |         2m32s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:29:23.628Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:30:31 | 200 |          1m7s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:30:31.611Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:31:05 | 200 | 33.803620854s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:31:05.420Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:32:38 | 200 |         1m33s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:32:38.458Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:33:28 | 200 | 49.634528335s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:33:28.097Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:33:50 | 200 | 22.790192319s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:33:50.889Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:35:52 | 200 |          2m1s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:35:52.381Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:36:43 | 200 | 50.997417312s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:36:43.381Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:36:58 | 200 | 15.217395426s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:36:58.607Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:38:42 | 200 |         1m43s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:38:42.033Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:39:30 | 200 | 48.225966533s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:39:30.258Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:40:01 | 200 | 30.776196222s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:40:01.044Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:42:16 | 200 |         2m15s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:42:16.658Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:43:30 | 200 |         1m13s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:43:30.074Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:44:07 | 200 | 37.802950603s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:44:07.880Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:46:03 | 200 |         1m55s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:46:03.416Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:47:01 | 200 | 57.857736437s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:47:01.276Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:47:32 | 200 | 31.648736415s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:47:32.930Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:49:01 | 200 |         1m28s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:49:01.390Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:49:49 | 200 |   47.7809918s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:49:49.175Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:50:16 | 200 | 27.357156462s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:50:16.534Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:51:37 | 200 |         1m20s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:51:37.064Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:52:24 | 200 | 47.699882175s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:52:24.768Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:52:55 | 200 | 30.511056631s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:52:55.283Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:54:41 | 200 |         1m45s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:54:41.280Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:55:27 | 200 | 46.499541011s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:55:27.781Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:55:54 | 200 | 27.032248033s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:55:54.828Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:57:43 | 200 |         1m48s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:57:43.540Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:58:56 | 200 |         1m13s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:58:56.771Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 19:59:24 | 200 | 27.865838588s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T19:59:24.640Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:00:51 | 200 |         1m27s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:00:51.779Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:01:43 | 200 | 51.358060757s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:01:43.142Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:02:02 | 200 | 19.004651063s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:02:02.152Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:04:16 | 200 |         2m14s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:04:16.687Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:05:25 | 200 |          1m9s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:05:25.938Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:06:08 | 200 | 42.647385961s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:06:08.597Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:08:09 | 200 |          2m1s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:08:09.724Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:09:08 | 200 | 58.333507564s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:09:08.061Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:09:40 | 200 | 32.566099201s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:09:40.640Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:11:01 | 200 |         1m20s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:11:01.509Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:11:54 | 200 | 53.233456022s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:11:54.746Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:12:21 | 200 | 26.438809014s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:12:21.192Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:14:19 | 200 |         1m57s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:14:19.163Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:15:47 | 200 |         1m28s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:15:47.451Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:16:22 | 200 | 35.135647576s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:16:22.594Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:18:05 | 200 |         1m42s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:18:05.175Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:19:03 | 200 |  58.25745151s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:19:03.431Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:19:41 | 200 | 38.227294169s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:19:41.668Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:21:02 | 200 |         1m21s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:21:02.818Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:21:51 | 200 | 48.341650342s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:21:51.160Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:22:16 | 200 | 24.995981852s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:22:16.161Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:24:18 | 200 |          2m2s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:24:18.819Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:25:17 | 200 |  58.94016337s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:25:17.762Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:25:56 | 200 | 39.060525497s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:25:56.839Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:27:27 | 200 |         1m30s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:27:27.601Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:28:22 | 200 | 55.417478794s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:28:23.020Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:29:02 | 200 | 39.924300099s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:29:02.953Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:30:47 | 200 |         1m44s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:30:47.867Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:31:39 | 200 | 51.317814452s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:31:39.186Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:32:24 | 200 | 45.702164269s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:32:24.906Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:34:07 | 200 |         1m42s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:34:07.871Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:35:17 | 200 |          1m9s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:35:17.247Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:35:42 | 200 | 25.388425708s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:35:42.650Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:37:34 | 200 |         1m52s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:37:34.707Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:38:20 | 200 |  46.05098028s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:38:20.762Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:38:55 | 200 | 34.657350545s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:38:55.428Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:41:15 | 200 |         2m19s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:41:15.365Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:42:22 | 200 |          1m7s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:42:22.807Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:43:07 | 200 | 44.727524929s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:43:07.543Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:44:47 | 200 |         1m40s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:44:47.786Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:45:37 | 200 | 50.159962529s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:45:37.950Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:46:07 | 200 | 29.383885976s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:46:07.343Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:48:15 | 200 |          2m8s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:48:15.477Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:49:24 | 200 |          1m8s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:49:24.292Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:50:00 | 200 |  36.53142127s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:50:00.830Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:51:33 | 200 |         1m32s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:51:33.318Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:52:26 | 200 | 53.653884876s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:52:26.973Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:52:53 | 200 | 26.430994037s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:52:53.410Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:54:29 | 200 |         1m36s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:54:29.580Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:55:19 | 200 | 50.076307456s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:55:19.657Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:55:49 | 200 | 30.113798887s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:55:49.777Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:57:41 | 200 |         1m51s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:57:41.145Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:58:37 | 200 | 56.130623295s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:58:37.280Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 20:59:10 | 200 |  33.43163879s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T20:59:10.722Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:01:05 | 200 |         1m54s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:01:05.550Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:02:13 | 200 |          1m7s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:02:13.186Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:02:53 | 200 | 40.564976416s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:02:53.757Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:04:38 | 200 |         1m45s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:04:38.770Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:05:36 | 200 | 57.979584434s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:05:36.751Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:06:04 | 200 |   27.4466399s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:06:04.208Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:08:10 | 200 |          2m5s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:08:10.121Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:09:07 | 200 | 57.299946221s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:09:07.430Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:09:52 | 200 | 44.936996257s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:09:52.376Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:11:14 | 200 |         1m21s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:11:14.135Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:11:58 | 200 | 44.130460785s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:11:58.268Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:12:34 | 200 | 36.159534016s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:12:34.439Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:14:25 | 200 |         1m50s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:14:25.100Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:15:24 | 200 | 59.604915335s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:15:24.711Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:15:59 | 200 | 34.824648923s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:15:59.542Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:18:30 | 200 |         2m31s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:18:30.811Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:19:40 | 200 |          1m9s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:19:40.213Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:20:09 | 200 | 29.592892404s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:20:09.815Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:22:31 | 200 |         2m21s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:22:31.778Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:23:45 | 200 |         1m13s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:23:45.371Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:24:22 | 200 | 37.504061965s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:24:22.882Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:26:24 | 200 |          2m1s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:26:24.700Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:27:23 | 200 | 58.839298051s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:27:23.547Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:28:04 | 200 | 40.962069597s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:28:52.801Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+time=2026-11-30T21:28:54.836Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+time=2026-11-30T21:28:54.857Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+time=2026-11-30T21:28:54.859Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.vision.block_count default=0
+time=2026-11-30T21:28:54.859Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.attention.key_length default=128
+time=2026-11-30T21:28:54.859Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.attention.value_length default=128
+time=2026-11-30T21:28:54.860Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.vision.block_count default=0
+time=2026-11-30T21:28:54.860Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.attention.key_length default=128
+time=2026-11-30T21:28:54.860Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.attention.value_length default=128
+time=2026-11-30T21:28:54.861Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.vision.block_count default=0
+time=2026-11-30T21:28:54.862Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.attention.key_length default=128
+time=2026-11-30T21:28:54.862Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.attention.value_length default=128
+time=2026-11-30T21:28:54.863Z level=INFO source=sched.go:770 msg="new model will fit in available VRAM, loading" model=/root/.ollama/models/blobs/sha256-eabc98a9bcbfce7fd70f3e07de599f8fda98120fefed5881934161ede8bd1a41 library=cuda parallel=1 required="23.4 GiB"
+time=2026-11-30T21:28:55.262Z level=INFO source=server.go:106 msg="system memory" total="31.3 GiB" free="29.8 GiB" free_swap="0 B"
+time=2026-11-30T21:28:55.263Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.vision.block_count default=0
+time=2026-11-30T21:28:55.263Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.attention.key_length default=128
+time=2026-11-30T21:28:55.263Z level=WARN source=ggml.go:152 msg="key not found" key=qwen2.attention.value_length default=128
+time=2026-11-30T21:28:55.263Z level=INFO source=server.go:139 msg=offload library=cuda layers.requested=-1 layers.model=65 layers.offload=65 layers.split=33,32 memory.available="[14.5 GiB 14.5 GiB]" memory.gpu_overhead="0 B" memory.required.full="23.4 GiB" memory.required.partial="23.4 GiB" memory.required.kv="2.0 GiB" memory.required.allocations="[12.0 GiB 11.4 GiB]" memory.weights.total="18.1 GiB" memory.weights.repeating="17.5 GiB" memory.weights.nonrepeating="609.1 MiB" memory.graph.full="916.1 MiB" memory.graph.partial="916.1 MiB"
+llama_model_loader: loaded meta data with 34 key-value pairs and 771 tensors from /root/.ollama/models/blobs/sha256-eabc98a9bcbfce7fd70f3e07de599f8fda98120fefed5881934161ede8bd1a41 (version GGUF V3 (latest))
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = qwen2
+llama_model_loader: - kv   1:                               general.type str              = model
+llama_model_loader: - kv   2:                               general.name str              = Qwen2.5 32B Instruct
+llama_model_loader: - kv   3:                           general.finetune str              = Instruct
+llama_model_loader: - kv   4:                           general.basename str              = Qwen2.5
+llama_model_loader: - kv   5:                         general.size_label str              = 32B
+llama_model_loader: - kv   6:                            general.license str              = apache-2.0
+llama_model_loader: - kv   7:                       general.license.link str              = https://huggingface.co/Qwen/Qwen2.5-3...
+llama_model_loader: - kv   8:                   general.base_model.count u32              = 1
+llama_model_loader: - kv   9:                  general.base_model.0.name str              = Qwen2.5 32B
+llama_model_loader: - kv  10:          general.base_model.0.organization str              = Qwen
+llama_model_loader: - kv  11:              general.base_model.0.repo_url str              = https://huggingface.co/Qwen/Qwen2.5-32B
+llama_model_loader: - kv  12:                               general.tags arr[str,2]       = ["chat", "text-generation"]
+llama_model_loader: - kv  13:                          general.languages arr[str,1]       = ["en"]
+llama_model_loader: - kv  14:                          qwen2.block_count u32              = 64
+llama_model_loader: - kv  15:                       qwen2.context_length u32              = 32768
+llama_model_loader: - kv  16:                     qwen2.embedding_length u32              = 5120
+llama_model_loader: - kv  17:                  qwen2.feed_forward_length u32              = 27648
+llama_model_loader: - kv  18:                 qwen2.attention.head_count u32              = 40
+llama_model_loader: - kv  19:              qwen2.attention.head_count_kv u32              = 8
+llama_model_loader: - kv  20:                       qwen2.rope.freq_base f32              = 1000000.000000
+llama_model_loader: - kv  21:     qwen2.attention.layer_norm_rms_epsilon f32              = 0.000001
+llama_model_loader: - kv  22:                          general.file_type u32              = 15
+llama_model_loader: - kv  23:                       tokenizer.ggml.model str              = gpt2
+llama_model_loader: - kv  24:                         tokenizer.ggml.pre str              = qwen2
+llama_model_loader: - kv  25:                      tokenizer.ggml.tokens arr[str,152064]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+llama_model_loader: - kv  26:                  tokenizer.ggml.token_type arr[i32,152064]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+llama_model_loader: - kv  27:                      tokenizer.ggml.merges arr[str,151387]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+llama_model_loader: - kv  28:                tokenizer.ggml.eos_token_id u32              = 151645
+llama_model_loader: - kv  29:            tokenizer.ggml.padding_token_id u32              = 151643
+llama_model_loader: - kv  30:                tokenizer.ggml.bos_token_id u32              = 151643
+llama_model_loader: - kv  31:               tokenizer.ggml.add_bos_token bool             = false
+llama_model_loader: - kv  32:                    tokenizer.chat_template str              = {%- if tools %}\n    {{- '<|im_start|>...
+llama_model_loader: - kv  33:               general.quantization_version u32              = 2
+llama_model_loader: - type  f32:  321 tensors
+llama_model_loader: - type q4_K:  385 tensors
+llama_model_loader: - type q6_K:   65 tensors
+print_info: file format = GGUF V3 (latest)
+print_info: file type   = Q4_K - Medium
+print_info: file size   = 18.48 GiB (4.85 BPW) 
+load: special tokens cache size = 22
+load: token to piece cache size = 0.9310 MB
+print_info: arch             = qwen2
+print_info: vocab_only       = 1
+print_info: model type       = ?B
+print_info: model params     = 32.76 B
+print_info: general.name     = Qwen2.5 32B Instruct
+print_info: vocab type       = BPE
+print_info: n_vocab          = 152064
+print_info: n_merges         = 151387
+print_info: BOS token        = 151643 '<|endoftext|>'
+print_info: EOS token        = 151645 '<|im_end|>'
+print_info: EOT token        = 151645 '<|im_end|>'
+print_info: PAD token        = 151643 '<|endoftext|>'
+print_info: LF token         = 198 'Ċ'
+print_info: FIM PRE token    = 151659 '<|fim_prefix|>'
+print_info: FIM SUF token    = 151661 '<|fim_suffix|>'
+print_info: FIM MID token    = 151660 '<|fim_middle|>'
+print_info: FIM PAD token    = 151662 '<|fim_pad|>'
+print_info: FIM REP token    = 151663 '<|repo_name|>'
+print_info: FIM SEP token    = 151664 '<|file_sep|>'
+print_info: EOG token        = 151643 '<|endoftext|>'
+print_info: EOG token        = 151645 '<|im_end|>'
+print_info: EOG token        = 151662 '<|fim_pad|>'
+print_info: EOG token        = 151663 '<|repo_name|>'
+print_info: EOG token        = 151664 '<|file_sep|>'
+print_info: max token length = 256
+llama_model_load: vocab only - skipping tensors
+time=2026-11-30T21:28:55.552Z level=INFO source=server.go:410 msg="starting llama server" cmd="/usr/local/bin/ollama runner --model /root/.ollama/models/blobs/sha256-eabc98a9bcbfce7fd70f3e07de599f8fda98120fefed5881934161ede8bd1a41 --ctx-size 8192 --batch-size 512 --n-gpu-layers 65 --threads 2 --parallel 1 --tensor-split 33,32 --port 34677"
+time=2026-11-30T21:28:55.552Z level=INFO source=sched.go:452 msg="loaded runners" count=1
+time=2026-11-30T21:28:55.552Z level=INFO source=server.go:589 msg="waiting for llama runner to start responding"
+time=2026-11-30T21:28:55.552Z level=INFO source=server.go:623 msg="waiting for server to become available" status="llm server not responding"
+time=2026-11-30T21:28:55.572Z level=INFO source=runner.go:853 msg="starting go runner"
+load_backend: loaded CPU backend from /usr/local/lib/ollama/libggml-cpu-skylakex.so
+ggml_cuda_init: GGML_CUDA_FORCE_MMQ:    no
+ggml_cuda_init: GGML_CUDA_FORCE_CUBLAS: no
+ggml_cuda_init: found 2 CUDA devices:
+  Device 0: Tesla T4, compute capability 7.5, VMM: yes
+  Device 1: Tesla T4, compute capability 7.5, VMM: yes
+load_backend: loaded CUDA backend from /usr/local/lib/ollama/cuda_v12/libggml-cuda.so
+time=2026-11-30T21:28:55.961Z level=INFO source=ggml.go:103 msg=system CPU.0.SSE3=1 CPU.0.SSSE3=1 CPU.0.AVX=1 CPU.0.AVX2=1 CPU.0.F16C=1 CPU.0.FMA=1 CPU.0.BMI2=1 CPU.0.AVX512=1 CPU.0.LLAMAFILE=1 CPU.1.LLAMAFILE=1 CUDA.0.ARCHS=500,600,610,700,750,800,860,870,890,900,1200 CUDA.0.USE_GRAPHS=1 CUDA.0.PEER_MAX_BATCH_SIZE=128 CUDA.1.ARCHS=500,600,610,700,750,800,860,870,890,900,1200 CUDA.1.USE_GRAPHS=1 CUDA.1.PEER_MAX_BATCH_SIZE=128 compiler=cgo(gcc)
+time=2026-11-30T21:28:55.972Z level=INFO source=runner.go:913 msg="Server listening on 127.0.0.1:34677"
+time=2026-11-30T21:28:56.054Z level=INFO source=server.go:623 msg="waiting for server to become available" status="llm server loading model"
+llama_model_load_from_file_impl: using device CUDA0 (Tesla T4) - 14806 MiB free
+llama_model_load_from_file_impl: using device CUDA1 (Tesla T4) - 14806 MiB free
+llama_model_loader: loaded meta data with 34 key-value pairs and 771 tensors from /root/.ollama/models/blobs/sha256-eabc98a9bcbfce7fd70f3e07de599f8fda98120fefed5881934161ede8bd1a41 (version GGUF V3 (latest))
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = qwen2
+llama_model_loader: - kv   1:                               general.type str              = model
+llama_model_loader: - kv   2:                               general.name str              = Qwen2.5 32B Instruct
+llama_model_loader: - kv   3:                           general.finetune str              = Instruct
+llama_model_loader: - kv   4:                           general.basename str              = Qwen2.5
+llama_model_loader: - kv   5:                         general.size_label str              = 32B
+llama_model_loader: - kv   6:                            general.license str              = apache-2.0
+llama_model_loader: - kv   7:                       general.license.link str              = https://huggingface.co/Qwen/Qwen2.5-3...
+llama_model_loader: - kv   8:                   general.base_model.count u32              = 1
+llama_model_loader: - kv   9:                  general.base_model.0.name str              = Qwen2.5 32B
+llama_model_loader: - kv  10:          general.base_model.0.organization str              = Qwen
+llama_model_loader: - kv  11:              general.base_model.0.repo_url str              = https://huggingface.co/Qwen/Qwen2.5-32B
+llama_model_loader: - kv  12:                               general.tags arr[str,2]       = ["chat", "text-generation"]
+llama_model_loader: - kv  13:                          general.languages arr[str,1]       = ["en"]
+llama_model_loader: - kv  14:                          qwen2.block_count u32              = 64
+llama_model_loader: - kv  15:                       qwen2.context_length u32              = 32768
+llama_model_loader: - kv  16:                     qwen2.embedding_length u32              = 5120
+llama_model_loader: - kv  17:                  qwen2.feed_forward_length u32              = 27648
+llama_model_loader: - kv  18:                 qwen2.attention.head_count u32              = 40
+llama_model_loader: - kv  19:              qwen2.attention.head_count_kv u32              = 8
+llama_model_loader: - kv  20:                       qwen2.rope.freq_base f32              = 1000000.000000
+llama_model_loader: - kv  21:     qwen2.attention.layer_norm_rms_epsilon f32              = 0.000001
+llama_model_loader: - kv  22:                          general.file_type u32              = 15
+llama_model_loader: - kv  23:                       tokenizer.ggml.model str              = gpt2
+llama_model_loader: - kv  24:                         tokenizer.ggml.pre str              = qwen2
+llama_model_loader: - kv  25:                      tokenizer.ggml.tokens arr[str,152064]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+llama_model_loader: - kv  26:                  tokenizer.ggml.token_type arr[i32,152064]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+llama_model_loader: - kv  27:                      tokenizer.ggml.merges arr[str,151387]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+llama_model_loader: - kv  28:                tokenizer.ggml.eos_token_id u32              = 151645
+llama_model_loader: - kv  29:            tokenizer.ggml.padding_token_id u32              = 151643
+llama_model_loader: - kv  30:                tokenizer.ggml.bos_token_id u32              = 151643
+llama_model_loader: - kv  31:               tokenizer.ggml.add_bos_token bool             = false
+llama_model_loader: - kv  32:                    tokenizer.chat_template str              = {%- if tools %}\n    {{- '<|im_start|>...
+llama_model_loader: - kv  33:               general.quantization_version u32              = 2
+llama_model_loader: - type  f32:  321 tensors
+llama_model_loader: - type q4_K:  385 tensors
+llama_model_loader: - type q6_K:   65 tensors
+print_info: file format = GGUF V3 (latest)
+print_info: file type   = Q4_K - Medium
+print_info: file size   = 18.48 GiB (4.85 BPW) 
+load: special tokens cache size = 22
+load: token to piece cache size = 0.9310 MB
+print_info: arch             = qwen2
+print_info: vocab_only       = 0
+print_info: n_ctx_train      = 32768
+print_info: n_embd           = 5120
+print_info: n_layer          = 64
+print_info: n_head           = 40
+print_info: n_head_kv        = 8
+print_info: n_rot            = 128
+print_info: n_swa            = 0
+print_info: n_swa_pattern    = 1
+print_info: n_embd_head_k    = 128
+print_info: n_embd_head_v    = 128
+print_info: n_gqa            = 5
+print_info: n_embd_k_gqa     = 1024
+print_info: n_embd_v_gqa     = 1024
+print_info: f_norm_eps       = 0.0e+00
+print_info: f_norm_rms_eps   = 1.0e-06
+print_info: f_clamp_kqv      = 0.0e+00
+print_info: f_max_alibi_bias = 0.0e+00
+print_info: f_logit_scale    = 0.0e+00
+print_info: f_attn_scale     = 0.0e+00
+print_info: n_ff             = 27648
+print_info: n_expert         = 0
+print_info: n_expert_used    = 0
+print_info: causal attn      = 1
+print_info: pooling type     = 0
+print_info: rope type        = 2
+print_info: rope scaling     = linear
+print_info: freq_base_train  = 1000000.0
+print_info: freq_scale_train = 1
+print_info: n_ctx_orig_yarn  = 32768
+print_info: rope_finetuned   = unknown
+print_info: ssm_d_conv       = 0
+print_info: ssm_d_inner      = 0
+print_info: ssm_d_state      = 0
+print_info: ssm_dt_rank      = 0
+print_info: ssm_dt_b_c_rms   = 0
+print_info: model type       = 32B
+print_info: model params     = 32.76 B
+print_info: general.name     = Qwen2.5 32B Instruct
+print_info: vocab type       = BPE
+print_info: n_vocab          = 152064
+print_info: n_merges         = 151387
+print_info: BOS token        = 151643 '<|endoftext|>'
+print_info: EOS token        = 151645 '<|im_end|>'
+print_info: EOT token        = 151645 '<|im_end|>'
+print_info: PAD token        = 151643 '<|endoftext|>'
+print_info: LF token         = 198 'Ċ'
+print_info: FIM PRE token    = 151659 '<|fim_prefix|>'
+print_info: FIM SUF token    = 151661 '<|fim_suffix|>'
+print_info: FIM MID token    = 151660 '<|fim_middle|>'
+print_info: FIM PAD token    = 151662 '<|fim_pad|>'
+print_info: FIM REP token    = 151663 '<|repo_name|>'
+print_info: FIM SEP token    = 151664 '<|file_sep|>'
+print_info: EOG token        = 151643 '<|endoftext|>'
+print_info: EOG token        = 151645 '<|im_end|>'
+print_info: EOG token        = 151662 '<|fim_pad|>'
+print_info: EOG token        = 151663 '<|repo_name|>'
+print_info: EOG token        = 151664 '<|file_sep|>'
+print_info: max token length = 256
+load_tensors: loading model tensors, this can take a while... (mmap = true)
+load_tensors: offloading 64 repeating layers to GPU
+load_tensors: offloading output layer to GPU
+load_tensors: offloaded 65/65 layers to GPU
+load_tensors:        CUDA0 model buffer size =  9211.25 MiB
+load_tensors:        CUDA1 model buffer size =  9297.10 MiB
+load_tensors:   CPU_Mapped model buffer size =   417.66 MiB
+llama_context: constructing llama_context
+llama_context: n_seq_max     = 1
+llama_context: n_ctx         = 8192
+llama_context: n_ctx_per_seq = 8192
+llama_context: n_batch       = 512
+llama_context: n_ubatch      = 512
+llama_context: causal_attn   = 1
+llama_context: flash_attn    = 0
+llama_context: freq_base     = 1000000.0
+llama_context: freq_scale    = 1
+llama_context: n_ctx_per_seq (8192) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+llama_context:  CUDA_Host  output buffer size =     0.60 MiB
+init: kv_size = 8192, offload = 1, type_k = 'f16', type_v = 'f16', n_layer = 64, can_shift = 1
+init:      CUDA0 KV buffer size =  1056.00 MiB
+init:      CUDA1 KV buffer size =   992.00 MiB
+llama_context: KV self size  = 2048.00 MiB, K (f16): 1024.00 MiB, V (f16): 1024.00 MiB
+llama_context: pipeline parallelism enabled (n_copies=4)
+llama_context:      CUDA0 compute buffer size =   784.01 MiB
+llama_context:      CUDA1 compute buffer size =   784.02 MiB
+llama_context:  CUDA_Host compute buffer size =    74.02 MiB
+llama_context: graph nodes  = 2374
+llama_context: graph splits = 3
+time=2026-11-30T21:29:01.829Z level=INFO source=server.go:628 msg="llama runner started in 6.28 seconds"
+[GIN] 2026/11/30 - 21:30:02 | 200 |         1m10s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:30:02.874Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:30:27 | 200 | 24.739745686s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:30:27.615Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:30:43 | 200 | 15.714195321s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:30:43.347Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:31:18 | 200 | 35.292043878s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:31:18.644Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:31:39 | 200 | 20.493108039s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:31:39.140Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:31:48 | 200 |  9.789976156s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:31:48.939Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:32:30 | 200 | 41.438116269s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:32:30.385Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:32:53 | 200 |  22.68759207s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:32:53.073Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:33:03 | 200 | 10.869773493s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:33:03.952Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:33:39 | 200 | 35.897020425s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:33:39.854Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:33:56 | 200 | 16.972775654s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:33:56.831Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:34:06 | 200 |  9.336705053s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:34:06.174Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:34:45 | 200 | 39.491995649s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:34:45.672Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:35:06 | 200 | 20.964310901s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:35:06.641Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:35:18 | 200 | 11.923070245s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:35:18.577Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:36:08 | 200 | 50.204059147s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:36:08.783Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:36:34 | 200 | 25.684299583s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:36:34.472Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:36:47 | 200 | 13.318610377s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:36:47.808Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:37:25 | 200 | 37.377522461s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:37:25.187Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:37:46 | 200 | 21.439412942s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:37:46.630Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:37:57 | 200 | 10.465345853s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:37:57.104Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:38:43 | 200 | 46.158599209s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:38:43.268Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:39:09 | 200 | 25.751062268s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:39:09.025Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:39:21 | 200 | 12.892287844s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:39:21.926Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:39:54 | 200 | 32.839832034s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:39:54.772Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:40:12 | 200 | 17.948420007s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:40:12.724Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:40:19 | 200 |    6.9159597s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:40:19.645Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:40:56 | 200 | 36.546251103s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:40:56.196Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:41:17 | 200 | 20.905745457s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:41:17.108Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:41:23 | 200 |  6.368783622s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:41:23.485Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:41:59 | 200 | 36.412647502s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:41:59.904Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:42:20 | 200 | 20.885708987s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:42:20.795Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:42:27 | 200 |  6.234388473s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:42:27.039Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:43:16 | 200 | 49.878890372s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:43:16.920Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:43:42 | 200 | 25.799587009s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:43:42.725Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:43:54 | 200 | 11.885445693s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:43:54.616Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:44:50 | 200 | 55.433076769s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:44:50.054Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:45:16 | 200 | 26.806886426s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:45:16.869Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:45:30 | 200 | 14.090906522s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:45:30.965Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:46:09 | 200 | 38.490872659s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:46:09.460Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:46:33 | 200 | 24.298103137s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:46:33.763Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:46:39 | 200 |  6.079587464s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:46:39.853Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:47:17 | 200 | 37.608766634s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:47:17.464Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:47:37 | 200 | 20.509091458s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:47:37.980Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:47:50 | 200 |   12.3251557s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:47:50.310Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:48:37 | 200 | 46.999730436s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:48:37.316Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:49:03 | 200 | 26.591995424s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:49:03.913Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:49:18 | 200 | 14.977520509s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:49:18.906Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:50:07 | 200 | 49.078775733s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:50:07.990Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:50:34 | 200 | 26.385575561s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:50:34.395Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:50:48 | 200 | 14.029714887s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:50:48.423Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:51:35 | 200 | 47.035752044s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:51:35.464Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:52:01 | 200 | 26.076500213s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:52:01.544Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:52:12 | 200 | 11.043734786s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:52:12.599Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:52:56 | 200 | 44.226730734s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:52:56.831Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:53:18 | 200 | 21.274438719s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:53:18.109Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:53:33 | 200 | 15.401202108s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:53:33.525Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:54:21 | 200 | 48.223034567s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:54:21.751Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:54:47 | 200 | 25.429149956s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:54:47.188Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:55:00 | 200 | 13.025117184s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:55:00.223Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:55:37 | 200 |  37.25319387s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:55:37.481Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:56:00 | 200 | 22.729948413s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:56:00.217Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:56:14 | 200 | 14.699866777s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:56:14.930Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:57:12 | 200 | 57.538251959s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:57:12.470Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:57:39 | 200 | 27.042989113s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:57:39.521Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:57:51 | 200 | 11.506675204s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:57:51.036Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:58:32 | 200 | 41.037037507s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:58:32.077Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:58:55 | 200 | 23.649404641s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:58:55.732Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:59:07 | 200 | 12.144643251s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:59:07.887Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 21:59:40 | 200 | 32.535129854s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T21:59:40.430Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:00:01 | 200 | 20.593040497s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:00:01.026Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:00:12 | 200 | 11.180050906s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:00:12.215Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:01:02 | 200 | 50.144923552s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:01:02.365Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:01:29 | 200 | 26.891219266s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:01:29.265Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:01:41 | 200 | 12.001393534s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:01:41.282Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:02:28 | 200 |  46.96980479s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:02:28.258Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:02:54 | 200 | 25.862666643s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:02:54.129Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:03:01 | 200 |  6.970151695s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:03:01.107Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:03:43 | 200 | 42.904879988s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:03:44.018Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:04:07 | 200 | 23.285776668s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:04:07.310Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:04:21 | 200 |  13.73155249s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:04:21.057Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:05:03 | 200 | 42.077445562s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:05:03.141Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:05:25 | 200 | 22.277235449s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:05:25.428Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:05:36 | 200 | 11.129615705s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:05:36.572Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:06:14 | 200 | 37.558906627s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:06:14.135Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:06:34 | 200 | 20.299267774s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:06:34.442Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:06:47 | 200 | 12.865198893s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:06:47.316Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:07:25 | 200 | 38.080887918s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:07:25.401Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:07:45 | 200 | 20.125480393s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:07:45.533Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:07:55 | 200 |  9.772908698s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:07:55.315Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:08:49 | 200 | 54.208109859s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:08:49.531Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:09:15 | 200 | 25.495966502s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:09:15.032Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:09:27 | 200 | 12.836825667s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:09:27.876Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:10:36 | 200 |          1m8s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:10:36.032Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:11:07 | 200 | 31.883950475s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:11:07.923Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:11:22 | 200 | 15.085264462s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:11:23.017Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:12:01 | 200 | 38.099923359s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:12:01.124Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:12:21 | 200 | 20.828394513s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:12:21.973Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:12:38 | 200 | 16.651112016s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:12:38.630Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:13:36 | 200 | 57.502652239s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:13:36.143Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:14:02 | 200 | 26.878489313s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:14:03.024Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:14:16 | 200 | 13.955713241s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:14:16.990Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:15:09 | 200 | 52.631873205s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:15:09.628Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:15:35 | 200 | 25.673668312s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:15:35.307Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:15:50 | 200 | 14.935455473s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:15:50.255Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:16:25 | 200 | 35.610296804s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:16:25.872Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:16:46 | 200 | 20.729305553s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:16:46.607Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:17:01 | 200 | 14.509818199s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:17:01.127Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:17:53 | 200 | 52.596415234s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:17:53.731Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:18:25 | 200 | 31.708245981s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:18:25.443Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:18:37 | 200 | 11.662277476s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:18:37.120Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:19:29 | 200 |  52.40009436s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:19:29.527Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:19:57 | 200 | 27.787571525s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:19:57.323Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:20:11 | 200 | 14.088878999s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:20:11.426Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:20:55 | 200 | 44.564009216s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:20:55.995Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:21:23 | 200 | 27.822458161s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:21:23.826Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:21:34 | 200 | 11.173244889s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:21:35.007Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:22:28 | 200 | 53.071042717s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:22:28.086Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:22:54 | 200 | 26.857541575s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:22:54.947Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:23:10 | 200 | 15.212899544s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:23:10.169Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:24:05 | 200 | 55.503356522s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:24:05.681Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:24:31 | 200 | 26.280864682s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:24:31.967Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:24:43 | 200 | 12.024626467s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:24:44.000Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:25:36 | 200 | 52.709033565s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:25:36.719Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:26:03 | 200 | 27.085841889s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:26:03.811Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:26:18 | 200 | 14.229042278s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:26:18.051Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:27:05 | 200 | 47.144072245s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:27:05.199Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:27:26 | 200 | 21.456004861s |       127.0.0.1 | POST     "/api/chat"
+time=2026-11-30T22:27:26.665Z level=WARN source=ggml.go:152 msg="key not found" key=general.alignment default=32
+[GIN] 2026/11/30 - 22:27:37 | 200 | 11.084253062s |       127.0.0.1 | POST     "/api/chat"

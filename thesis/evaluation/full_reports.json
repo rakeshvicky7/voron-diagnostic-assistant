@@ -1,0 +1,767 @@
+{
+ "R15": {
+  "set": "test_B",
+  "report": "During fast travel moves the print pauses by itself at random points, although filament is still loaded. The printer is an LDO V0 kit (S1+ version). The toolhead is a Dragon Burner with an Orbiter v2 extruder and a Revo hotend with a Diamondback nozzle. The printer uses sensorless homing with driver_SGTHRS 90 from the LDO configuration. The pauses started after I raised max_velocity to 300; with max_velocity at 270 or below it does not happen. The print pauses at random points; there is no error message explaining why. The pauses happen during fast travel moves. Filament is still loaded and feeding when the print pauses. The electronics bay is not overheating; the Pi and Pico have extra fans and stay around 58 C at most while the chamber is about 62 C. My hotend setup can melt about 25.6 mm3/s of eSun ABS, so the speed is within its flow limit. A filament runout sensor is installed and enabled in the filament path.",
+  "accepted": [
+   "filament_runout_sensor",
+   "firmware_config_macros"
+  ],
+  "primary": "filament_runout_sensor"
+ },
+ "R16": {
+  "set": "test_B",
+  "report": "Strong ghosting on prints that input shaping cannot remove; the Y resonance chart shows a large spike that looks like it belongs to X. The printer is a V0.2 R1 built from a Siboor kit. The input shaper charts look much worse than the ones other people post. Prints show ghosting no matter which input shaper settings I use, including the recommended ones. The Y resonance chart shows a large spike that looks like it belongs to the X axis. The belt check macro always reports a hardware issue. Parts are dimensionally fine and fit at 0.1 mm tolerance; the problem is cosmetic. I installed new Gates belts of the same length (counted the teeth) and it did not fix it. I tried belt tensions from under 110 Hz up to 115 Hz with no real change. I swapped the A/B motors and later put the stock ones back; no improvement. I fitted brand new pulleys on A and B; no improvement. I checked the belt path and the idlers and found nothing wrong. I found and fixed a loose bolt in the print head, which reduced some noise and vibration but did not fix the ghosting. I tightened the rest of the printer and found little else loose. Moving the printer onto a solid counter helped a little but not much. The frame was built square on a flat surface; I have not torn it down to recheck. Once, when the hotend wiring was pressing on the belts and restricting the head, I got a near-perfect chart.",
+  "accepted": [
+   "x_linear_rail",
+   "y_linear_rails"
+  ],
+  "primary": "x_linear_rail"
+ },
+ "R17": {
+  "set": "test_B",
+  "report": "Sometimes when the hotend starts heating the whole power supply switches off and the printer restarts. The hotend is an E3D Revo that is only a few months old, mounted on a V0 with an SKR board. Sometimes when the hotend starts heating the power supply goes into a failsafe restart and the printer reboots. It does not happen every time the hotend is heated. It happens whether or not the bed is heating at the same time. It happens no matter how the temperature is set: from OctoPrint, by starting a print, or from the V0 USB display. It behaves as if the power supply detects a short. Once the hotend has heated up and the print is running, I have not had any failed prints or faults. I first suspected the screw terminals on the SKR board. Unclipping and reclipping a connector in the hotend wiring seemed to make things return to normal for a while.",
+  "accepted": [
+   "hotend_heater",
+   "umbilical_wiring"
+  ],
+  "primary": "hotend_heater"
+ },
+ "R18": {
+  "set": "test_B",
+  "report": "After about 100 hours, toolhead functions drop out at random: the hotend temperature reading jumps and the hotend fan stops when the head moves. The printer is a Voron 0.2 with the full R1 upgrade. It has a Dragon ST hotend and a Kirigami bed. It uses the standard umbilical with strain relief at the hotend side. The printer has about 258 hours of printing on it and otherwise runs very well. After a new umbilical cable is fitted it runs fine for up to about a hundred hours, then the problem returns. The problem gets gradually worse until the printer cannot print at all. I have replaced the umbilical cable three times in about 250 hours of printing, and each time the problem came back. Klipper reported errors because the hotend temperature reading spiked as if the thermistor lost connection. Another time I could hear the hotend fan stop when the head moved in certain directions. The dropouts are intermittent and look a little different each time. During one episode a heater died, and during another the hotend fan died.",
+  "accepted": [
+   "hotend_fan",
+   "hotend_thermistor",
+   "umbilical_wiring"
+  ],
+  "primary": "umbilical_wiring"
+ },
+ "R19": {
+  "set": "test_B",
+  "report": "Layer shifts appear late in the print, and the X/Y motors are very hot to the touch. Before this the prints were flawless. The problem started when I began printing a new set of parts (for an MPCNC). The layer shifts appear late in the print. The model is about 5 x 5 cm with 45% infill. The shift happens exactly at the height where a hole is bridged over. The shift was about 0.8 mm. When the print finishes the X and Y motors are so hot you don't want to touch them. The motors are silent while printing. Microsteps are set to 32. I have Klipper TMC Autotune installed. Blowing fans on the motors cooled them down but did not stop the layer shifts.",
+  "accepted": [
+   "firmware_config_macros",
+   "slicer_settings",
+   "xy_motors_drivers"
+  ],
+  "primary": "slicer_settings"
+ },
+ "R20": {
+  "set": "test_B",
+  "report": "When homing or jogging one axis the other axis also moves; prints come out skewed and the head crashes into the frame. The printer is a Voron 0.2 Formbot kit with an SKR Pico board and a BTT Pi v1.2 as the host. The toolhead is a Stealthburner and the X/Y motors are MOONS steppers. I went through the calibration steps: stepper buzz, PID, e-steps, z-offset, bed screws and sensorless homing tuning. Homing looks like it completes correctly and sensorless homing finishes fine. While homing one axis, the other axis also moves slightly. When I jog one axis 100 mm or 10 mm from the dashboard, both axes move. On the first print, after homing the head drove into the front of the frame and then into the side, as if it ignored the endstop. The first test print came out slanted/skewed. There is no binding or grinding in the motion system. The belts are routed correctly and run on the pulleys; belt tension is about 110 Hz. During stepper buzz on X only one pulley turns, but the other pulley shows a very slight nudge. I marked the motor shafts and pulleys and the shafts do not slip inside the pulleys; grub screws have threadlocker. I started from another builder's printer.cfg for the same kit and made some changes to it.",
+  "accepted": [
+   "firmware_config_macros",
+   "xy_motors_drivers"
+  ],
+  "primary": "xy_motors_drivers"
+ },
+ "R21": {
+  "set": "test_B",
+  "report": "X shows strong ringing and a much worse resonance result than Y. The printer is a Voron V0.2 that I built recently; the build went without problems. After tuning, normal prints come out well. The resonance test recommends more than double the acceleration for Y compared with X. Y comes out around 15k acceleration while X is only around 7k. Above about 8k acceleration I get bad ringing on X moves. I checked belt tension, gantry, rails and the complete toolhead with no improvement. I checked the frame fixing points, skirts and feet, and the kirigami bed and bed plate. Testing with the top hat, front door, side panels, rear panel and DIN rail on and off made no difference. Mounting the accelerometer on the back of the strain relief or on the toolhead gives almost identical results. The same accelerometer mount on another V0.1 gave good results (about 18k X and 12k Y). The A/B motor run current was set a little on the high side.",
+  "accepted": [
+   "toolhead",
+   "umbilical_wiring"
+  ],
+  "primary": "umbilical_wiring"
+ },
+ "R22": {
+  "set": "test_B",
+  "report": "On the first heat-up the extruder jams and the hotend mounting adapter has melted. The printer is a new Formbot V0.2 kit build with a Dragon HF hotend. The problem appeared the very first time I heated the hotend. The extruder jammed in odd ways and eventually no filament would move in either direction even at temperature. When I took it apart, the plastic hotend mounting adapter had melted and the hotend could wobble. The PTFE tube had come out of the hotend because it only goes in about 1 mm. Molten plastic had squeezed out between the hotend and the adapter. The printed parts came with the kit and are ABS+. I noticed the cooling fans were not running while it was heating. Moving the fan slider in Mainsail produces no movement of the fan at all.",
+  "accepted": [
+   "heatbreak_ptfe",
+   "hotend_fan",
+   "umbilical_wiring"
+  ],
+  "primary": "hotend_fan"
+ },
+ "R23": {
+  "set": "test_B",
+  "report": "Z homes once, moves away from the switch, then makes a loud ratcheting noise and will not move further; it grinds after a few millimetres. This is a newly completed V0.2 build that I am still calibrating. The steppers are from the LDO stepper kit. When homing, Z moves down, touches the Z endstop and backs off normally. After backing off, Z makes a loud ratcheting sound and will not move any further. If I command Z 1 mm at a time it moves for about 5 to 10 mm and then grinds. The Z config settings look OK to me. I have not yet found anything defective; I wondered whether the stepper itself is bad.",
+  "accepted": [
+   "firmware_config_macros",
+   "z_motor_leadscrew",
+   "z_rails"
+  ],
+  "primary": "z_motor_leadscrew"
+ },
+ "R24": {
+  "set": "test_B",
+  "report": "Print stopped mid-way; afterwards the extruder makes a loud rattle and the gears only twitch back and forth instead of turning. The printer is an LDO V0.1 upgraded to V0.2 with an SKR Pico board, built about three months ago. It printed fine for about two months. The printer stopped in the middle of an ABS print. After rebooting, the log showed 'mcu 'mcu': Serial connection closed', 'Timeout on connect' and 'Wait for identify_response'. Since then the extruder makes a really loud rattle when it should extrude. When I command an extrude or retract the gears only twitch back and forth instead of turning. Re-tightening all the screws did not help. I took the extruder apart and checked the gears; nothing was stuck and they turn freely and smoothly by hand. The motor still makes the noise when it runs detached from the toolhead. Measured at the cable going to the toolhead, coil pins 1-2 read 2.3 ohms and pins 3-4 read 2.4 ohms. When I plug the extruder motor directly into the SKR Pico it works correctly. I do not have an oscilloscope to check the driver signals.",
+  "accepted": [
+   "extruder_motor",
+   "umbilical_wiring"
+  ],
+  "primary": "umbilical_wiring"
+ },
+ "R25": {
+  "set": "test_B",
+  "report": "Z homing fails with 'endstop z still triggered after retract'; the motor sounds like it is turning but the bed does not move up off the switch. The printer is a newly built LDO Voron 0.2 kit, still in the setup and calibration phase. Homing Z fails with the error 'Endstop z still triggered after retract'. The bed hits the Z switch, I hear the switch click and the bed stops immediately. The motor makes the noise as if it is trying to retract, but the bed does not move away from the switch. The Z endstop shows open and changes to triggered when I press it by hand in the endstop query. The first Z motor and leadscrew bound up when the bed was at the bottom; LDO sent a replacement with an uncoated screw and that one no longer binds. Changing the homing retract distance to 10 mm did not help. Changing the Z microsteps to 16 did not help. Gently pushing the bed up from underneath with a finger during the retract did not help. With the motor disabled, turning it by hand moves the bed normally and smoothly, many times over. I use the LDO-supplied config for the 0.2, changed only the MCU serial and the settings above; others found nothing wrong in it. After a failed home I cannot move the bed because every command asks to home first.",
+  "accepted": [
+   "z_endstop",
+   "z_motor_leadscrew",
+   "z_rails"
+  ],
+  "primary": "z_rails"
+ },
+ "R26": {
+  "set": "test_B",
+  "report": "At start-up X homing fails with 'No trigger on x after full movement' and the head keeps pushing into the rear right corner. The printer is a new FYSETC Voron 0.2 Pro R1 kit with the preloaded Catalyst board. On boot I get the error 'No trigger on x after full movement'. The X axis keeps pushing the toolhead into the rear right side. X and Y use sensorless homing, which should be active by default. The X axis does move at boot, it just never registers a trigger. Y homes fine with sensorless homing; only X fails. Z uses a physical Z endstop and works fine. I did not change anything in the config files from the FYSETC GitHub; there are no jumpers mentioned for sensorless homing. Separately, the bed and nozzle heaters do not heat up and error out when I set temperatures manually.",
+  "accepted": [
+   "firmware_config_macros",
+   "xy_motors_drivers"
+  ],
+  "primary": "firmware_config_macros"
+ },
+ "R27": {
+  "set": "test_B",
+  "report": "About two out of three prints stop with driver errors: extruder 'reset' and X or Y 'undervoltage' GSTAT messages, usually 30+ minutes into the print. The printer is a FYSETC Voron 0.2 Pro R1 with the Catalyst board and TMC2209 drivers. Only about 1 out of 3 prints completes. Failed prints stop with GSTAT errors: the extruder driver reports 00000001 (reset) and the X or Y driver reports 00000004 (undervoltage). It happens 30 minutes or more into a print, not at the start. X and Y run current is 0.9 A and the extruder is 0.60 A. Replacing the Catalyst board did not help. The power supply is a Meanwell LRS-150-24; swapping it for another one did not help. The power supply connections look good. Lowering the driver run currents further did not help. I removed the LEDs and the problem still happens. I checked the power supply output with a multimeter.",
+  "accepted": [
+   "controller_board",
+   "extruder_motor",
+   "power_supply"
+  ],
+  "primary": "power_supply"
+ },
+ "R28": {
+  "set": "test_B",
+  "report": "Prints fail with hotend 'temperature out of range' errors; the temperature graph shows sharp dips and spikes even after replacing heater and thermistor. Prints were failing with hotend temperature out of range errors. I recrimped all the wires and the problem stayed. Continuity checks on the thermistor and heater cartridge were fine. Replacing both the heater and the thermistor and re-running PID did not really help. After raising max_error in verify_heater to 480 the prints no longer fail. The temperature graph still shows sharp dips and spikes during printing. The dips are faster than the hotend could physically change temperature. The printed parts look good despite the unstable reading. My other printer does not show this temperature behaviour.",
+  "accepted": [
+   "hotend_thermistor",
+   "umbilical_wiring"
+  ],
+  "primary": "umbilical_wiring"
+ },
+ "R29": {
+  "set": "test_B",
+  "report": "The extruder cannot grip the filament: filament slides through and gets no teeth marks even with full tension. The printer is a Formbot Voron 0.2 kit with the Mini Stealthburner (MiniSB) extruder. The problem shows up during the build check of feeding filament by hand through the gears. The filament passes through the extruder but the gears have no grip on it and it will not feed. The filament gets no teeth marks. The tension screw is screwed all the way in and the anti-squish part is backed all the way in. I reprinted the idler (guidler) and it did not help. I disassembled and reassembled the extruder several times and it did not help. The filament path is clear with no obstructions. The gear cutouts are lined up with the filament path and the gears mesh with each other. When the printer runs, extrusion is limited to low flow rates.",
+  "accepted": [
+   "extruder_gears_guidler",
+   "extruder_motor"
+  ],
+  "primary": "extruder_gears_guidler"
+ },
+ "R30": {
+  "set": "test_B",
+  "report": "Input-shaper calibration does not work: the accelerometer on the umbilical board gives no usable measurement. The printer is an LDO V0.2-S1 kit with the Picobilical umbilical toolhead board. The host is a Raspberry Pi 4. Input shaper calibration with the accelerometer on the Picobilical does not work. I used the LDO V0.2 printer.cfg with minor edits, for example the extruder direction was backwards. The LDO printer.cfg has nothing about the ADXL chip or input shaping, so I added that myself. The Pi will not boot unless I unplug one of the USB boards (SKR Pico or Picobilical) until after I switch the printer on. If I plug the board back in right after switching the printer on, everything else works. It does not matter which of the two USB boards I unplug at boot.",
+  "accepted": [
+   "firmware_config_macros",
+   "host_computer",
+   "umbilical_wiring"
+  ],
+  "primary": "host_computer"
+ },
+ "H01": {
+  "set": "test_C",
+  "report": "Prints keep stopping with 'Heater extruder not heating at expected rate'. I already replaced the whole extruder unit and it still happens. The printer is an Elegoo Neptune 4 Max running Klipper; it is my first printer. I have had this problem for months. The printer gets partway through bed levelling or printing and stops. The error is 'Heater extruder not heating at expected rate'. At the moment of the error the log shows target 210, temperature 184.9 and heater power at 100%. The temperature graph shows lots of very fast temperature jumps before the heater temperature drops away. I replaced the entire extruder/print head unit and the error still happens. It does not happen at one fixed point; it happens partway through levelling or printing.",
+  "accepted": [
+   "hotend_heater",
+   "umbilical_wiring"
+  ],
+  "primary": "umbilical_wiring"
+ },
+ "H02": {
+  "set": "test_C",
+  "report": "The hotend heater randomly cuts out during prints and Klipper stops with 'heater extruder not heating at expected rate'. The printer is brand new; I did a couple of good prints after calibration before the error appeared. The board is an SKR Mini E3 V3. Klipper stops with 'Heater extruder not heating at expected rate'. When I set 200 C the hotend climbs to about 185 C, the heater power drops a little as it approaches the target, and then the temperature stops rising completely. After it stops heating, the heater power goes back to 100% but the temperature does not respond. The temperature graph shows a sharp drop. It happened with no axis movement at all. I repeated it about 10 times and it happens at whatever target temperature I set, right as it approaches the target. All the hotend wires run in a single ribbon cable to the toolhead. The ribbon cable often comes loose from its clamp, and once it was dragged across the hot bed for a couple of hours during a print.",
+  "accepted": [
+   "hotend_heater",
+   "umbilical_wiring"
+  ],
+  "primary": "umbilical_wiring"
+ },
+ "H03": {
+  "set": "test_C",
+  "report": "Klipper shuts down with 'ADC out of range'. I changed the heater cartridge but nothing changed. The printer is a custom Ender 6 with the stock board and a Raspberry Pi 3B+. The error is: MCU 'mcu' shutdown: ADC out of range. Klipper also reports: Sensor 'extruder' temperature -99.585 not in range 0.000:300.000. I have not been able to get rid of this error for about a month. I replaced the heater cartridge and nothing changed. The hotend is a Micro Swiss NG with a glass bead thermistor. The thermistor wire goes to a daughterboard on the toolhead. I checked the thermistor with a multimeter and it seemed OK to me.",
+  "accepted": [
+   "hotend_thermistor",
+   "umbilical_wiring"
+  ],
+  "primary": "hotend_thermistor"
+ },
+ "H04": {
+  "set": "test_C",
+  "report": "Since I replaced the mainboard I get 'heater_bed not heating at expected rate' and the bed stays cold. The board is a BTT SKR Mini E3 v2. The printer was bought used and already modified. The problem started after I installed a new mainboard and reinstalled Klipper. Klipper stops with 'Heater heater_bed not heating at expected rate'. In the log the bed temperature barely changes after the bed heater is switched on. The bed stays at room temperature. When I warmed the bed with a hair dryer, the bed temperature reading went up correctly.",
+  "accepted": [
+   "bed_heater",
+   "controller_board",
+   "dc_power_wiring"
+  ],
+  "primary": "bed_heater"
+ },
+ "H05": {
+  "set": "test_C",
+  "report": "My new build under-extrudes; walls are thin and have gaps even after calibrating. The printer is a new IDEX (Tridex) build from a kit. I switched to community printer configs instead of the ones supplied with the kit. I recently replaced the PZ probes with TAP and the toolhead was reworked for it. Before the swap to TAP, extrusion was fine. Extrusion is inconsistent: fine, then under-extruding for a while, then fine again. Solid infill on bottom and top layers shows a regular repeating pattern of under-extrusion. The TAP magnets do not seem to give any resistance when I lift the toolhead.",
+  "accepted": [
+   "extruder_gears_guidler",
+   "extruder_motor"
+  ],
+  "primary": "extruder_gears_guidler"
+ },
+ "H06": {
+  "set": "test_C",
+  "report": "Since I added bed mesh the nozzle digs into the bed at the start of the print, and in the wrong place. The printer is a Voron 2.4 with Afterburner, Clockwork 2, a BTT EBB CAN toolhead board and a Klicky probe. Printing was fine until I added bed mesh calibration to the print start. The bed mesh probing itself runs fine. When the print starts after the mesh, the nozzle digs into the bed. It starts printing in the wrong location, away from where the object is placed. It damaged part of my PEI sheet within about 10 minutes. When I remove the bed mesh from the start macro, the same print prints fine. Switching to KAMP adaptive bed mesh did not help; it still digs in and prints in the wrong place. My start macro homes, does quad gantry level, homes again, cleans the nozzle and runs CALIBRATE_Z before the mesh. I use the Z calibration (auto Z offset) plugin with a bed_xy_position set.",
+  "accepted": [
+   "firmware_config_macros"
+  ],
+  "primary": "firmware_config_macros"
+ },
+ "H07": {
+  "set": "test_C",
+  "report": "There is a strange vibration and buzzing noise on Y moves, and the extrusion looks bad too. The printer is a FYSETC V0.1 full kit, including the kit's printed parts. Earlier it skipped steps on travel moves; that was fixed, and it worked for about a week. After being transported (strapped in and secure) test prints started failing. On Y travel moves the printer resonates badly and the motors buzz. It sometimes skips steps on Y moves. The Y resonance test result is very noisy. The X axis works as expected and reaches 18k acceleration. Loosening the belts made it somewhat less bad, but they are now very slack and it still happens. I checked the frame for squareness and the fixings are tight but not over-tight. I checked belt alignment from the motors and all the bearings; none are clamped. The rails run smooth. I checked the gantry and the toolhead for play and found none. I rebuilt the whole motion system and it is still the same. Trying the printer on several different surfaces made no difference. The machine still runs stock speed and acceleration settings.",
+  "accepted": [
+   "firmware_config_macros",
+   "xy_belts",
+   "xy_motors_drivers"
+  ],
+  "primary": "firmware_config_macros"
+ },
+ "H08": {
+  "set": "test_C",
+  "report": "When I push the gantry by hand along Y it feels tight and catches in places. The printer is an LDO Voron Trident 300 kit with a Galileo extruder and Stealthburner toolhead. I fully disassembled the printer, reprinted all parts in ASA and reassembled it up to the X gantry stage. During the rebuild I installed the Trident pins mod and BFI idlers. With the X joint fasteners left slightly loose, the gantry runs smoothly front to back. When I tighten those fasteners lightly to moderately, the movement feels like the bearings are catching and not rolling along the Y rails. The frame is square to within about 0.5 mm. I have watched the usual YouTube de-racking videos. The printer had an unresolved extrusion or bed-level problem before and sat unused for six months or more.",
+  "accepted": [
+   "xy_pulleys_idlers",
+   "y_linear_rails"
+  ],
+  "primary": "y_linear_rails"
+ },
+ "H09": {
+  "set": "test_C",
+  "report": "The temperature readings are wrong, the hotend shows a value far from the real temperature even when cold. The thermistor is a 100K type taken from an older Monoprice Maker Select Plus, and I do not know its exact type. The hotend temperature reading used to work correctly. At room temperature (around 23 C) the hotend reads about 175 C. The reading wanders between about 125 C and 175 C without following what the hotend is really doing. The heater itself heats the block very quickly. PID calibration of the hotend gets interrupted at around 170 C. I redid the wiring, which had been poor, and the same wrong readings came back. After rewiring everything it worked briefly and then the wrong readings returned.",
+  "accepted": [
+   "bed_thermistor",
+   "hotend_thermistor"
+  ],
+  "primary": "hotend_thermistor"
+ },
+ "H10": {
+  "set": "test_D",
+  "report": "Neither part cooling fan turns on. They make about 5 revolutions, then halt, and repeat that every 2-3 seconds. I can spin them by hand. The hotend fan is fine. The printer is a newly assembled V0.2 S-1 kit from Fabreeko with a mini Stealthburner toolhead. I noticed it on my first test cube: neither part cooling fan turns on. With a multimeter the part fan pins on the toolhead board read 12V at rest and 24V after M106 S255. The fans make about 5 revolutions, stop, and repeat that every 2-3 seconds. I can spin the fans freely by hand; nothing is catching. The hotend fan works normally. When I plug the part cooling fans into the hotend fan terminal they still don't work. When I plug the hotend fan into each part cooling fan terminal it runs. I swapped the ends of the umbilical cable and nothing changed; the plug was seated properly. The hotend is a very tight fit in the toolhead, so I can't easily get at the fan wires.",
+  "accepted": [
+   "part_cooling_fan"
+  ],
+  "primary": "part_cooling_fan"
+ },
+ "H11": {
+  "set": "test_D",
+  "report": "Whenever I set a hotend temperature it immediately does an mcu disconnect. Everything else works. I tried another power supply for the Pi and a different USB cable, no difference. The printer is newly built with a BTT Octopus board, a Raspberry Pi host and OctoPrint. The hotend is a Phaetus Dragon High Flow. Whenever I set a hotend temperature, the MCU immediately disconnects. Everything else on the printer works as expected. The log shows 'Got EOF when reading from device' before the shutdown. If I swap the heater and sensor pins in the config so the hotend is driven as the bed, the hotend heats fine but then the bed will not heat. Using an official Pi power supply instead of the kit one made no difference. A different USB cable between the Pi and the Octopus made no difference. Fresh OctoPi/Klipper installs with plenty of free memory and SD card space give the same result. It happens the same way on a Pi 3B and a Pi 4.",
+  "accepted": [
+   "hotend_fan",
+   "umbilical_wiring"
+  ],
+  "primary": "hotend_fan"
+ },
+ "H12": {
+  "set": "test_D",
+  "report": "I started warming up for a print today and found that the bed wasn't heating. It worked before. The printer is a Voron 2.4 with a Clockwork 2 extruder and Stealthburner. The bed did not heat when I started warming up for a print. The bed heater worked fine on previous prints. I found nothing suggesting a thermal runaway had happened. The rest of the printer powers up and works normally.",
+  "accepted": [
+   "bed_thermal_fuse"
+  ],
+  "primary": "bed_thermal_fuse"
+ },
+ "H13": {
+  "set": "test_D",
+  "report": "The filament will go through the extruder, the gears just don't have any grip, it will not feed. The tension screw is screwed all the way in. The printer is a Formbot Voron 0.2 kit with the Mini Stealthburner (MiniSB) extruder. I found it while doing the hand-feed check with no stepper attached, only the motor plate. The filament goes through the extruder but the gears do not grab it and it will not feed. The filament comes out without teeth marks. The tension screw is screwed all the way in and the anti-squish part is backed all the way in. Reprinting the idler (guidler) did not help. Disassembling and reassembling the extruder several times did not help. The filament path is clear. The gear cutouts are in the filament path and the gears mesh with each other.",
+  "accepted": [
+   "extruder_gears_guidler"
+  ],
+  "primary": "extruder_gears_guidler"
+ },
+ "H14": {
+  "set": "test_D",
+  "report": "It has an intermittent issue where it stops extruding and the extruder motor gets very hot. The printer is a Siboor Voron 0.2 R1 kit. Intermittently it stops extruding in the middle of printing. When it stops extruding, the extruder motor gets very hot. When the filament meets a little resistance it stops being pushed even though the motor keeps spinning. Pushing the filament into the hotend by hand works fine. Disassembling and reassembling the print head did not change it. I print PLA at 210 C.",
+  "accepted": [
+   "extruder_gears_guidler",
+   "extruder_motor"
+  ],
+  "primary": "extruder_gears_guidler"
+ },
+ "H15": {
+  "set": "test_D",
+  "report": "Severe and continuous layer shift in +x and +y after a couple of layers. It can start on the 2nd or the 15th layer, and once it starts it keeps drifting. I can hear skipping where the belt skips on one of the motors. It worked fine for 60 hours and started suddenly. The printer is a fairly new Formbot Voron 2.4 350 with Clockwork 2 extruder, Stealthburner, Moons steppers and TMC2209 drivers. The layer shift is in the +X and +Y direction and keeps drifting once it starts. It can start on the 2nd layer or the 15th layer; there is no fixed layer. I can hear skipping on at least one of the motors. It worked fine for about 60 hours of printing and then started suddenly, and it happens every print since. Raising run current from 1.0 A to 1.1 A and 1.2 A did not help. With the bed at 100 C the motors run quite hot; heatsinks are installed on the drivers. Belt tension checked with a spectrum analyzer and a frequency app seems OK. I cleaned and re-lubed the X rail and the Y rails; the X carriage runs freely but does not fall under gravity. Bending the cable chains and wires while moving X/Y did not provoke any fault. Marking belt and motor positions showed the right (A) motor seems to be the one losing position. The pulley grub screws were checked and re-Loctited, which did not fix it.",
+  "accepted": [
+   "xy_belts",
+   "xy_pulleys_idlers"
+  ],
+  "primary": "xy_belts"
+ },
+ "H16": {
+  "set": "test_D",
+  "report": "New build. On my first print the printhead skipped about 15 mm along X and along Y when printing the third layer, always at the same spot. I checked the grub screws on all motors and re-tensioned the belts, no change. The printer is a newly built LDO Voron 2.4 R2 Rev D. It has a Clockwork 2 extruder in a Stealthburner, a Revo hotend with a 0.6 mm nozzle, a Nitehawk toolhead board and a Leviathan 1.3 main board. On my first print the head shifted about 15 mm along X and along Y on the third layer. The shift looks like a physical skip of the motors or belts, not something commanded by the G-code. The shift always happens at the exact same spot: on the third layer at the top left corner. It happens with cubes, cylinders and at different positions on the bed, across dozens of attempts. Changing slicer speeds, infill, z-hop and nozzle temperature did not help. I checked the grub screws on all the motors and de-racked the gantry, with no change. I disassembled the Stealthburner, re-tensioned the XY and Z belts and recalibrated per the Voron docs, and the problem remained. When calibrating the extruder, the commanded extrusion length did not match what was actually extruded with the standard 50:10 gear ratio.",
+  "accepted": [
+   "extruder_motor",
+   "firmware_config_macros"
+  ],
+  "primary": "firmware_config_macros"
+ },
+ "H17": {
+  "set": "test_D",
+  "report": "I get random 'Timeout with MCU mcu', sometimes after a couple of minutes, sometimes after 24 hours, mostly in the middle of prints but once in standby. I tried different power supplies for the Raspberry, different USB cables and another SD card. The printer has a stock STM32F103 board with a Raspberry Pi 3B+ as host. I have been running Klipper for about 3 weeks. The error is 'Timeout with MCU 'mcu'' followed by 'Lost communication with MCU 'mcu''. It happens randomly, sometimes after a couple of minutes, sometimes after 24 hours. It mostly happens in the middle of prints, but once happened in standby. Different power supplies for the Raspberry Pi did not help. Different USB cables and isolating the 5V pin of the USB cable did not help. A different micro SD card and a different OS image (MainsailOS) did not help. Reflashing the firmware several times, including a prebuilt one, did not help. Lowering the baud rate from 250000 to 115200 made it less frequent but it still timed out after 3 days. dmesg shows 'ch341-uart ttyUSB0: usb_serial_generic_read_bulk_callback - urb stopped: -32' every time. dmesg also shows 'mmc1: Controller never released inhibit bit(s)' and brcmfmac sdio read failures.",
+  "accepted": [
+   "host_computer"
+  ],
+  "primary": "host_computer"
+ },
+ "H18": {
+  "set": "test_D",
+  "report": "Small parts print fine, but as soon as we print a longer flat layer we get gaps in the layer. We already cleaned the hotend and replaced the nozzle, the heater, the thermistor and the extruder motor. The printer printed PLA fine for the first couple of weeks; problems appeared once we moved to ABS. Earlier a defective hotend fan caused a meltdown of the hotend; we replaced the damaged parts and installed a new hotend fan. Small parts print fine, but longer flat layers have gaps. Filament is black eSun ABS+ 1.75 mm at 255 C hotend and 110 C bed. Doors are closed and the chamber is at 40-45 C, with part cooling, exhaust and Nevermore fans on. First layer height is 0.25 mm and later layers 0.2 mm. The hotend is a Dragon HF with a Clockwork 2 extruder, Octopus Pro, EBB SB2240 toolhead board. Cleaning the nozzle and fully disassembling and cleaning the hotend did not help. Replacing the nozzle (new 0.4 mm, tried 0.6 mm) did not help. Replacing the heater cartridge (45 W to 65 W) and the thermistor did not help. Inspecting and adjusting the extruder gears did not help. Replacing the extruder motor with an LDO motor did not help. Reflashing Klipper on all MCUs did not help. Raising the nozzle to 270 C and raising the first layer improved the first layer a bit, but higher layers are still incomplete.",
+  "accepted": [
+   "heatbreak_ptfe",
+   "hotend_fan"
+  ],
+  "primary": "hotend_fan"
+ },
+ "H19": {
+  "set": "test_E",
+  "report": "When homing Z the bed fails to retract and I get the error 'Endstop z still triggered after retract'. I can hear the switch click and the bed stops, the motor makes the right noise as though it tries to retract but nothing happens. With the motor off I can wind it by hand and it moves normally. The printer is a newly built LDO V0.2 kit in the setup phase. When homing Z I get 'Endstop z still triggered after retract'. The Z switch clicks clearly and the bed stops immediately when it hits it. The motor makes a noise as if trying to retract but the bed does not move. The first Z motor and leadscrew bound up at the bottom; LDO sent a replacement with an uncoated screw. Increasing the retract distance to 10 did not help. Changing microsteps to 16 did not help. Gently pushing the bed up from underneath during the retract did not help. With the motor disabled, turning it by hand moves the bed smoothly over the travel. Querying endstops shows the Z switch change from open to triggered when I press it manually. I use the LDO-provided config with only the MCU IDs changed. After the failed home I cannot move the bed because everything requires homing first.",
+  "accepted": [
+   "z_motor_leadscrew",
+   "z_rails"
+  ],
+  "primary": "z_rails"
+ },
+ "H20": {
+  "set": "test_E",
+  "report": "Sometimes when the hotend temperature is set to start heating, the power supply seems to go into a failsafe restart, as if it detects a short. It happens whether or not the bed is heating. If I unclip and reclip the connector of the hotend cable it seems to work again for a while. The printer is a V0 with an SKR board and a Revo hotend that is a few months old. Sometimes when the hotend temperature is set, the power supply restarts as if it detected a short. It happens whether or not the bed is heating. It happens no matter how the temperature is set: from Octoprint, from a print start or from the V0 display. It only happens at the moment heating starts. Once the hotend is heating and a print starts, I have had no failed prints or faults while printing. Unclipping and reclipping the connector between the short Revo cable and the cable to the SKR makes it work again for a while. At first I suspected the screw terminals on the SKR.",
+  "accepted": [
+   "hotend_heater",
+   "umbilical_wiring"
+  ],
+  "primary": "hotend_heater"
+ },
+ "H21": {
+  "set": "test_E",
+  "report": "It was printing fine, but all of a sudden the hotend temperature reading randomly spikes to 600 C and then I get an error. The temperature does not really reach that. I made sure there is no broken wire, and the same hotend works without spikes on my other printer. The printer is a newly finished build, completed two days ago. The hotend is a Rapido HF in a Stealthburner with a Clockwork 2 extruder and a toolhead PCB. It printed fine at first, then suddenly started showing temperature spikes. The hotend temperature reading randomly spikes to about 600 C and then the printer errors out. The hotend does not actually get that hot; only the reading jumps. I checked the wiring and found no broken wire. When I moved the whole hotend to my other printer, it ran with no spikes. The problem only happens on this printer. I looked over the harness and could not find anything obviously wrong. I have a spare toolhead PCB; a toolhead board failed on me once before after three months.",
+  "accepted": [
+   "hotend_thermistor",
+   "umbilical_wiring"
+  ],
+  "primary": "umbilical_wiring"
+ },
+ "H22": {
+  "set": "test_E",
+  "report": "The lead screw for the Z axis is not moving during homing. X and Y work fine. The Z motor only goes into hold at the end of the homing and does not buzz in the stepper test. The endstops read correctly. The printer is a Voron 0.1. At first I loaded a printer.cfg for a Voron 0.2, which has the Z endstop at the bottom. The problem appeared after I switched to the correct V0.1 printer.cfg. During homing X and Y work fine. The Z lead screw does not move during homing and there is no trigger on Z. The Z motor only locks into hold at the end of homing. STEPPER_BUZZ STEPPER=stepper_z produces no movement or buzz. QUERY_ENDSTOPS reports x, y and z all open and the endstops respond correctly.",
+  "accepted": [
+   "controller_board",
+   "firmware_config_macros"
+  ],
+  "primary": "firmware_config_macros"
+ },
+ "H23": {
+  "set": "test_E",
+  "report": "My first layer is irregular in a band that runs across X near the front of the bed. In that band every other line is squished well and every other line bulges up, depending on the direction the head moves. The middle of the bed prints fine. The bed is clean and level and the extruder is calibrated. The printer is a Voron V0.1 with an E3D V6 hotend and an Orbiter 2.0 extruder. It is a stock V0.1 with no probe, so no bed mesh is used. The first layer has an irregular band running roughly across X near the front of the bed, at about Y 10-40 mm. In that band every other line squishes well and every other line bulges up, depending on the direction of travel. Prints in the middle of the bed have a good first layer and good top layers. The bed and build plate are clean and flat. The extruder is calibrated for length and the flow is tuned with a calibration cube. In one corner the lines stick together in pairs, while the right side centre looks slightly over-squished. I am printing PLA with the bed at 55 C. When I gently push or pull the top of the toolhead, it rocks slightly forward and back with very little force. When the toolhead moves to the back, the PTFE filament tube pushes the top of the toolhead forward, and at the front it pulls it backward. The point where the toolhead shifts position is at the same Y position as the irregular band.",
+  "accepted": [
+   "x_linear_rail"
+  ],
+  "primary": "x_linear_rail"
+ },
+ "H24": {
+  "set": "test_E",
+  "report": "New build. The Z stepper moves down, contacts the Z endstop, moves away from it, then makes a terrible ratcheting sound and will not move anymore. I can command it 1 mm at a time for 5 or 10 mm, then it just grinds. I recently completed my Voron 0.2 build and am still calibrating. The Z stepper moves down, contacts the Z endstop, and moves away from it. After that it makes a terrible ratcheting sound and will not move anymore. I can command Z 1 mm at a time for about 5 to 10 mm, then it just grinds. I used the LDO stepper motor kit. The config settings look OK to me.",
+  "accepted": [
+   "firmware_config_macros",
+   "z_motor_leadscrew",
+   "z_rails"
+  ],
+  "primary": "firmware_config_macros"
+ },
+ "H25": {
+  "set": "test_E",
+  "report": "Prints are perfect, but after 1-2 hours of printing the nozzle gets clogged. When I heat the hotend I can push the filament through by hand and it is unclogged again. The hotend fan is running and the filament tube has no kinks. The printer had a few weeks of perfect prints before this started. The nozzle clogs after about 1-2 hours of printing. When I remove the Bowden tube at the Stealthburner the stuck filament is visible and can be wiggled a few mm. If I heat the hotend to 240 C I can push the filament through by hand and it is unclogged. The hotend is a Dragon HF with a 0.4 mm nozzle. I print Extrudr DuraPro ASA at 240 C. The hotend fan, a Sunon 24 V fan, is running. The Bowden tube has no kinks. The hotend is PID tuned. The nozzle is installed correctly with no gaps. The extruder is a Clockwork 2 on the Stealthburner with run current 0.65 A. I print at about 100 mm/s.",
+  "accepted": [
+   "heatbreak_ptfe",
+   "hotend_fan"
+  ],
+  "primary": "heatbreak_ptfe"
+ },
+ "H26": {
+  "set": "test_F",
+  "report": "The extruder skips and makes clicking noises, but only when the print head is in the front half of the bed. In the back half it extrudes fine, also when not printing. I already swapped the extruder gears and the motor, replaced the nozzle and the filament tube, tried other filaments and checked the crimps. The printer is a Voron 2.4 with Clockwork 2, Stealthburner and a Rapido hotend. The toolhead wiring runs through cable chains. The extruder clicks and stops feeding only when the toolhead is in the front part of the bed. Manual extrusion works at Y=70 but 10 mm further forward at Y=60 the extruder changes sound and pushes nothing. The higher the gantry is, the further back the problem zone reaches. Tall prints get a worse broken front as the gantry rises. Feeding a short loose piece of filament with no spool or tube shows the same behaviour. Filament pushed by hand melts through the hotend fine. I swapped the extruder gears and motor and rebuilt the extruder with no change. Replacing the bowden tube, removing the runout sensor and trying many filaments did not help. Resetting pressure advance and input shaper to stock did not help. Crimps and mainboard connectors were checked, belts tensioned and rails lubed, nozzle replaced, with no change. During testing I got 'TMC extruder reports error: GSTAT: 00000002 drv_err=1' and 'DRV_STATUS: 40100060'. Swapping the extruder stepper driver did not help.",
+  "accepted": [
+   "extruder_motor",
+   "umbilical_wiring"
+  ],
+  "primary": "umbilical_wiring"
+ },
+ "H27": {
+  "set": "test_F",
+  "report": "The printer did not start up anymore. The Raspberry Pi stopped booting, just like that, right after I fitted a fan to it. The SD card itself reads fine in my computer. The Raspberry Pi in the printer stopped booting suddenly. It happened right after I fitted a fan to the Pi with the SD card still in the slot. I don't think I touched anything when fitting the fan. With an HDMI monitor connected, the boot shows endless retries with \"cannot open device\" for the SD card. An older Pi with another config boots fine and shows KlipperScreen with an MCU not reachable message, as expected when unplugged. The SD card reads fine in a USB reader on my Linux computer and the files look fine. The SD card holder on the Pi board had been fixed with hot-melt glue at some point.",
+  "accepted": [
+   "host_computer"
+  ],
+  "primary": "host_computer"
+ },
+ "H28": {
+  "set": "test_F",
+  "report": "The top layer of my ABS prints is a little rough, I need to sand the parts to get a good fit. Changing the top layer flow did not help. I print with eSUN ABS+. The top layer of the prints is rough and I have to sand parts to get a good fit. Printing PLA does not give rough top layers; only ABS does. I print at 235 C nozzle and 100 C bed. I slice in Cura. Changing the top layer flow did not help. I did the full Ellis calibration steps and ended up with the same parameters. Turning on ironing makes only the very last top layer smoother; lower top surfaces stay rough. Plastic tends to stick to the nozzle. The walls do not show waves or other signs of a loose toolhead.",
+  "accepted": [
+   "nozzle",
+   "slicer_settings"
+  ],
+  "primary": "nozzle"
+ },
+ "H29": {
+  "set": "test_F",
+  "report": "The web interface reports a hotend temperature about 15 degrees above room temperature on a cold machine that was just powered up. The hotend reaches its target and is stable, but after heating is off it cools down to 15 degrees above ambient again. The printer is a new-build LDO Voron 0.2 with a Clockwork 2 extruder. The hotend is a stock Revo Voron 40 W with the usual 104NT-4-R025H42G thermistor. The toolhead board is an EBB36 connected by USB to the Raspberry Pi. It runs up-to-date Danger Klipper. On a just-powered-up cold machine Mainsail shows the extruder about 15 degrees above ambient. The hotend reaches its target temperature and holds it stable. After heating is switched off it cools back to about 15 degrees above ambient. There is no PT1000 jumper installed on the toolhead board.",
+  "accepted": [
+   "firmware_config_macros",
+   "hotend_thermistor"
+  ],
+  "primary": "firmware_config_macros"
+ },
+ "H30": {
+  "set": "test_F",
+  "report": "In certain moves I hear a really loud noise that sounds like step skipping. Watching the belts, the belt at the B drive moves up until it scratches the printed housing. It happens when the head is near the front right corner and on quick moves from there. The printer is a newly built Voron 2.4 300 mm with a Clockwork 1 extruder and Afterburner. The motors are very loud, but only during certain moves. In certain moves I hear a very loud noise that sounds like step skipping. Watching the belts, the belt at the B drive moves up until it scratches the printed B drive housing. The belt rides up and down over the bearing at the B drive end. It happens when the head is near the front right of the bed (around X 300, Y 10). It also happens on quick moves, such as a homing move, from the front right corner. Changing motor current settings and microsteps (16 to 128) made no real difference to the noise. StealthChop is a bit quieter than SpreadCycle. The motors are StepperOnline 17HS19-2004S1. I spent about three days adjusting things before asking for help and could not stop the belt moving.",
+  "accepted": [
+   "xy_belts",
+   "xy_pulleys_idlers"
+  ],
+  "primary": "xy_pulleys_idlers"
+ },
+ "H31": {
+  "set": "test_F",
+  "report": "New build. When I try to extrude filament Klipper shuts down and reports that the extruder motor driver is shorted. Everything else works fine. This is a new build that I am still checking motors and motion on. When I try to extrude, Klipper shuts down and reports the extruder motor driver shorted to positive. Everything else works fine. The extruder is a Clockwork 2 with a round LDO pancake motor (LDO-36STH20-1004AHG). The mainboard is an Octopus with the extruder on MOTOR6. The toolhead uses a Hartk 2-piece PCB. I re-pinned the extruder motor connector myself during the build. Each motor coil measures about 2.1 ohm and there is no short between the coils. The harness between the mainboard and the toolhead PCB connector checks out fine.",
+  "accepted": [
+   "extruder_motor",
+   "umbilical_wiring"
+  ],
+  "primary": "extruder_motor"
+ },
+ "H32": {
+  "set": "test_F",
+  "report": "My bed heats in stair steps instead of smoothly. It reaches 60 C but does not get to 105 C, and then Klipper stops with 'not heating at expected rate'. I double checked the bed thermistor connections. It worked before I took the printer apart to replace panels. The bed heats in stair steps instead of a smooth curve. It reaches 60 C but does not get to 105 C. On one attempt the bed even lost temperature and Klipper stopped with 'not heating at expected rate'. I double and triple checked the bed thermistor connections; they are attached. The bed is not too hot at 60 C; the reading looks plausible. It used to heat smoothly to 105 C. It started after I took the printer apart to replace panels. All connections are MicroFit or heavy-duty AC connectors and look good. I have not knowingly changed the configuration recently. The Revo hotend heats smoothly. The bed is a 350 mm, 8 mm thick plate with a 750 W AC heater switched by an Omron SSR, on an Octopus board. Clearing the browser cache and reloading did not change the heating behaviour. I have not tried another thermistor port on the board.",
+  "accepted": [
+   "bed_heater",
+   "firmware_config_macros"
+  ],
+  "primary": "firmware_config_macros"
+ },
+ "H33": {
+  "set": "test_G",
+  "report": "There is a low spot on the bed that seems to wander around, and the bed meshes look terrible and change from one print to the next. The printer has been printing well for some time. There is a low spot on the bed that seems to move around. The bed meshes look terrible and change from one run to the next. The bed uses a removable spring steel sheet held by a magnet. I print on the textured side of the sheet and adhesion there is fine. I have been popping the sheet off and back on between prints.",
+  "accepted": [
+   "bed_plate_carrier"
+  ],
+  "primary": "bed_plate_carrier"
+ },
+ "H35": {
+  "set": "test_G",
+  "report": "I keep getting plastic oozing through the threads and down the outside of the nozzle. The manufacturer sent me a new heater block but that did not fix it. The printer is a V0.1 with a Mosquito hotend. I use cheap brass 0.4 mm nozzles. Molten plastic keeps oozing through the nozzle threads and down the outside of the nozzle. The same nozzles do not leak on my two other printers. A nozzle that does not leak on my Ender 3 leaks when I put it on this printer. The manufacturer sent me a new heater block and it still leaks. A tungsten carbide nozzle did not leak, but it conducts heat poorly so I had to print very hot or slow. I used boron nitride paste on the heater and thermistor but not on the nozzle threads.",
+  "accepted": [
+   "heatbreak_ptfe",
+   "nozzle"
+  ],
+  "primary": "nozzle"
+ },
+ "H36": {
+  "set": "test_G",
+  "report": "Since I switched from ABS to PLA the extrusion is inconsistent and I hear clicking. I replaced the hotend and nozzle without improvement. When I open the extruder the gear teeth are filled with ground filament. The extruder is a Galileo 2. Everything was fine with ABS; the problem started when I switched to Polymaker PolyTerra PLA. Extrusion is inconsistent and I hear clicking. Replacing the complete hotend and nozzle did not help. When I opened the extruder some of the gear teeth were filled with ground filament. After cleaning the gears the first layer printed perfectly, then the problem came back with the teeth filled again. I print at around 10k acceleration and 500 mm/s. Filament runs from the spool through a PTFE tube to the extruder. Turning the tension thumbscrew looser, or as tight as it would go, did not improve it. PolyTerra PLA feels softer than other PLA brands or ABS.",
+  "accepted": [
+   "extruder_gears_guidler"
+  ],
+  "primary": "extruder_gears_guidler"
+ },
+ "H37": {
+  "set": "test_G",
+  "report": "On tall prints, at around 8 inches height, the layers start to look like they are splitting. When I extrude by hand the line starts thick and smooth and then gets thin and rough, and the filament tube jerks. The printer is a Voron 2.4 350 with a Stealthburner and a Phaetus Rapido HF hotend. On 8 inch tall parts the layers start to look split at around 8 inches height. The same thing used to happen at lower heights before I de-racked the gantry. I use the same old nozzle at 93% flow. The filament is a few months old. The side panels are off and the garage is cold. The PTFE tube is clear tubing with 3 mm inner diameter. When extruding by hand there is a delay before filament comes out. Extruding 25 mm at 2 mm/s gives a fat smooth line at first that turns thin, thread-like and rough. The filament tube jerks and squirms while extruding. The same poor extrusion happens with the toolhead lowered, not only at the problem height. The filament path feels like it has a lot of resistance.",
+  "accepted": [
+   "filament_material"
+  ],
+  "primary": "filament_material"
+ },
+ "H38": {
+  "set": "test_G",
+  "report": "The printer randomly freezes during prints, after 20, 35, 60 or 80 minutes. The web page and the screen stop responding, only a power cycle helps. There are no errors in any log. I changed USB cables, ports and the Pi power supply. The printer is an LDO kit with a Leviathan mainboard and a Nitehawk toolhead board. The host is a Raspberry Pi 3B+ running fully updated Raspberry Pi OS and Klipper. I have had the printer for about two weeks and it prints beautifully apart from this. So far I have only printed PLA at 215 C nozzle and 60 C bed. It freezes randomly during prints, after 20, 35, 60 or 80 minutes. The whole Pi freezes: no web interface, no SSH, and KlipperScreen stops working. Only a power off and on brings it back. There are no errors in klippy, moonraker or fluidd logs, journalctl or dmesg. Different USB cables and USB ports between the Leviathan and the Pi did not help. Giving the Pi its own 3A power adapter did not help. Reinstalling the OS on a different USB thumb drive did not help. The Pi runs at about 40 C with the fans on and about 50 C at idle.",
+  "accepted": [
+   "firmware_config_macros",
+   "host_computer"
+  ],
+  "primary": "host_computer"
+ },
+ "H39": {
+  "set": "test_G",
+  "report": "After long prints I found blobs of old filament color getting deposited on new prints. Under the silicone sock there is a large blob of plastic around the heater block and the thermistor. The hotend is a Phaetus Rapido 2 on a Formbot kit. I ran several long (about 14 hour) prints with red PLA. After switching to blue filament, blobs of red plastic got deposited on the new prints. Under the silicone sock there was a large blob of red plastic around the heater block and the thermistor threads. The silicone sock is a tight fit.",
+  "accepted": [
+   "heatbreak_ptfe",
+   "nozzle"
+  ],
+  "primary": "nozzle"
+ },
+ "H40": {
+  "set": "test_H",
+  "report": "My V0.2 was running fine, but after I moved it and plugged it back in there is 0 V on the +V terminal of the Meanwell 24 V supply and its green LED stays off. I didn't see any smoke, but there's a smell like cooked epoxy. I swapped in a brand-new PSU and it does exactly the same thing. The printer is a Formbot V0.2r1 kit with a Meanwell LRS-150-24 PSU. Everything was working until I moved the printer and plugged it back in. I measure 0 V DC at the +V terminal of the PSU. The PSU green LED is not lit. There was no visible smoke at any time. There is a smell like cooked epoxy. A brand-new PSU wired in the same way behaves exactly the same.",
+  "accepted": [
+   "mains_power_input",
+   "power_supply"
+  ],
+  "primary": "mains_power_input"
+ },
+ "H41": {
+  "set": "test_H",
+  "report": "Some prints come out crooked, leaning toward +X and -Y more and more as they get taller, while other prints of the same part are perfectly straight. A/B belt tension is matched, I swapped the A and B TMC drivers, raised and lowered motor current, re-checked the motion system and tried a fresh slicer profile, and none of it helped. The printer is a Siboor V0.2 kit. Some prints come out crooked, leaning toward +X and -Y more as they get taller. Other prints of the same part come out perfectly straight; a crooked part can succeed on a second or third try. It is always the same lean direction, never the opposite way. The error grows steadily with height rather than as a sudden layer shift. A and B belt tension are matched at about 110 Hz and checked with a tensiometer. Swapping the A and B TMC drivers did not help. Raising and lowering motor current did not help. It does not seem related to print speed. The toolhead moves smoothly and uniformly by hand, and the belts run correctly on the idlers and pulleys. It happens with both PLA and ABS. A fresh OrcaSlicer profile (instead of PrusaSlicer) gave the same problem. First layers are fine; the bed is trammed using the Klicky probe. Turning off LED effects seemed to help briefly, but a crooked print came back with the LEDs off.",
+  "accepted": [
+   "controller_board",
+   "firmware_config_macros"
+  ],
+  "primary": "firmware_config_macros"
+ },
+ "H42": {
+  "set": "test_H",
+  "report": "The printer stops dead at random points in a print (sometimes after 20 minutes, sometimes after 2 hours) and only a power cycle brings it back. The logs show \"mcu 'mcu': Timeout on connect\" and \"Lost communication with MCU 'mcu'\", and the Pi's system log shows both USB boards disconnecting at the same moment. Better ventilation, matching firmware versions, a separate 5 V supply for the Pi, a new USB cable, UART instead of USB, a Pi 5, and turning off the camera and display have not stopped it. The printer is an LDO V0.2-S1 kit with SKR Pico, Picobilical umbilical board and an Orbiter extruder. The printer stops abruptly at random points in a print, sometimes after 20 minutes, sometimes after 2 hours. Once it stops, it cannot be recovered from the web interface or KlipperScreen; only a power cycle helps. klippy.log shows \"mcu 'mcu': Timeout on connect\" and \"Lost communication with MCU 'mcu'\". Once I watched it happen and the printer rebooted with no warning in the log. The Pi system log shows both USB boards (SKR Pico and Picobilical) disconnecting at the same moment and reconnecting about 3 seconds later. It happens with both PLA and ABS. Better enclosure ventilation, a bigger fan and printing with the door open did not help. Matching the firmware versions on all MCUs did not stop it. A dedicated 5 V supply for the Pi did not stop it. A new USB cable did not help, and switching from USB to UART for the main board did not help. Replacing the Pi 4 with a new Pi 5 did not help. Turning off the camera, unplugging the HDMI display, and disabling the auxiliary fans did not stop it. Limiting the bed heater to 60 W did not stop it. I added a ground jumper between the Pi and the umbilical board and it still failed. The Pi CPU temperature is around 38 to 46 C when it fails. There is no USB hub; each board connects directly to the Pi.",
+  "accepted": [
+   "dc_power_wiring",
+   "power_supply"
+  ],
+  "primary": "power_supply"
+ },
+ "H43": {
+  "set": "test_H",
+  "report": "The slicer preview shows 2 walls and 15% cubic infill printed normally, but on the printer the part prints bottom first and then walls, only one wall comes out, and there is a gap between walls and infill. Near the top of the model (a Cali dragon) the walls are missing completely and only infill prints. I slice with OrcaSlicer using 2 walls and 15% cubic infill. The slicer preview shows the part printing properly: walls then infill. On the printer it prints the bottom layer first and then the walls. Higher up the model it prints only one wall. There is a gap between the walls and the infill. Near the top of the model (a Cali dragon, at its head) the walls are missing completely and only infill prints. The printer is a Voron V0 that was recently built. I suspect my printer config because the slicer preview looks correct.",
+  "accepted": [
+   "slicer_settings"
+  ],
+  "primary": "slicer_settings"
+ },
+ "H44": {
+  "set": "test_H",
+  "report": "When printing PLA, after about 20-30 minutes the extruder starts to stick or under-extrude. Pushing the filament by hand gets it going for a few minutes, then it happens again, and the filament shows a worn spot from the drive gears. I replaced both PTFE tubes and the extruder gears, set retraction to zero and tried different hotend temperatures without success. The printer is fully enclosed, and with the top cover off it seems to happen less. The printer is a Voron V0.1 with a Phaetus Dragon ST hotend. I am printing PLA. After about 20-30 minutes of printing the extruder starts to stick or under-extrude. If I push the filament by hand it extrudes again for a few minutes and then the problem returns. The filament shows a worn spot where the extruder gears ground into it and could no longer grip. Replacing the PTFE tube had no effect. Replacing the PTFE tube between the gear and the hotend did not help. Replacing the extruder gears did not help. Changing retraction settings did not help; I now use zero retraction. Trying different hotend temperatures made no clear difference. The printer is completely enclosed. With the top cover removed it seems to happen less often. My other printers never had filament sticking problems.",
+  "accepted": [
+   "filament_material",
+   "heatbreak_ptfe",
+   "hotend_fan"
+  ],
+  "primary": "filament_material"
+ },
+ "H45": {
+  "set": "test_H",
+  "report": "I just swapped my SKR Mini E3 V2 for a V3.0 and now the extruder motor never turns, although homing and the rest of a print run normally. The motor is definitely in the right connector, the hotend heats and passed PID tuning, min extrude temp is set to 0, and I can push filament through the nozzle by hand. I built the new printer.cfg using my old one as a reference. I replaced an SKR Mini E3 V2 with an SKR Mini E3 V3.0 in my Voron 0.1. Since the swap the extruder motor does not rotate at all. Homing works and a print runs normally except for the extruder. I have checked several times that the extruder motor is plugged into the correct connector. I built the new printer.cfg using my old printer.cfg as a reference. Using the reference V3.0 driver settings (interpolate False, no hold_current) did not help. The extruder motor is an LDO 36STH17-1004AHG on a TMC2209 with run_current 0.3. The hotend heats and the PID tune ran without issues. min_extrude_temp is set to 0. I can push filament through the nozzle by hand.",
+  "accepted": [
+   "extruder_motor",
+   "firmware_config_macros"
+  ],
+  "primary": "firmware_config_macros"
+ },
+ "H46": {
+  "set": "test_H",
+  "report": "Freshly wired LDO V0.2: no 5 V comes out of the Picobilical frame PCB for the Pi. The SKR Pico gets 24 V and I measure 24 V at the cable going to the Picobilical; it's wired exactly as the LDO docs show, with no sparks or smoke. I got the board flashed once, but afterwards couldn't get anything out of it again. The printer is a freshly wired LDO Voron 0.2 with an SKR Pico and a Picobilical frame PCB. The host is a Raspberry Pi 3B. No 5 V comes out of the Picobilical frame PCB outputs for the Pi. The SKR Pico gets 24 V. I measure 24 V at the SKR Pico outputs going to the Picobilical and at the input end on the Picobilical board. It is wired exactly as the LDO docs show. There were no sparks or smoke. With a temporary jumper from the SKR Pico to the LDO power hat, the Pi runs fine. I got the board into DFU mode, flashed it and saw a serial ID once, but afterwards could not get anything out of it. Trying the USB-to-PC flashing method, the board never showed up as a removable drive.",
+  "accepted": [
+   "dc_power_wiring",
+   "umbilical_wiring"
+  ],
+  "primary": "dc_power_wiring"
+ },
+ "H47": {
+  "set": "test_H",
+  "report": "Bringing up my V0.1, the only movement it makes is diagonal. STEPPER_BUZZ on stepper_x and on stepper_y both work properly. The printer is a Voron V0.1 that I am bringing up for the first time. The only movement the toolhead makes is diagonal. STEPPER_BUZZ on stepper_x works properly. STEPPER_BUZZ on stepper_y works properly.",
+  "accepted": [
+   "xy_belts",
+   "xy_pulleys_idlers"
+  ],
+  "primary": "xy_pulleys_idlers"
+ },
+ "H48": {
+  "set": "test_H",
+  "report": "Since building my V0.1 I've only had about 116-117 mm of Y travel before the carriage hits the front idler blocks, so I limit Y to 115 mm. I assumed the endstop setup was to blame and switched to sensorless homing, but I still can't get the full travel. The printer is a basically stock V0.1. Since the build I have only had about 116-117 mm of Y travel before the carriage hits the front idler blocks. I limit Y to 115 mm in the config to be safe. I first had a physical endstop setup and switched to sensorless homing; the travel stayed limited. I have a SuperPINDA probe mounted on the toolhead. The homed Y position is not exactly the same every time.",
+  "accepted": [
+   "firmware_config_macros",
+   "xy_motors_drivers"
+  ],
+  "primary": "firmware_config_macros"
+ },
+ "H49": {
+  "set": "test_H",
+  "report": "First build, now setting it up. STEPPER_BUZZ for stepper_x and stepper_y turns each motor clockwise and back correctly, but when I home the printer the toolhead moves off diagonally toward the front-left. I've checked against the V0 motor configuration diagram. This is my first build, a V0.1 with an Afterburner, and I am setting it up. STEPPER_BUZZ for stepper_x and stepper_y turns each motor clockwise then back correctly. When I home, the toolhead moves diagonally toward the front-left. Homing X alone moves the toolhead diagonally toward the back-right instead of straight along X. I checked the motors against the V0 motor configuration diagram.",
+  "accepted": [
+   "firmware_config_macros"
+  ],
+  "primary": "firmware_config_macros"
+ },
+ "H50": {
+  "set": "test_H",
+  "report": "I get occasional layer shifts on my V0.1 printing ABS: several good prints, then repeated shifts on later prints, more often with several parts on the bed. Speeds are at most 240 mm/s with 3000 mm/s² acceleration, stepper run current is 0.75 A from the motor rating, rails run smoothly, and everything in the Ellis checks looks fine. The printer is a Formbot Voron 0.1 kit printing Sunlu ABS. It printed parts fine all day, then shifted on a two-part print. The day before was similar: a few good prints, then repeated layer shifts on a three-part print. It happens more with several parts on the bed than with a single part. Reprinting the same two-part job the next morning printed fine. Print quality is good apart from the shifts. Print speeds are 240 mm/s or lower, travel 300 mm/s, acceleration 3000 mm/s^2 or lower. Stepper run current is 0.75 A, calculated from the 1.5 A motor phase current rating. I completed all setup and Ellis checks and the rails run smoothly. The enclosure gets very hot when printing ABS. With the back panel off, the motors are warm to the touch and get warmer over long printing sessions.",
+  "accepted": [
+   "xy_motors_drivers"
+  ],
+  "primary": "xy_motors_drivers"
+ },
+ "H51": {
+  "set": "test_H",
+  "report": "Printing ABS at 245/110 °C, some prints keep failing late in the job with full heat creep all the way up the heatsink, and it's more likely after a couple of prints that day. The hotend fan is new and never seems to slow. Switching from a Dragon HF to an SF and then a Dragonfly with a 3010 fan, and printing faster, only helped a little. It started after I changed to the LGX toolhead. The printer is a Voron V0.1 that mainly prints ABS. I print Sunlu ABS at 245 C hotend and 110 C bed with 60% part cooling. It has an LGX toolhead with the LGX Lite extruder and a Dragonfly 3010 shroud. The hotend fan is a GDSTime 3010 24 V and was new recently; it never appears to fail or slow down. Retraction is 0.4 mm at 35 mm/s, default speed 200 mm/s and acceleration 3000. Some prints complete with good quality, while others fail repeatedly near the end, around layer 75 of 82. The failure is full heat creep all the way up the heatsink to where it attaches to the hotend mount behind the shroud. It is more likely to happen after a few prints have already been run that day. When first built with a Dragon HF at about 120 mm/s it worked faultlessly. The heat creep started after I switched to the LGX extruder and toolhead. Changing to a Dragon SF hotend made no difference. Changing to a Dragonfly with a 3010 fan helped a bit but did not fix it. Raising print speed up to 240 mm/s did not fix it. The printer is in the UK and it is winter.",
+  "accepted": [
+   "heatbreak_ptfe",
+   "hotend_fan"
+  ],
+  "primary": "heatbreak_ptfe"
+ },
+ "H52": {
+  "set": "test_H",
+  "report": "On my first V0.1 build the toolhead is very hard to move by hand, even with the belts so loose they almost fall off. The rails feel smooth as long as the belt isn't running past the stepper motors, and the frame is square. Another V0.1 I have access to has much tighter belts and still moves easily. This is my first Voron 0.1 build. The toolhead is almost stuck and needs a lot of force to move by hand. I loosened the belts until they almost fall off and it is still very hard to move. The linear rails feel smooth as long as the belt is not running past the stepper motors. The frame is as square as I can get it. Another Voron 0.1 I have access to has much tighter belts and its toolhead still moves easily.",
+  "accepted": [
+   "xy_belts",
+   "xy_pulleys_idlers"
+  ],
+  "primary": "xy_belts"
+ },
+ "H53": {
+  "set": "test_H",
+  "report": "With rotation_distance at the usual value, a commanded 100 mm move on X or Y only travels about 80 mm. I tuned the rotation distance down to about 32 for each axis, but Y still falls a few mm short of full travel and both axes seem to lose steps. The printer is a CoreXY Voron 2.4 (350 mm) with an Octopus board and TMC2209 drivers. The A/B motors are 17HS19-2004S1-H, 1.8 degree, 2.0 A steppers, run at 1.0 A with 32 microsteps. With rotation_distance 40, a commanded 100 mm move travels only about 80 mm on one axis and about 81 mm on the other. I recalculated rotation_distance to about 32 for X and 32.4 for Y, and rechecked 100 mm moves to about 99-100 mm. After that X reaches full travel but Y stops about 6 mm short. To make Y reach full travel I had to set rotation_distance to 30.6. When moving either axis there seems to be a loss of steps between X and Y. Homing is to physical endstops at the max position (350).",
+  "accepted": [
+   "firmware_config_macros",
+   "xy_pulleys_idlers"
+  ],
+  "primary": "xy_pulleys_idlers"
+ },
+ "H54": {
+  "set": "test_H",
+  "report": "Since I rebuilt the extruder with new helical gears, walls facing the front print cleanly, but the back-facing walls show a diagonal wavy pattern tied to the Y direction. It also shows up on a vase-mode cylinder. I have already calibrated e-steps, pressure advance, flow and input shaper. The printer is about a year old and I rebuilt the toolhead with CANbus and a new Clockwork 2 with helical gears. My old main extruder gear had been ground down on one side. I calibrated e-steps, first layer, pressure advance, extrusion multiplier and input shaper after the rebuild. The old wood-grain pattern is gone after the rebuild. On a wedge test the front-facing wall is clean but the back-facing wall shows a diagonal wavy pattern. The artefact is tied to the Y direction. A vase-mode cylinder is nice on the front and bad on the back. I print PLA at 210 C with a 60 C bed, 0.4 nozzle, outer wall 120 mm/s and 3000 mm/s2 acceleration in an open printer. De-racking the gantry released some tension but did not fix it.",
+  "accepted": [
+   "extruder_gears_guidler"
+  ],
+  "primary": "extruder_gears_guidler"
+ },
+ "H55": {
+  "set": "test_H",
+  "report": "New build: QUERY_ENDSTOPS always reports X as triggered, whether the switch is pressed or not, so the printer cannot home. The X switch is wired through the toolhead board. Stepper directions are already corrected, and everything else on that board (heater, temperature, LEDs) works. The printer is a new Siboor Voron 2.4 R2 kit (the variant with a CAN toolhead), with Stealthburner and Clockwork 2. QUERY_ENDSTOPS reports X as triggered whether the switch is pressed or not. The printer cannot home. The X endstop is a limit switch on the carriage, wired through the CAN toolhead board. Z (using a Cartographer probe, also on the toolhead) also shows as always triggered. I already corrected the stepper directions in Klipper. Everything else on the toolhead board works: hotend heater, temperature reading and RGB LEDs. The Pi came with Klipper preinstalled and I had to change the config for the CAN setup.",
+  "accepted": [
+   "firmware_config_macros",
+   "umbilical_wiring"
+  ],
+  "primary": "firmware_config_macros"
+ },
+ "H56": {
+  "set": "test_H",
+  "report": "While homing, Y now moves fine, but on X the motors just grind and the toolhead does not travel toward the endstop. When I disconnect one motor at a time, each motor seems to turn correctly on its own. The printer is a Voron 2.4. At first the toolhead could not reach the XY endstop although it moved fine in the middle of the bed. I found the gantry was narrower near one motor and corrected that. Now Y homes fine. When homing X, the motors grind and the toolhead does not move. With one motor disconnected at a time, each motor turns correctly on its own. I have not gone through the official initial startup guide.",
+  "accepted": [
+   "firmware_config_macros",
+   "xy_motors_drivers"
+  ],
+  "primary": "firmware_config_macros"
+ },
+ "H57": {
+  "set": "test_H",
+  "report": "The part cooling fan sometimes jumps to 100% during a print even though I set 0% cooling in the slicer. I searched the G-code and found no fan commands. It seems to happen mostly on long prints of 8 hours or more. The part cooling fan randomly goes to 100% during a print even though I selected 0% cooling in the slicer. The slicer is Ultimaker Cura 5.2.1. I searched the G-code file and found no fan commands. It does not happen on every print. Recent prints under 2 hours have been fine. It seems to happen on longer runs of 8 hours or more.",
+  "accepted": [
+   "part_cooling_fan",
+   "slicer_settings"
+  ],
+  "primary": "slicer_settings"
+ },
+ "H58": {
+  "set": "test_H",
+  "report": "Most of the time the Pi hangs at startup on the login prompt before Klipper starts: Mainsail is unreachable and a USB keyboard does nothing. I tried isolating the USB 5 V line, a separate power supply for the Pi and a fresh install. It only boots reliably if the Pi gets power before the controller board. The printer is a Trident variant with a Fysetc Spider 3.0 main board and an LDO Nitehawk toolhead board. The host is a Raspberry Pi 3B running a 32-bit MainsailOS image. The Pi gets 5 V from the Spider through a dedicated wire and talks to both boards over USB. Most of the time the Pi stops at the login prompt showing its IP address before Klipper starts. When it hangs, Mainsail is not reachable over the network. When it hangs, a USB keyboard plugged into the Pi cannot type anything. It seems to happen when the Spider boots at the same time as the Pi. Taping over the 5 V line of the USB cable between Pi and Spider did not help. Powering the Pi from its own separate power supply did not help. A fresh install without KlipperScreen, Obico or other add-ons did not help. Adding a dwc2 overlay to the boot config gave a couple of good reboots, but then the Nitehawk could not be connected. It boots every time if the Pi is powered first and the Spider is powered after the Pi has booted. Whether the Nitehawk is powered or not makes no difference. With the 64-bit MainsailOS I had the same startup problem plus random freezes while printing.",
+  "accepted": [
+   "host_computer"
+  ],
+  "primary": "host_computer"
+ },
+ "H59": {
+  "set": "test_H",
+  "report": "Small prints in the middle of the bed are fine, but on large or full-plate prints a high-pitched sound starts at random moments and the axes skip. I have thread-locked the pulley grub screws, re-tensioned the belts, raised motor current and confirmed stealthChop is off. The motors are only lukewarm. The printer has about 300 hours on it. Small prints in the center of the bed come out fine. On big or full-plate prints a high-pitched sound starts and then the axes skip. It happens at random moments: sometimes at the start of the print, sometimes at the end. It happened with TPU and also with full plates of ABS. When it skips it keeps skipping for several seconds while still partly moving. The X/Y pulley grub screws are thread-locked and still solid. Tensioning the belts more made the sound start even earlier. stealthChop is not enabled. Raising the motor current did not help. Belt paths look correct and the belts show no wear. First layers look perfect. The X/Y steppers are only lukewarm during printing. The print surface shows no serious defects when I abort the print. The X/Y steppers are the ones that came with the kit.",
+  "accepted": [
+   "slicer_settings",
+   "xy_motors_drivers"
+  ],
+  "primary": "slicer_settings"
+ },
+ "H60": {
+  "set": "test_H",
+  "report": "The hotend keeps clogging, mostly around the heat block and heatsink, and it seems to happen when filament is retracted. I already replaced the hotend fan and added an unload macro, but I still have to strip the toolhead every time. The toolhead is a Stealthburner with an LGX Lite extruder and a Phaetus Rapido 2 HF hotend. The hotend keeps clogging, mostly in the heat block, sometimes in the heatsink. The clog happens when filament is retracted. Replacing the hotend fan did not help. Adding a filament unload macro did not help. I have to disassemble the toolhead every time to clear it.",
+  "accepted": [
+   "heatbreak_ptfe"
+  ],
+  "primary": "heatbreak_ptfe"
+ },
+ "H61": {
+  "set": "test_H",
+  "report": "Prints keep stopping with \"Heater extruder not heating at expected rate\", always at the same point in a given file, so anything longer than an hour or two fails. I already ran PID calibration, resliced in two different slicers, changed layer height and speed and turned off pressure advance, with no change. The part fan does not seem to pull the temperature down, and the block has a silicone sock. Prints fail with 'Heater extruder not heating at expected rate'. It always fails at the same point in a given file. Anything longer than an hour or two cannot be printed. PID calibration did not help. Reslicing in PrusaSlicer and Cura moved the failure point but it still repeats at the same place for each file. Changing layer height, print speed and turning off pressure advance did not help. With the hotend at 245 C, turning the part fan to 100% only drops it a few tenths of a degree. The error happened on the third layer after the part fan had already been on through the second layer. The heater block has a silicone sock. The log shows the temperature falling from 215 to 207.8 C while heater power is at 100% just before shutdown. The log shows the heater running close to full power just to hold 215 C.",
+  "accepted": [
+   "hotend_heater"
+  ],
+  "primary": "hotend_heater"
+ },
+ "H62": {
+  "set": "test_H",
+  "report": "After hundreds of hours of good printing, the printer now stops mid-print with \"extruder not heating at expected rate\". I replaced the thermistor and heater cartridge, re-ran PID, and then rewired everything, but the error came back on the next print. The log also seems to show the bed losing heat. The printer is a Two Trees Bluer with an MKS Robin Nano v1.3 board and an Orange Pi 3 LTS host. After hundreds of hours of printing it now stops mid-print with \"extruder not heating at expected rate\". I replaced the thermistor and the heater cartridge and re-ran PID calibration, and the error came back on the first print. I rewired everything; it seemed to work, then the error came back. The log shows both the extruder and bed heaters turning off mid-print, with the bed at 61 C at the shutdown. The only error message in the log is for the extruder. The weather has turned much colder this month. My part cooling fans are not very powerful. When I watch a PID calibration with the part fan on, the heater verification error triggers; with the part fan off it does not.",
+  "accepted": [
+   "firmware_config_macros",
+   "part_cooling_fan"
+  ],
+  "primary": "firmware_config_macros"
+ },
+ "H63": {
+  "set": "test_H",
+  "report": "Since I fitted a new hotend, overnight prints shut down with \"Heater Extruder Not Heating At Expected Rate\". The temperature graph shows several sharp short dips downward. I ran PID tuning with the cooling fans both on and off and still get the error. The printer is an Ender 3 Pro with a Creality 4.2.7 board running Klipper. I recently fitted a cheap new hotend from Amazon. The new hotend otherwise prints well. Since then, prints shut down with \"Heater Extruder Not Heating At Expected Rate\". The shutdowns happened on prints left running overnight. The temperature graph shows several sharp short dips downward. I ran PID tuning with the cooling fans on and off and still get the error.",
+  "accepted": [
+   "hotend_thermistor",
+   "umbilical_wiring"
+  ],
+  "primary": "umbilical_wiring"
+ },
+ "H64": {
+  "set": "test_H",
+  "report": "A few minutes into every print, Klipper stops with \"Heater extruder not heating at expected rate\". I already put in a new thermistor and a new heating element and still get the same error, even though the temperature curve looks stable to me. The printer is an Ender 3 V2 with a Creality 4.2.7 board running Klipper. A few minutes into every print Klipper stops with 'Heater extruder not heating at expected rate'. I replaced the thermistor and it did not help. I replaced the heating element and it did not help. The recorded temperatures look stable and close to target before the error. The klippy log shows the MCU timing out right after the heater fault. I have been searching for a fix for days without success.",
+  "accepted": [
+   "host_computer"
+  ],
+  "primary": "host_computer"
+ },
+ "H65": {
+  "set": "test_H",
+  "report": "After I stripped and reassembled the hotend to clear a clog, the extruder motor only clicks back and forth and does not feed filament. When I move it to another driver socket, the fault stays with this motor. A different driver, a brand-new motor and a clean reinstall of Klipper and the config made no difference. The motor turns freely out of the extruder. The printer is a second-hand Anet A8 with a BTT SKR v1.3 board and a Raspberry Pi 4. It printed a couple of things successfully before the hotend clogged. After I stripped and reassembled the hotend to clear the clog, the extruder motor only clicks back and forth and feeds no filament. The motor looks fine on inspection. Moving the extruder motor to another driver socket, the fault stays with the motor. Swapping the TMC2208 driver made no difference. A brand-new motor in the extruder position also did not work. The new motor works fine when plugged into the Y axis, and the Y motor plugged into the E0 socket also works. A clean reinstall of Klipper and firmware with a printer.cfg written from scratch made no difference. The extruder is disassembled, so the motor is free to turn and not blocked. The E1 socket is in use for the second Z motor.",
+  "accepted": [
+   "extruder_motor",
+   "umbilical_wiring"
+  ],
+  "primary": "umbilical_wiring"
+ },
+ "H66": {
+  "set": "test_H",
+  "report": "When homing starts, the X endstop goes to triggered right away and stays that way until I power-cycle; a firmware restart does not clear it. Homing ends with \"endstop still triggered after retract\", even with no switch plugged in. Inverting the pin, a short USB cable, a fresh config and reflashing the MCU did not help, and other endstop ports behave the same once that axis homes. It is a custom printer on an MKS Gen L V2 board with a Raspberry Pi host. I wired the steppers and endstops directly, without the original module boards. The first moves worked, then homing started failing with 'endstop still triggered after retract'. The X endstop shows triggered as soon as X homing starts, even with no switch plugged in. The motor turns a bit in one direction and stops; there is no retract. Once triggered it stays triggered until I power cycle; a FIRMWARE_RESTART does not clear it. After a reboot, triggering the switch by hand works normally until I home. Inverting or un-inverting the endstop pin made no difference. A short USB cable and a completely new config gave the same result. With all steppers and endstops unplugged, homing still gives the same error. Reflashing the MCU made no difference. Moving the X endstop to another endstop port fixed X, but then the axis on that port showed the same problem. Shorting the endstop signal pin to ground toggles the state correctly until that axis homes.",
+  "accepted": [
+   "controller_board",
+   "firmware_config_macros"
+  ],
+  "primary": "controller_board"
+ },
+ "H67": {
+  "set": "test_H",
+  "report": "After rebuilding the printer (new 24 V supply, new controller board, new hotend and bed) I got one short successful print. Since then, every print ends after 3 to 5 layers with Klipper saying it lost the connection to the MCU. The printer was rebuilt with a new 24 V 600 W power supply (previously 12 V), an SKR 1.4 Turbo board, a color screen, a Creality Spider V4 hotend and a new heated bed. Klipper runs on a Raspberry Pi host. After the rebuild I had one successful 17-minute print. Since then every print stops after 3 to 5 layers with Klipper reporting it lost the connection to the MCU. The klippy.log shows a shutdown with 'Heater extruder not heating at expected rate'. It always happens some minutes into the print, not immediately at start.",
+  "accepted": [
+   "host_computer",
+   "power_supply"
+  ],
+  "primary": "power_supply"
+ },
+ "H68": {
+  "set": "test_H",
+  "report": "I only have control of the part cooling fans about one time in ten. M106 S255 is accepted but nothing spins, and sometimes a firmware restart or replugging USB brings them back. It happens with different slicers and directly from the dashboard. Bending and wiggling the fan wires while printing does not make them start. The printer is an Ender 3 Pro with an atmega1284p board, recently switched to Klipper. Two 5015 part cooling fans in a Hero Me Gen5 duct run off the standard fan pin. The fans always worked with the stock firmware. Only about one time in ten do I have control of the part cooling fans. M106 S255 is accepted but nothing spins. A firmware restart or unplugging and replugging USB sometimes brings them back. One print worked fine and the next print without any change had the fans off. It happens with PrusaSlicer and Cura prints and also from the dashboard. It happened with both TPU and PLA. Pinching, bending and wiggling the fan wires while running does not make them start. I spliced the fan wires myself during the install. fan max_power is set to 0.8 because the hotend struggles at full fan.",
+  "accepted": [
+   "part_cooling_fan",
+   "umbilical_wiring"
+  ],
+  "primary": "part_cooling_fan"
+ },
+ "H69": {
+  "set": "test_H",
+  "report": "On a new build, the toolhead blower fan only buzzes and does not spin when commanded on, while the hotend fan works. I swapped the toolhead daughter board, re-crimped and checked that voltage reaches the connector, confirmed the board's fan jumper is set to 24 V, and tried several new blowers; one burned out and the others still just buzz. This is a new build with a BTT Manta M8P v2 board and a Stealthburner toolhead on CAN. The toolhead board is an SB2209 RP2040 with an SB0000 daughter board. The blower fan is set up on pin gpio13 of the toolhead board. When commanded on, the blower does not spin and only makes a buzzing noise. The hotend fan works correctly. Swapping the SB0000 daughter board did not help. I re-crimped the fan connector and checked with a multimeter that signal reaches it. The fan voltage jumper on the SB2209 is set to 24 V and all the fans are 24 V. I tried several new 5015 blowers: one burned out and the others still just buzz.",
+  "accepted": [
+   "part_cooling_fan",
+   "toolhead"
+  ],
+  "primary": "part_cooling_fan"
+ },
+ "H70": {
+  "set": "test_H",
+  "report": "Now and then the printer stops mid-print with \"MCU shutdown: Timer too close\", and it also happened while running input shaper calibration. The web interface sometimes freezes or drops the connection, and longer prints fail more often. The webcam was unplugged during the tests, the 5 V buck output reads a steady 5.05 V, and I shielded the serial link to the board. The printer is an Ender 3 S1 with an STM32F401 board and a Raspberry Pi Zero 2 W host. Occasionally the printer stops mid-print with \"MCU shutdown: Timer too close\". It also happened after running input shaper calculation commands. The webcam was not attached during the calculations. The web interface sometimes hangs for a moment or drops the connection, especially during the shaper calculations and around a shutdown. Longer prints fail more often; short prints are less affected. The Pi is powered from a buck regulator on the 24 V supply and it reads a steady 5.05 V. I shielded the serial connection between the board and the Pi. There are no USB hubs.",
+  "accepted": [
+   "host_computer"
+  ],
+  "primary": "host_computer"
+ },
+ "H71": {
+  "set": "test_H",
+  "report": "I have severe, uneven under-extrusion with both PLA and PETG. The extruder calibration gives roughly 100 mm, and I fitted new nozzles, a whole new hotend assembly, checked the bowden tube for blockages and confirmed 1.75 mm filament in the slicer. Printing hotter and slower made it worse, and the problem also shows up when I go back to the old firmware. The printer is an Ender 3 with an SKR Mini E3 V2.0 board, a Raspberry Pi 3B, a metal extruder and the stock hotend. Under-extrusion is severe and uneven, not consistent, on both PLA and PETG. Extruder calibration (100 mm test) gives roughly 100 mm. Fitting new nozzles did not help. Replacing the whole hotend assembly with fresh parts did not help. The bowden tube is not clogged. The bed is levelled, a new bed mesh was made and Z-offset was checked. The problem appeared after switching from Marlin to Klipper, but going back to Marlin did not make it go away. My test cube was PLA at 200 C nozzle, 50 C bed, 50 mm/s, 0.2 mm layers, sliced in Cura 5.3. Printing PLA hotter (220 C) and slower (40 mm/s) made it even worse. The slicer is set to 1.75 mm filament.",
+  "accepted": [
+   "extruder_gears_guidler"
+  ],
+  "primary": "extruder_gears_guidler"
+ }
+}

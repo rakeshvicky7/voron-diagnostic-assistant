@@ -27,7 +27,10 @@ def _cache():
 def _cache_put(key, top3):
     with _lock:
         c = _cache(); c[key] = top3
-        CACHE.write_text(json.dumps(c, indent=1), encoding="utf-8")
+        try:                                   # the online version has no eval folder: create it; never fail the answer over the cache
+            CACHE.parent.mkdir(parents=True, exist_ok=True)
+            CACHE.write_text(json.dumps(c, indent=1), encoding="utf-8")
+        except Exception as e: print("testbench cache not saved:", e)
 
 
 def cases():

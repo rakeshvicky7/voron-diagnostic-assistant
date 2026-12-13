@@ -1,0 +1,217 @@
+{
+ "H05": {
+  "target": "heatbreak_ptfe",
+  "type": "mechanical",
+  "check": "Pulling the filament out after an under-extruded section: the end shows a swollen plug formed in the heatbreak above the melt zone; the drive gears leave deep, even teeth marks on the filament."
+ },
+ "H07": {
+  "target": "xy_pulleys_idlers",
+  "type": "configuration",
+  "check": "Reading printer.cfg: the TMC sections for the A and B motors use the default settings. Spinning the Y idler bearings by hand, one grinds and has visible play."
+ },
+ "H11": {
+  "target": "hotend_heater",
+  "type": "electrical",
+  "check": "Measuring the hotend heater cartridge: about 3 ohm instead of its rated value, with scorched leads near the heater block; the hotend fan leads test normal."
+ },
+ "H12": {
+  "target": "bed_thermistor",
+  "type": "electrical",
+  "check": "Multimeter on the bed thermistor with the power off: open circuit; the heating circuit including the inline thermal fuse shows continuity and normal resistance."
+ },
+ "H14": {
+  "target": "heatbreak_ptfe",
+  "type": "mechanical",
+  "check": "Pulling the filament out when extrusion stops: the end has a swollen plug formed in the heatbreak above the melt zone; the drive gear stays fixed on the motor shaft when held."
+ },
+ "H15": {
+  "target": "y_linear_rails",
+  "type": "mechanical",
+  "check": "With the belts removed, moving the gantry along Y by hand: one Y carriage catches at a rough spot in the middle of travel; the belt path at both motors is correct and the belt teeth are intact."
+ },
+ "H16": {
+  "target": "xy_belts",
+  "type": "configuration",
+  "check": "Inspecting the belts at the shift position: the B belt has three missing teeth on the section that passes the motor pulley at that moment; in printer.cfg every driver pin is assigned only once."
+ },
+ "H17": {
+  "target": "dc_power_wiring",
+  "type": "electrical",
+  "check": "Measuring the 5 V supply at the Pi's GPIO pins during a print: it dips to 4.6 V at the moment of a timeout; the Pi's system log shows no USB controller errors."
+ },
+ "H19": {
+  "target": "controller_board",
+  "type": "mechanical",
+  "check": "Measuring at the Z driver output during the retract move: only one of the two motor coils receives current; the bed carriages slide freely over the whole travel."
+ },
+ "H20": {
+  "target": "power_supply",
+  "type": "electrical",
+  "check": "Logging the supply when heating starts: it shuts down at a load of about 2 A, below its rating; the heater resistance stays steady when its cable is flexed."
+ },
+ "H22": {
+  "target": "z_rails",
+  "type": "configuration",
+  "check": "With the Z motor unbolted, the bed carriage on one Z rail needs heavy force to move; the firmware on the board matches the host software version."
+ },
+ "H23": {
+  "target": "xy_belts",
+  "type": "mechanical",
+  "check": "Measuring belt tension: the belts are very slack (about 60 Hz) and the toolhead lags at direction changes; the X carriage has no play on its rail."
+ },
+ "H24": {
+  "target": "controller_board",
+  "type": "configuration",
+  "check": "Querying the Z driver: it shuts down with an over-temperature flag after a few moves; printer.cfg run_current for Z matches the motor's rating."
+ },
+ "H25": {
+  "target": "nozzle",
+  "type": "thermal",
+  "check": "Removing the nozzle after a clog: its bore is partly blocked by a burnt carbon plug at the tip; the heatsink stays cool and the filament in the heatbreak is not deformed."
+ },
+ "H28": {
+  "target": "hotend_thermistor",
+  "type": "mechanical",
+  "check": "Checking the hotend with an external thermocouple at the nozzle: it reads 20 C below the displayed value; the nozzle tip and orifice look like new under magnification."
+ },
+ "H29": {
+  "target": "umbilical_wiring",
+  "type": "configuration",
+  "check": "Measuring the thermistor circuit through the umbilical: a partial short between the two thermistor wires inside the cable; printer.cfg thermistor settings match the toolhead board."
+ },
+ "H32": {
+  "target": "bed_thermistor",
+  "type": "configuration",
+  "check": "An infrared thermometer on the bed surface reads 15 C higher than the displayed bed temperature at each step; printer.cfg [heater_bed] has no max_power limit."
+ },
+ "H36": {
+  "target": "filament_material",
+  "type": "mechanical",
+  "check": "Measuring the filament diameter along 1 m: it varies between 1.65 and 1.95 mm; the idler presses firmly on the filament when the thumbscrew is tightened."
+ },
+ "H37": {
+  "target": "extruder_gears_guidler",
+  "type": "mechanical",
+  "check": "Opening the extruder: the drive gear teeth are clogged with ground filament and the idler barely presses; the filament pulls through the path from the spool with light force."
+ },
+ "H42": {
+  "target": "controller_board",
+  "type": "electrical",
+  "check": "Logging the 24 V rail with an oscilloscope: steady at 24.1 V at the moment of a stop; the SKR Pico's own 5 V regulator output collapses to 0 V for a few milliseconds at that moment."
+ },
+ "H43": {
+  "target": "filament_material",
+  "type": "software",
+  "check": "Opening the G-code file in an independent viewer: the file prints walls before infill with two walls on every layer, as in the preview; the filament measures 1.6 mm over long sections."
+ },
+ "H44": {
+  "target": "nozzle",
+  "type": "thermal",
+  "check": "Removing the nozzle: it is partly blocked by a burnt plug at the tip; the enclosure air temperature during the PLA print stays below 30 C."
+ },
+ "H46": {
+  "target": "power_supply",
+  "type": "electrical",
+  "check": "Measuring at the power supply terminals under load: the output drops from 24 V to 9 V as soon as the Picobilical is connected; all terminal screws are tight."
+ },
+ "H47": {
+  "target": "xy_motors_drivers",
+  "type": "mechanical",
+  "check": "Measuring the motor coils: one coil of the B motor has 1.2 ohm instead of the 2.8 ohm of the A motor; both pulleys sit level with their belt paths."
+ },
+ "H51": {
+  "target": "filament_material",
+  "type": "thermal",
+  "check": "Checking the ABS filament: it is moist and pops and steams at the nozzle; the enclosure air temperature at the moment of failure is 38 C."
+ },
+ "H52": {
+  "target": "x_linear_rail",
+  "type": "mechanical",
+  "check": "With the belts removed, the X carriage binds at one spot on its rail and has a damaged ball cage; at the motors the belts run on the correct side of the bearings."
+ },
+ "H53": {
+  "target": "xy_belts",
+  "type": "mechanical",
+  "check": "Inspecting the belts: the A and B belts have a 3 mm tooth pitch instead of the 2 mm GT2 pitch; the motor pulleys have 20 teeth, as the documentation specifies."
+ },
+ "H54": {
+  "target": "y_linear_rails",
+  "type": "mechanical",
+  "check": "With the belts removed, one Y rail carriage catches every 20 mm along its travel; the filament does not slip against the drive gear during Y moves."
+ },
+ "H57": {
+  "target": "controller_board",
+  "type": "software",
+  "check": "Measuring the board's fan output with the fan set to 0 %: it outputs full voltage for several seconds at random moments; the G-code viewer shows the fan at 0 % throughout."
+ },
+ "H59": {
+  "target": "xy_belts",
+  "type": "software",
+  "check": "Inspecting the belts after a skip: the teeth are worn and the belt is frayed where it runs over the motor pulley; the G-code requests speeds within the printer's recommended limits."
+ },
+ "H62": {
+  "target": "hotend_thermistor",
+  "type": "configuration",
+  "check": "Watching the hotend reading while tapping the toolhead: it jumps by 10-20 C; the stored PID values come from a calibration with the part fan running at print speed."
+ },
+ "H63": {
+  "target": "controller_board",
+  "type": "electrical",
+  "check": "Measuring the board's heater output while heating: the output drops out for a moment several times; the hotend wiring shows no break when the head is moved."
+ },
+ "H64": {
+  "target": "hotend_thermistor",
+  "type": "electrical",
+  "check": "Watching the temperature graph closely: it shows single-sample spikes of 30 C every few minutes; the host's system log shows no USB resets."
+ },
+ "H65": {
+  "target": "firmware_config_macros",
+  "type": "electrical",
+  "check": "Reading printer.cfg: the extruder's dir_pin is the same pin as the Y axis enable_pin; the motor cable shows continuity on all four conductors."
+ },
+ "H71": {
+  "target": "nozzle",
+  "type": "mechanical",
+  "check": "Removing the nozzle: its orifice is partly blocked by a hard particle; the drive gear teeth are sharp and leave deep, even bite marks."
+ },
+ "R16": {
+  "target": "toolhead",
+  "type": "mechanical",
+  "check": "Checking the toolhead: the hotend is loose in its mount and wobbles when pushed; with the belts removed the rail carriages have no play."
+ },
+ "R17": {
+  "target": "power_supply",
+  "type": "electrical",
+  "check": "Measuring the power supply: it trips at about 3 A output, below its rating; the heater circuit resistance is steady when its lead is flexed."
+ },
+ "R19": {
+  "target": "xy_belts",
+  "type": "observation",
+  "check": "Inspecting the belts: the X belt has a cracked section near its clamp; watching the bridged hole, the nozzle never touches the print."
+ },
+ "R20": {
+  "target": "xy_belts",
+  "type": "configuration",
+  "check": "Inspecting the belts: the A belt is about 10 teeth shorter than specified and runs over one wrong idler; printer.cfg rotation_distance is 40 for both X and Y."
+ },
+ "R21": {
+  "target": "x_linear_rail",
+  "type": "mechanical",
+  "check": "Checking the X rail with the belts removed: the carriage has noticeable play; in a tap test the umbilical PCB and its plate do not resonate."
+ },
+ "R25": {
+  "target": "controller_board",
+  "type": "mechanical",
+  "check": "Measuring the Z driver output during the retract move: only one of the two motor coils receives current; the Z rails are parallel and the bed slides freely near the switch."
+ },
+ "R27": {
+  "target": "dc_power_wiring",
+  "type": "electrical",
+  "check": "Measuring the 24 V wires between the power supply and the board: one crimp ferrule is loose and drops 2 V at high load; the ground potential between supply and board stays within 0.05 V."
+ },
+ "R30": {
+  "target": "controller_board",
+  "type": "electrical",
+  "check": "The SKR Pico draws too much current at boot and its 5 V rail sags to 4.3 V when both boards are connected; the Pi's system log shows no USB enumeration errors."
+ }
+}

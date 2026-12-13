@@ -1,0 +1,29 @@
+case_id,realism,cause_to_symptom,answer_part,your_part_if_disagree,distinguishable,giveaway,fix_correct,verdict
+C01,5,correct,disagree,firmware_config_macros,no,no,yes,KEEP WITH EDIT
+C02,4,correct,agree,,no,no,yes,KEEP WITH EDIT
+C03,5,correct,agree,,no,no,yes,KEEP WITH EDIT
+C04,3,partly,agree,,no,no,yes,KEEP WITH EDIT
+C05,5,correct,agree,,no,no,partly,KEEP WITH EDIT
+C06,5,correct,disagree,firmware_config_macros,no,no,yes,KEEP WITH EDIT
+C07,4,correct,agree,,no,no,yes,KEEP WITH EDIT
+C08,4,partly,agree,,no,no,yes,KEEP WITH EDIT
+C09,5,correct,agree,,no,no,yes,KEEP WITH EDIT
+C10,5,correct,agree,,no,no,partly,KEEP WITH EDIT
+C11,5,correct,agree,,no,no,yes,KEEP WITH EDIT
+C12,5,correct,agree,,no,no,yes,KEEP WITH EDIT
+C13,5,correct,agree,,yes,no,yes,KEEP
+C14,3,partly,agree,,no,no,yes,KEEP WITH EDIT
+C15,5,correct,disagree,firmware_config_macros,no,no,yes,KEEP WITH EDIT
+C16,4,correct,disagree,firmware_config_macros,no,no,yes,KEEP WITH EDIT
+C17,5,correct,agree,,no,no,yes,KEEP WITH EDIT
+C18,4,partly,agree,,no,no,partly,KEEP WITH EDIT
+C19,5,correct,disagree,firmware_config_macros,no,no,partly,KEEP WITH EDIT
+C20,5,correct,disagree,firmware_config_macros,no,no,yes,KEEP WITH EDIT
+C21,5,correct,agree,,no,no,partly,KEEP WITH EDIT
+C22,5,correct,agree,,no,no,yes,REMOVE
+C23,3,partly,agree,,no,yes,partly,KEEP WITH EDIT
+C24,4,correct,agree,,no,no,yes,KEEP WITH EDIT
+C25,2,wrong,disagree,nozzle,no,no,no,REMOVE
+C26,5,correct,agree,,yes,no,yes,KEEP
+C27,4,correct,agree,,no,no,yes,KEEP WITH EDIT
+C28,5,correct,agree,,yes,no,yes,KEEP

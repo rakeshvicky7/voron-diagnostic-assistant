@@ -26,7 +26,7 @@ The script creates the private Space, uploads about 25 MB (only what the online 
 3. Send your professor the link. He signs in to Hugging Face to open it.
 
 ## Good to know
-- **Basic mode only:** no language model online. Accuracy on the 69 held-out cases: 59 % right part first, 78 % within two checks (full mode on your laptop: 65 % and 91 %).
+- **Basic mode only:** no language model online; it runs the failure model (M5), which ranked the exact part first in 28 of the 101 held-out cases of the thesis.
 - **Sleeps after 48 hours without visitors.** The next visitor wakes it up; that takes about a minute.
 - Visitors cannot change the saved case memory.
 - **Update after code changes:** run the same upload command again.

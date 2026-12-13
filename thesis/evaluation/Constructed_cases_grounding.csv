@@ -1,0 +1,29 @@
+case_id;independent_source;source_type;match;evidence_on_page;verified_by_reading;spot_check_by_student
+C01;https://www.klipper3d.org/Rotation_Distance.html;Official doc (Klipper);Partial;"rotation_distance = filament travelled per motor turn; a wrong value mis-scales extrusion. Thin-wall symptom inferred.";yes (28 Oct 2026);
+C02;https://klipper.discourse.group/t/adc-out-of-range/6643;Klipper Knowledge Base;Full;Reasons: 'Damaged or faulty thermistor or thermistor cables'.;yes (28 Oct 2026);
+C03;https://klipper.discourse.group/t/heater-name-not-heating-at-expected-rate/6642;Klipper Knowledge Base;Full;"Reasons: 'Damaged heating cartridge'; 'Damaged cables / connectors'.";yes (28 Oct 2026);Yes
+C04;https://klipper.discourse.group/t/adc-out-of-range/6643;Klipper Knowledge Base;Full;"Same error class; applies to any heater's thermistor, incl. the bed.";yes (28 Oct 2026);
+C05;https://www.klipper3d.org/Config_checks.html;Official doc (Klipper);Partial;Heater test: if temperature does not rise, check the heater output/pin. Wiring cause inferred.;yes (28 Oct 2026);
+C06;https://www.klipper3d.org/Manual_Level.html;Official doc (Klipper);Partial;"'An accurate Z endstop position is critical'; calibrate position_endstop. Symptom inferred.";yes (28 Oct 2026);
+C07;https://printables.com/en/model/325562-x-max-x-plus-z-axis-micro-adjustable-limit-switch-;Owner write-up (other printer);Full;Flexibly mounted Z switch: nozzle gap changed each homing, causing first-layer failures.;yes (28 Oct 2026);
+C08;https://help.prusa3d.com/article/layer-shifting_2020;Vendor knowledge base (Prusa);Partial;"CoreXY: inconsistent axis motion from belt tension; diagonal from that motor/pulley.";yes (28 Oct 2026);
+C09;https://help.prusa3d.com/article/layer-shifting_2020;Vendor knowledge base (Prusa);Full;'A loose or misaligned pulley is usually the main cause of staircase layer shifts.';yes (28 Oct 2026);Yes
+C10;https://klipper.discourse.group/t/im-getting-layer-shifts/6246;Klipper forum thread;Partial;"Very low run_current named as cause; raising it to 0.75 A helped. Fast-move link inferred.";yes (28 Oct 2026);
+C11;https://help.prusa3d.com/article/print-fan-is-not-spinning_2081;Vendor knowledge base (Prusa);Partial;Fan not spinning from plug/contact/wire faults. Overhang/bridge symptom inferred.;yes (28 Oct 2026);
+C12;https://help.prusa3d.com/article/extrusion-stopped-mid-print-heat-creep_1948;Vendor knowledge base (Prusa);Full;"Extrusion stops mid-print (heat creep); causes include insufficient heatsink airflow; check the extruder fan.";yes (28 Oct 2026);
+C13;https://help.prusa3d.com/article/clogged-nozzle-hotend-mk3-5-s-mk3s-mk2-5s_2008;Vendor knowledge base (Prusa);Partial;Partial clogs load but cause trouble during the print. Exact symptom wording inferred.;yes (28 Oct 2026);
+C14;https://forum.vorondesign.com/threads/cw2-sb-guidler-apparent-thermal-damage.386;Voron forum thread (+ Prusa heat-creep page comment);Partial;Chamber 50-65 C: extruder skipping/under-extrusion, fixed by replacing the heat-damaged guidler. Downgraded after the author's check: different extruder (CW2), same mechanism.;yes (28 Oct 2026);Partly
+C15;https://www.klipper3d.org/Config_checks.html;Official doc (Klipper);Full;Extruder turning the wrong way: check the extruder dir_pin.;yes (28 Oct 2026);
+C16;https://www.klipper3d.org/Config_checks.html;Official doc (Klipper);Full;Stepper oscillating in the wrong direction: invert dir_pin.;yes (28 Oct 2026);
+C17;https://www.klipper3d.org/Manual_Level.html;Official doc (Klipper);Partial;Bed levelling screws with BED_SCREWS_ADJUST. Uneven-first-layer symptom inferred.;yes (28 Oct 2026);
+C18;https://www.flashforge.com/blogs/news/z-banding-in-3d-printing;Vendor guide (Flashforge);Full;Regularly spaced bands: bent/misaligned lead screw, binding at Z nut or guide rail.;yes (28 Oct 2026);
+C19;https://www.klipper3d.org/Config_Reference.html#extruder;Official doc (Klipper);Full;[extruder] sensor_type: 'This parameter must be provided.';yes (28 Oct 2026);
+C20;https://www.klipper3d.org/Config_checks.html;Official doc (Klipper);Partial;"PID must be calibrated per printer; borrowed values 'often work poorly'. Swing symptom inferred.";yes (28 Oct 2026);
+C21;https://www.klipper3d.org/Resonance_Compensation.html;Official doc (Klipper);Full;"Ringing near edges; 'usually has mechanical origins'; input shaping reduces it.";yes (28 Oct 2026);Yes
+C22;https://www.klipper3d.org/Config_Reference.html#extruder;Official doc (Klipper);Full;min_extrude_temp (default 170 C) blocks extruder moves below it.;yes (28 Oct 2026);
+C23;https://www.klipper3d.org/Config_Reference.html#extruder;Official doc (Klipper);Full;Outside min_temp/max_temp the micro-controller enters shutdown.;yes (28 Oct 2026);
+C24;https://global.bttwiki.com/SKR%20Pico.html;Board maker wiki (BTT) + Voron sensorless guide;Partial;SKR Pico sensorless homing needs jumper caps on the axis. Grinding symptom inferred.;yes (28 Oct 2026);Yes
+C25;https://community.cookiecad.com/t/how-to-fix-under-extrusion-caused-by-bowden-gap/209;Community guide;Full;Tube-to-nozzle gap: under-extrusion, excessive stringing, filament found outside the tube.;yes (28 Oct 2026);
+C26;https://forum.vorondesign.com/threads/hotend-temperature-unstable-but-printing-perfectly.2174;Voron forum thread (also R18, R28);Full;"Umbilical breakout connector: thermistor spikes and fans cutting out; fixed by bypassing it.";yes (28 Oct 2026);
+C27;https://forum.vorondesign.com/threads/1962;Voron forum thread (also R15);Full;Runout sensor false-triggered by filament movement, pausing prints.;yes (28 Oct 2026);
+C28;https://help.prusa3d.com/article/stringing-and-oozing_1805;Vendor knowledge base (Prusa);Partial;'The filament might have gathered moisture, which will cause a lot of stringing.' Popping not mentioned.;yes (28 Oct 2026);

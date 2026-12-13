@@ -1,0 +1,145 @@
+id,set,primary,ok,top1,top3,model,run
+P01,practice,hotend_fan,hotend_fan,heatbreak_ptfe,heatbreak_ptfe extruder_motor filament_material,qwen3.5:9b,F5
+P02,practice,umbilical_wiring,hotend_thermistor umbilical_wiring,hotend_thermistor,hotend_thermistor umbilical_wiring,qwen3.5:9b,F5
+P03,practice,umbilical_wiring,extruder_motor umbilical_wiring,extruder_motor,extruder_motor extruder_gears_guidler hotend_fan,qwen3.5:9b,F5
+P04,practice,firmware_config_macros,firmware_config_macros,extruder_motor,extruder_motor firmware_config_macros slicer_settings,qwen3.5:9b,F5
+P05,practice,host_computer,host_computer,host_computer,host_computer power_supply controller_board,qwen3.5:9b,F5
+P06,practice,umbilical_wiring,hotend_thermistor umbilical_wiring,umbilical_wiring,umbilical_wiring hotend_heater part_cooling_fan,qwen3.5:9b,F5
+P07,practice,firmware_config_macros,firmware_config_macros z_endstop,z_endstop,z_endstop firmware_config_macros,qwen3.5:9b,F5
+P08,practice,filament_material,filament_material,extruder_motor,extruder_motor extruder_gears_guidler slicer_settings,qwen3.5:9b,F5
+P09,practice,xy_belts,xy_belts,xy_belts,xy_belts,qwen3.5:9b,F5
+P10,practice,xy_pulleys_idlers,xy_belts xy_motors_drivers xy_pulleys_idlers,xy_pulleys_idlers,xy_pulleys_idlers xy_belts,qwen3.5:9b,F5
+P11,practice,xy_pulleys_idlers,xy_belts xy_pulleys_idlers,xy_belts,xy_belts xy_pulleys_idlers,qwen3.5:9b,F5
+P12,practice,firmware_config_macros,firmware_config_macros hotend_heater part_cooling_fan,hotend_heater,hotend_heater umbilical_wiring power_supply,qwen3.5:9b,F5
+P13,practice,bed_plate_carrier,bed_plate_carrier,z_motor_leadscrew,z_motor_leadscrew y_linear_rails x_linear_rail,qwen3.5:9b,F5
+P14,practice,z_motor_leadscrew,z_motor_leadscrew,z_motor_leadscrew,z_motor_leadscrew y_linear_rails x_linear_rail,qwen3.5:9b,F5
+P15,practice,umbilical_wiring,umbilical_wiring,controller_board,controller_board dc_power_wiring umbilical_wiring,qwen3.5:9b,F5
+R01,test_A,xy_motors_drivers,xy_motors_drivers,xy_belts,xy_belts xy_motors_drivers,qwen3.5:9b,F5
+R02,test_A,firmware_config_macros,filament_runout_sensor firmware_config_macros,firmware_config_macros,firmware_config_macros,qwen3.5:9b,F5
+R03,test_A,hotend_thermistor,firmware_config_macros hotend_thermistor,firmware_config_macros,firmware_config_macros,qwen3.5:9b,F5
+R04,test_A,power_supply,host_computer power_supply,dc_power_wiring,dc_power_wiring controller_board power_supply,qwen3.5:9b,F5
+R05,test_A,bed_plate_carrier,bed_plate_carrier z_rails,bed_plate_carrier,bed_plate_carrier,qwen3.5:9b,F5
+R06,test_A,hotend_thermistor,hotend_thermistor,hotend_thermistor,hotend_thermistor,qwen3.5:9b,F5
+R07,test_A,extruder_motor,extruder_gears_guidler extruder_motor,extruder_motor,extruder_motor toolhead,qwen3.5:9b,F5
+R08,test_A,part_cooling_fan,part_cooling_fan,umbilical_wiring,umbilical_wiring part_cooling_fan,qwen3.5:9b,F5
+R09,test_A,xy_motors_drivers,xy_motors_drivers,firmware_config_macros,firmware_config_macros,qwen3.5:9b,F5
+R10,test_A,x_linear_rail,toolhead x_linear_rail,bed_plate_carrier,bed_plate_carrier z_rails xy_belts,qwen3.5:9b,F5
+R11,test_A,umbilical_wiring,hotend_thermistor umbilical_wiring,hotend_thermistor,hotend_thermistor umbilical_wiring hotend_heater,qwen3.5:9b,F5
+R12,test_A,slicer_settings,slicer_settings,x_linear_rail,x_linear_rail y_linear_rails z_rails,qwen3.5:9b,F5
+R13,test_A,host_computer,host_computer power_supply,controller_board,controller_board dc_power_wiring mains_power_input,qwen3.5:9b,F5
+R14,test_A,umbilical_wiring,hotend_fan part_cooling_fan umbilical_wiring,part_cooling_fan,part_cooling_fan umbilical_wiring,qwen3.5:9b,F5
+C01,test_A,extruder_motor,extruder_gears_guidler extruder_motor,extruder_motor,extruder_motor filament_material slicer_settings,qwen3.5:9b,F5
+C02,test_A,hotend_thermistor,hotend_thermistor umbilical_wiring,hotend_thermistor,hotend_thermistor umbilical_wiring,qwen3.5:9b,F5
+C03,test_A,hotend_heater,hotend_heater,hotend_heater,hotend_heater hotend_thermistor umbilical_wiring,qwen3.5:9b,F5
+C04,test_A,bed_thermistor,bed_thermistor,bed_thermistor,bed_thermistor bed_thermal_fuse,qwen3.5:9b,F5
+C05,test_A,bed_heater,bed_heater controller_board,bed_heater,bed_heater bed_thermal_fuse bed_thermistor,qwen3.5:9b,F5
+C06,test_A,z_endstop,z_endstop,bed_plate_carrier,bed_plate_carrier firmware_config_macros z_endstop,qwen3.5:9b,F5
+C07,test_A,z_endstop,z_endstop,bed_plate_carrier,bed_plate_carrier z_endstop toolhead,qwen3.5:9b,F5
+C08,test_A,xy_belts,xy_belts,xy_belts,xy_belts xy_pulleys_idlers xy_motors_drivers,qwen3.5:9b,F5
+C09,test_A,xy_pulleys_idlers,xy_belts xy_pulleys_idlers,xy_belts,xy_belts xy_motors_drivers xy_pulleys_idlers,qwen3.5:9b,F5
+C10,test_A,xy_motors_drivers,xy_motors_drivers,xy_motors_drivers,xy_motors_drivers xy_belts,qwen3.5:9b,F5
+C11,test_A,part_cooling_fan,part_cooling_fan umbilical_wiring,part_cooling_fan,part_cooling_fan hotend_fan slicer_settings,qwen3.5:9b,F5
+C12,test_A,hotend_fan,heatbreak_ptfe hotend_fan,extruder_motor,extruder_motor hotend_fan umbilical_wiring,qwen3.5:9b,F5
+C13,test_A,nozzle,nozzle,extruder_motor,extruder_motor filament_material nozzle,qwen3.5:9b,F5
+C14,test_A,extruder_gears_guidler,extruder_gears_guidler extruder_motor,extruder_motor,extruder_motor extruder_gears_guidler,qwen3.5:9b,F5
+C15,test_B,extruder_motor,extruder_motor,extruder_motor,extruder_motor firmware_config_macros,qwen3.5:9b,F5
+C16,test_B,z_motor_leadscrew,z_motor_leadscrew,z_motor_leadscrew,z_motor_leadscrew z_endstop,qwen3.5:9b,F5
+C17,test_B,bed_plate_carrier,bed_plate_carrier,bed_plate_carrier,bed_plate_carrier firmware_config_macros,qwen3.5:9b,F5
+C18,test_B,z_motor_leadscrew,z_motor_leadscrew z_rails,z_motor_leadscrew,z_motor_leadscrew y_linear_rails x_linear_rail,qwen3.5:9b,F5
+C19,test_B,hotend_thermistor,firmware_config_macros hotend_thermistor,firmware_config_macros,firmware_config_macros,qwen3.5:9b,F5
+C20,test_B,hotend_heater,firmware_config_macros hotend_heater,firmware_config_macros,firmware_config_macros hotend_heater part_cooling_fan,qwen3.5:9b,F5
+C21,test_B,toolhead,firmware_config_macros toolhead,xy_belts,xy_belts toolhead,qwen3.5:9b,F5
+C22,test_B,firmware_config_macros,extruder_motor firmware_config_macros hotend_heater,extruder_motor,extruder_motor extruder_gears_guidler,qwen3.5:9b,F5
+C23,test_B,firmware_config_macros,firmware_config_macros hotend_heater hotend_thermistor,hotend_heater,hotend_heater hotend_thermistor umbilical_wiring,qwen3.5:9b,F5
+C24,test_B,controller_board,controller_board xy_motors_drivers,firmware_config_macros,firmware_config_macros xy_motors_drivers,qwen3.5:9b,F5
+C25,test_B,heatbreak_ptfe,heatbreak_ptfe,hotend_fan,hotend_fan part_cooling_fan nozzle,qwen3.5:9b,F5
+C26,test_B,umbilical_wiring,umbilical_wiring,umbilical_wiring,umbilical_wiring power_supply,qwen3.5:9b,F5
+C27,test_B,filament_runout_sensor,filament_runout_sensor,filament_material,filament_material filament_runout_sensor,qwen3.5:9b,F5
+C28,test_B,filament_material,filament_material,filament_material,filament_material part_cooling_fan nozzle,qwen3.5:9b,F5
+R15,test_B,filament_runout_sensor,filament_runout_sensor firmware_config_macros,controller_board,controller_board dc_power_wiring host_computer,qwen3.5:9b,F5
+R16,test_B,x_linear_rail,x_linear_rail y_linear_rails,xy_belts,xy_belts xy_motors_drivers,qwen3.5:9b,F5
+R17,test_B,hotend_heater,hotend_heater umbilical_wiring,power_supply,power_supply mains_power_input,qwen3.5:9b,F5
+R18,test_B,umbilical_wiring,hotend_fan hotend_thermistor umbilical_wiring,umbilical_wiring,umbilical_wiring,qwen3.5:9b,F5
+R19,test_B,slicer_settings,firmware_config_macros slicer_settings xy_motors_drivers,xy_motors_drivers,xy_motors_drivers,qwen3.5:9b,F5
+R20,test_B,xy_motors_drivers,firmware_config_macros xy_motors_drivers,xy_belts,xy_belts,qwen3.5:9b,F5
+R21,test_B,umbilical_wiring,toolhead umbilical_wiring,xy_belts,xy_belts xy_motors_drivers,qwen3.5:9b,F5
+R22,test_B,hotend_fan,heatbreak_ptfe hotend_fan umbilical_wiring,hotend_fan,hotend_fan umbilical_wiring,qwen3.5:9b,F5
+R23,test_B,z_motor_leadscrew,firmware_config_macros z_motor_leadscrew z_rails,z_motor_leadscrew,z_motor_leadscrew y_linear_rails x_linear_rail,qwen3.5:9b,F5
+R24,test_B,umbilical_wiring,extruder_motor umbilical_wiring,extruder_motor,extruder_motor,qwen3.5:9b,F5
+R25,test_B,z_rails,z_endstop z_motor_leadscrew z_rails,z_endstop,z_endstop z_motor_leadscrew,qwen3.5:9b,F5
+R26,test_B,firmware_config_macros,firmware_config_macros xy_motors_drivers,firmware_config_macros,firmware_config_macros z_endstop,qwen3.5:9b,F5
+R27,test_B,power_supply,controller_board extruder_motor power_supply,xy_motors_drivers,xy_motors_drivers power_supply controller_board,qwen3.5:9b,F5
+R28,test_B,umbilical_wiring,hotend_thermistor umbilical_wiring,umbilical_wiring,umbilical_wiring firmware_config_macros,qwen3.5:9b,F5
+R29,test_B,extruder_gears_guidler,extruder_gears_guidler extruder_motor,extruder_gears_guidler,extruder_gears_guidler,qwen3.5:9b,F5
+R30,test_B,host_computer,firmware_config_macros host_computer umbilical_wiring,umbilical_wiring,umbilical_wiring,qwen3.5:9b,F5
+H01,test_C,umbilical_wiring,hotend_heater umbilical_wiring,hotend_heater,hotend_heater hotend_thermistor umbilical_wiring,qwen3.5:9b,F5
+H02,test_C,umbilical_wiring,hotend_heater umbilical_wiring,extruder_motor,extruder_motor umbilical_wiring hotend_heater,qwen3.5:9b,F5
+H03,test_C,hotend_thermistor,hotend_thermistor umbilical_wiring,bed_thermistor,bed_thermistor hotend_fan,qwen3.5:9b,F5
+H04,test_C,bed_heater,bed_heater controller_board dc_power_wiring,bed_heater,bed_heater bed_thermal_fuse bed_thermistor,qwen3.5:9b,F5
+H05,test_C,extruder_gears_guidler,extruder_gears_guidler extruder_motor,extruder_motor,extruder_motor extruder_gears_guidler filament_material,qwen3.5:9b,F5
+H06,test_C,firmware_config_macros,firmware_config_macros,firmware_config_macros,firmware_config_macros bed_plate_carrier,qwen3.5:9b,F5
+H07,test_C,firmware_config_macros,firmware_config_macros xy_belts xy_motors_drivers,xy_pulleys_idlers,xy_pulleys_idlers xy_motors_drivers umbilical_wiring,qwen3.5:9b,F5
+H08,test_C,y_linear_rails,xy_pulleys_idlers y_linear_rails,y_linear_rails,y_linear_rails xy_pulleys_idlers,qwen3.5:9b,F5
+H09,test_C,hotend_thermistor,bed_thermistor hotend_thermistor,hotend_thermistor,hotend_thermistor umbilical_wiring,qwen3.5:9b,F5
+H10,test_D,part_cooling_fan,part_cooling_fan,part_cooling_fan,part_cooling_fan umbilical_wiring,qwen3.5:9b,F5
+H11,test_D,hotend_fan,hotend_fan umbilical_wiring,controller_board,controller_board dc_power_wiring power_supply,qwen3.5:9b,F5
+H12,test_D,bed_thermal_fuse,bed_thermal_fuse,bed_heater,bed_heater bed_thermal_fuse bed_thermistor,qwen3.5:9b,F5
+H13,test_D,extruder_gears_guidler,extruder_gears_guidler,extruder_gears_guidler,extruder_gears_guidler,qwen3.5:9b,F5
+H14,test_D,extruder_gears_guidler,extruder_gears_guidler extruder_motor,extruder_motor,extruder_motor umbilical_wiring hotend_fan,qwen3.5:9b,F5
+H15,test_D,xy_belts,xy_belts xy_pulleys_idlers,xy_belts,xy_belts xy_motors_drivers xy_pulleys_idlers,qwen3.5:9b,F5
+H16,test_D,firmware_config_macros,extruder_motor firmware_config_macros,xy_belts,xy_belts xy_motors_drivers,qwen3.5:9b,F5
+H17,test_D,host_computer,host_computer,controller_board,controller_board dc_power_wiring power_supply,qwen3.5:9b,F5
+H18,test_D,hotend_fan,heatbreak_ptfe hotend_fan,slicer_settings,slicer_settings extruder_motor filament_material,qwen3.5:9b,F5
+H19,test_E,z_rails,z_motor_leadscrew z_rails,z_endstop,z_endstop,qwen3.5:9b,F5
+H20,test_E,hotend_heater,hotend_heater umbilical_wiring,umbilical_wiring,umbilical_wiring power_supply,qwen3.5:9b,F5
+H21,test_E,umbilical_wiring,hotend_thermistor umbilical_wiring,hotend_thermistor,hotend_thermistor umbilical_wiring,qwen3.5:9b,F5
+H22,test_E,firmware_config_macros,controller_board firmware_config_macros,z_motor_leadscrew,z_motor_leadscrew,qwen3.5:9b,F5
+H23,test_E,x_linear_rail,x_linear_rail,xy_belts,xy_belts x_linear_rail y_linear_rails,qwen3.5:9b,F5
+H24,test_E,firmware_config_macros,firmware_config_macros z_motor_leadscrew z_rails,z_motor_leadscrew,z_motor_leadscrew z_endstop,qwen3.5:9b,F5
+H25,test_E,heatbreak_ptfe,heatbreak_ptfe hotend_fan,hotend_fan,hotend_fan hotend_heater,qwen3.5:9b,F5
+H26,test_F,umbilical_wiring,extruder_motor umbilical_wiring,extruder_motor,extruder_motor umbilical_wiring slicer_settings,qwen3.5:9b,F5
+H27,test_F,host_computer,host_computer,host_computer,host_computer,qwen3.5:9b,F5
+H28,test_F,nozzle,nozzle slicer_settings,slicer_settings,slicer_settings filament_material nozzle,qwen3.5:9b,F5
+H29,test_F,firmware_config_macros,firmware_config_macros hotend_thermistor,hotend_thermistor,hotend_thermistor umbilical_wiring,qwen3.5:9b,F5
+H30,test_F,xy_pulleys_idlers,xy_belts xy_pulleys_idlers,xy_belts,xy_belts xy_pulleys_idlers,qwen3.5:9b,F5
+H31,test_F,extruder_motor,extruder_motor umbilical_wiring,extruder_motor,extruder_motor umbilical_wiring,qwen3.5:9b,F5
+H32,test_F,firmware_config_macros,bed_heater firmware_config_macros,bed_heater,bed_heater bed_thermal_fuse bed_thermistor,qwen3.5:9b,F5
+H33,test_G,bed_plate_carrier,bed_plate_carrier,bed_plate_carrier,bed_plate_carrier,qwen3.5:9b,F5
+H34,test_G,dc_power_wiring,dc_power_wiring power_supply,dc_power_wiring,dc_power_wiring power_supply controller_board,qwen3.5:9b,F5
+H35,test_G,nozzle,heatbreak_ptfe nozzle,heatbreak_ptfe,heatbreak_ptfe nozzle,qwen3.5:9b,F5
+H36,test_G,extruder_gears_guidler,extruder_gears_guidler,extruder_motor,extruder_motor extruder_gears_guidler,qwen3.5:9b,F5
+H37,test_G,filament_material,filament_material,extruder_motor,extruder_motor umbilical_wiring slicer_settings,qwen3.5:9b,F5
+H38,test_G,host_computer,firmware_config_macros host_computer,host_computer,host_computer,qwen3.5:9b,F5
+H39,test_G,nozzle,heatbreak_ptfe nozzle,hotend_fan,hotend_fan umbilical_wiring,qwen3.5:9b,F5
+H40,test_H,mains_power_input,mains_power_input power_supply,mains_power_input,mains_power_input,qwen3.5:9b,F5
+H41,test_H,firmware_config_macros,controller_board firmware_config_macros,xy_belts,xy_belts xy_pulleys_idlers y_linear_rails,qwen3.5:9b,F5
+H42,test_H,power_supply,dc_power_wiring power_supply,controller_board,controller_board dc_power_wiring power_supply,qwen3.5:9b,F5
+H43,test_H,slicer_settings,slicer_settings,extruder_motor,extruder_motor slicer_settings nozzle,qwen3.5:9b,F5
+H44,test_H,filament_material,filament_material heatbreak_ptfe hotend_fan,extruder_motor,extruder_motor hotend_fan part_cooling_fan,qwen3.5:9b,F5
+H45,test_H,firmware_config_macros,extruder_motor firmware_config_macros,extruder_motor,extruder_motor umbilical_wiring firmware_config_macros,qwen3.5:9b,F5
+H46,test_H,dc_power_wiring,dc_power_wiring umbilical_wiring,power_supply,power_supply host_computer controller_board,qwen3.5:9b,F5
+H47,test_H,xy_pulleys_idlers,xy_belts xy_pulleys_idlers,xy_belts,xy_belts,qwen3.5:9b,F5
+H48,test_H,firmware_config_macros,firmware_config_macros xy_motors_drivers,xy_pulleys_idlers,xy_pulleys_idlers xy_belts,qwen3.5:9b,F5
+H49,test_H,firmware_config_macros,firmware_config_macros,xy_belts,xy_belts,qwen3.5:9b,F5
+H50,test_H,xy_motors_drivers,xy_motors_drivers,xy_motors_drivers,xy_motors_drivers,qwen3.5:9b,F5
+H51,test_H,heatbreak_ptfe,heatbreak_ptfe hotend_fan,hotend_fan,hotend_fan umbilical_wiring hotend_heater,qwen3.5:9b,F5
+H52,test_H,xy_belts,xy_belts xy_pulleys_idlers,x_linear_rail,x_linear_rail y_linear_rails,qwen3.5:9b,F5
+H53,test_H,xy_pulleys_idlers,firmware_config_macros xy_pulleys_idlers,xy_belts,xy_belts xy_motors_drivers xy_pulleys_idlers,qwen3.5:9b,F5
+H54,test_H,extruder_gears_guidler,extruder_gears_guidler,xy_belts,xy_belts xy_pulleys_idlers xy_motors_drivers,qwen3.5:9b,F5
+H55,test_H,firmware_config_macros,firmware_config_macros umbilical_wiring,z_endstop,z_endstop umbilical_wiring,qwen3.5:9b,F5
+H56,test_H,firmware_config_macros,firmware_config_macros xy_motors_drivers,xy_belts,xy_belts xy_motors_drivers,qwen3.5:9b,F5
+H57,test_H,slicer_settings,part_cooling_fan slicer_settings,part_cooling_fan,part_cooling_fan umbilical_wiring,qwen3.5:9b,F5
+H58,test_H,host_computer,host_computer,host_computer,host_computer power_supply,qwen3.5:9b,F5
+H59,test_H,slicer_settings,slicer_settings xy_motors_drivers,xy_motors_drivers,xy_motors_drivers,qwen3.5:9b,F5
+H60,test_H,heatbreak_ptfe,heatbreak_ptfe,hotend_fan,hotend_fan heatbreak_ptfe part_cooling_fan,qwen3.5:9b,F5
+H61,test_H,hotend_heater,hotend_heater,hotend_heater,hotend_heater hotend_thermistor umbilical_wiring,qwen3.5:9b,F5
+H62,test_H,firmware_config_macros,firmware_config_macros part_cooling_fan,hotend_heater,hotend_heater bed_heater hotend_thermistor,qwen3.5:9b,F5
+H63,test_H,umbilical_wiring,hotend_thermistor umbilical_wiring,hotend_heater,hotend_heater hotend_thermistor umbilical_wiring,qwen3.5:9b,F5
+H64,test_H,host_computer,host_computer,hotend_heater,hotend_heater hotend_thermistor umbilical_wiring,qwen3.5:9b,F5
+H65,test_H,umbilical_wiring,extruder_motor umbilical_wiring,extruder_motor,extruder_motor,qwen3.5:9b,F5
+H66,test_H,controller_board,controller_board firmware_config_macros,z_endstop,z_endstop firmware_config_macros,qwen3.5:9b,F5
+H67,test_H,power_supply,host_computer power_supply,dc_power_wiring,dc_power_wiring controller_board power_supply,qwen3.5:9b,F5
+H68,test_H,part_cooling_fan,part_cooling_fan umbilical_wiring,umbilical_wiring,umbilical_wiring part_cooling_fan,qwen3.5:9b,F5
+H69,test_H,part_cooling_fan,part_cooling_fan toolhead,part_cooling_fan,part_cooling_fan umbilical_wiring,qwen3.5:9b,F5
+H70,test_H,host_computer,host_computer,host_computer,host_computer controller_board power_supply,qwen3.5:9b,F5
+H71,test_H,extruder_gears_guidler,extruder_gears_guidler,extruder_motor,extruder_motor extruder_gears_guidler firmware_config_macros,qwen3.5:9b,F5

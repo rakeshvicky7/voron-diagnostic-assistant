@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thesis replay – Voron 0.2 diagnostic assistant</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--mute:#5d6676;--line:#dde1e7;--ok:#1f8a4c;--okbg:#e3f4ea;--acc:#9a6a00;--accbg:#fbf0d4;--bad:#6b7280;--blue:#2f5aa8}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:#1f2a44;color:#fff;padding:16px 22px}header h1{margin:0;font-size:19px}header p{margin:4px 0 0;color:#c9d2e6;font-size:13.5px}header a{color:#fff}
+.wrap{display:grid;grid-template-columns:330px 1fr;gap:16px;padding:16px;max-width:1400px;margin:auto}
+@media(max-width:900px){.wrap{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}select,input{width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:6px;font:inherit;background:#fff}
+#list{max-height:70vh;overflow:auto;border-top:1px solid var(--line)}
+.item{padding:8px 6px;border-bottom:1px solid var(--line);cursor:pointer;font-size:13.5px}.item:hover{background:#f0f3f8}.item.sel{background:#e7eefb}
+.item b{font-family:ui-monospace,Consolas,monospace}.tag{display:inline-block;font-size:11.5px;padding:1px 6px;border-radius:9px;margin-left:4px;background:#eef1f5;color:var(--mute)}
+.tag.hit{background:var(--okbg);color:var(--ok)}.tag.miss{background:#f3e6e6;color:#a03b3b}
+h2{font-size:17px;margin:0 0 6px}h3{font-size:14.5px;margin:16px 0 6px;color:var(--blue)}
+.report{background:#f4f6fa;border-left:3px solid var(--blue);padding:8px 10px;border-radius:4px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}td,th{border-bottom:1px solid var(--line);padding:5px 6px;text-align:left;vertical-align:top}th{color:var(--mute);font-weight:600}
+.p{display:inline-block;padding:1px 7px;border-radius:5px;margin:1px 3px 1px 0;background:#eef1f5}.p.ex{background:var(--okbg);color:var(--ok);font-weight:600}.p.ac{background:var(--accbg);color:var(--acc)}
+.legend{font-size:12.5px;color:var(--mute)}.mute{color:var(--mute);font-size:13px}
+#summary td:nth-child(2),#summary td:nth-child(3){text-align:right;font-variant-numeric:tabular-nums}
+details{margin-top:6px}summary{cursor:pointer;color:var(--blue)}
+</style>
+</head>
+<body>
+<header>
+<h1>Thesis replay: every case, every configuration</h1>
+<p>Stored outputs of the M.Sc. thesis <i>Can AI Diagnose a Machine from Its Design Documentation?</i> – nothing is computed live on this page.
+<a href="https://github.com/rakeshvicky7/voron-diagnostic-assistant-public">Repository</a> ·
+<a href="https://github.com/rakeshvicky7/voron-diagnostic-assistant-public/blob/main/thesis/REPRODUCE.md">How the numbers are reproduced</a> ·
+<a href="https://voron-diagnostic-assistant.onrender.com">Live assistant</a></p>
+</header>
+<div class="wrap">
+<div>
+ <div class="card">
+  <div class="filters">
+   <select id="fset"><option value="">All sets (144)</option><option value="dev">Development (43)</option><option value="held">Held-out (101)</option><option value="test_H">Final batch test_H (32)</option></select>
+   <select id="fkind"><option value="">Real and constructed</option><option value="real">Real only</option><option value="constructed">Constructed only</option></select>
+   <select id="fm7"><option value="">Any outcome</option><option value="hit">M7 three steps: exact first</option><option value="miss">M7 three steps: missed</option></select>
+   <input id="q" placeholder="Search id, part or words">
+  </div>
+  <div class="mute" id="count"></div>
+  <div id="list"></div>
+ </div>
+ <div class="card" style="margin-top:16px">
+  <h2>Exact part first, current selection</h2>
+  <table id="summary"></table>
+  <p class="legend">Counts are over the cases in the list on which the configuration was run.</p>
+ </div>
+</div>
+<div class="card" id="detail"><p class="mute">Loading…</p></div>
+</div>
+<script src="replay_data.js"></script>
+<script>
+let D, cur=null;
+const N=p=>D.parts[p]||p;
+function chip(p,c){const cls=p===c.primary?'ex':(c.accepted.includes(p)?'ac':'');return `<span class="p ${cls}" title="${p}">${N(p)}</span>`}
+function first(c,name){const x=c.configs.find(k=>k[0]===name);return x?x[1][0]:undefined}
+function filtered(){const s=fset.value,k=fkind.value,m=fm7.value,q=document.getElementById('q').value.toLowerCase();
+ return D.cases.filter(c=>{
+  if(s==='dev'&&!(c.set==='practice'||c.set==='test_A'))return false;
+  if(s==='held'&&(c.set==='practice'||c.set==='test_A'))return false;
+  if(s==='test_H'&&c.set!=='test_H')return false;
+  if(k&&c.kind!==k)return false;
+  const f=first(c,'M7 Qwen3.5 27B, three steps');
+  if(m==='hit'&&f!==c.primary)return false; if(m==='miss'&&(f===undefined||f===c.primary))return false;
+  if(q&&!(c.id.toLowerCase().includes(q)||c.report.toLowerCase().includes(q)||c.primary.includes(q)||N(c.primary).toLowerCase().includes(q)))return false;
+  return true})}
+function render(){const L=filtered();count.textContent=L.length+' cases';
+ list.innerHTML=L.map(c=>{const f=first(c,'M7 Qwen3.5 27B, three steps');const t=f===undefined?'':(f===c.primary?'<span class="tag hit">M7 hit</span>':'<span class="tag miss">M7 miss</span>');
+  return `<div class="item ${cur===c.id?'sel':''}" data-id="${c.id}"><b>${c.id}</b><span class="tag">${c.set}</span><span class="tag">${c.kind}</span>${t}<br>${c.report.slice(0,110)}${c.report.length>110?'…':''}</div>`}).join('');
+ list.querySelectorAll('.item').forEach(e=>e.onclick=()=>show(e.dataset.id));
+ const names=[...new Set(D.cases.flatMap(c=>c.configs.map(k=>k[0])))];
+ summary.innerHTML='<tr><th>Configuration</th><th>Exact first</th><th>Cases</th></tr>'+names.map(n=>{let h=0,t=0;L.forEach(c=>{const f=first(c,n);if(f!==undefined){t++;if(f===c.primary)h++}});return t?`<tr><td>${n}</td><td>${h}</td><td>${t}</td></tr>`:''}).join('')}
+function show(id){cur=id;const c=D.cases.find(x=>x.id===id);let h=`<h2>${c.id} <span class="tag">${c.set}</span><span class="tag">${c.kind}</span></h2>
+ <div class="report">${c.report}</div>
+ <p><b>Label:</b> ${chip(c.primary,c)} ${c.accepted.length?' accepted alternatives: '+c.accepted.map(p=>chip(p,c)).join(''):''}<br>
+ <span class="mute">${c.cause?('Recorded cause: '+c.cause+'. '):''}${c.evidence?('Evidence: '+c.evidence+'. '):''}${c.source&&String(c.source).startsWith('http')?`<a href="${c.source}" target="_blank" rel="noopener">Source thread</a>`:(c.source?('Grounding: '+c.source):'')}</span></p>
+ <p class="legend"><span class="p ex">exact part</span> <span class="p ac">accepted alternative</span> <span class="p">other</span></p>`;
+ if(Object.keys(c.study1).length){h+='<h3>Study 1 (Qwen2.5 7B, first three candidates)</h3><table><tr><th>Configuration</th><th>Answer</th></tr>'+Object.entries(c.study1).map(([k,v])=>`<tr><td>${k}</td><td>${v.length?v.map(p=>chip(p,c)).join(''):'<span class="mute">no valid part</span>'}</td></tr>`).join('')+'</table>'}
+ if(c.configs.length){h+='<h3>Configurations from the initial report and with added evidence (first three parts)</h3><table><tr><th>Configuration</th><th>Answer</th></tr>'+c.configs.map(([k,v])=>`<tr><td>${k}</td><td>${v.map(p=>chip(p,c)).join('')}</td></tr>`).join('')+'</table>'}
+ if(c.m7){const m=c.m7,mn=x=>`${D.modes[x]||x} <span class="mute">(${N(D.mode_part[x]||'')})</span>`;
+  h+=`<h3>Three-step Qwen3.5 27B: what happened at each stage</h3>
+  <p><b>1 Analyse.</b> Observations: ${m.observations.map(o=>'“'+o+'”').join('; ')}</p>
+  <p>Candidates: ${m.candidates.map(x=>mn(x[0])).join('; ')}</p>${m.question?`<p class="mute">Question it would ask: ${m.question}</p>`:''}
+  <p><b>2 Check.</b> ${m.scores.map(x=>`${D.modes[x[0]]||x[0]}: ${x[1]}`).join('; ')}<br>Ranking: ${m.ranking.map(mn).join(' → ')}</p>
+  <p><b>3 Self-critique.</b> ${m.critique&&m.critique!=='none'?m.critique:'No change requested.'}<br>${m.revised&&m.revised.length?'Revised ranking: '+m.revised.map(mn).join(' → '):''}</p>`}
+ if(c.detailed){h+=`<details><summary>Detailed report (owner's later observations, used in Section 8.5)</summary><p>${c.detailed}</p></details>`}
+ if(c.check){h+=`<details><summary>Targeted check (written with knowledge of the cause, Section 8.6)</summary><p>${c.check}</p></details>`}
+ if(c.misleading){h+=`<details><summary>Misleading check (control, points to ${N(c.misleading.target)})</summary><p>${c.misleading.text}</p></details>`}
+ detail.innerHTML=h;render()}
+Promise.resolve(window.REPLAY_DATA).then(j=>{D=j;['fset','fkind','fm7','q'].forEach(i=>document.getElementById(i).oninput=render);render();show('R15')})
+ .catch(e=>detail.innerHTML='<p>Could not load replay_data.js: '+e+'</p>');
+</script>
+</body>
+</html>

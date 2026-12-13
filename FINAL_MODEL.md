@@ -44,7 +44,9 @@
 | Assembly guide | `data/assembly_steps.json`, `src/assembly/qa.py` | 14 steps; answers from the part graph and the manual text, the language model only rewrites them |
 | Settings check | `src/twin/twin_control.py` | reads settings from a sentence and checks the allowed ranges |
 
-## Final accuracy, 69 held-out cases (15 Nov 2026)
+## Development accuracy, 69 held-out cases (15 Nov 2026)
+
+*Superseded: these are development figures with an earlier case set and accepted alternatives counted. The thesis results (101 held-out cases, exact part) are in the README and `thesis/`.*
 Test set B (30) + first forum batch C (9) + 30 new real forum cases D-G (`data/heldout_cases_batch2-5.json`, locked with checksums before any run).
 
 | | Right part first | Within one check | Within two checks |

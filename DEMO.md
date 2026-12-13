@@ -26,4 +26,4 @@ The assistant keeps running on your laptop (full mode, with the language model).
 2. **Assembly**: press *Assemble*, then ask the guide "How are the belts connected to the motors?".
 3. **Repair assistant**: type "The extruder clicks and the walls are thin with gaps". Show the ranked parts with checks and sources.
 4. **Open simulation**: write "nozzle temperature 400" (refused, with the allowed range), then continue. Answer "Yes, the same", see the part glow, then "Yes, it is faulty" for the repair steps.
-5. **Results**: 69 held-out cases, right part first 65 %, within two checks 91 % (`FINAL_MODEL.md`).
+5. **Results**: see the README and the thesis (101 held-out cases; failure model 28, Qwen3.5 27B 36–40, Gemini 46 right part first). The older 69-case development figures in `FINAL_MODEL.md` are superseded.

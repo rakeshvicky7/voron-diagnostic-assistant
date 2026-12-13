@@ -1,6 +1,10 @@
 # Voron 0.2 diagnostic assistant
 
-A document-grounded assistant that helps a technician find the faulty part of a Voron 0.2r1 3D printer from a description in plain words, and guides the repair. Built for an M.Sc. thesis. Runs fully offline on a Windows laptop.
+A document-grounded assistant that helps a technician find the faulty part of a Voron 0.2r1 3D printer from a description in plain words, and guides the repair. It is the research artefact of the M.Sc. thesis *Can AI Diagnose a Machine from Its Design Documentation? An Exploratory Study of Language-Model Methods, Their Behaviour and Their Limits* (IU International University of Applied Sciences, 2026). Runs fully offline on a Windows laptop.
+
+- **Thesis replay (every case, every configuration, stored answers):** https://rakeshvicky7.github.io/voron-diagnostic-assistant-public/
+- **Live demo:** https://voron-diagnostic-assistant.onrender.com (free hosting: the first visit after a quiet period takes about a minute to wake up)
+- **Thesis evidence:** the [`thesis/`](thesis/) folder holds the research code as used in the experiments, the 144 cases, the protocols and every stored model output. `python thesis/reproduce_all.py` re-checks the main results in about a minute without a GPU; [`thesis/REPRODUCE.md`](thesis/REPRODUCE.md) maps each table of the thesis to its data and script.
 
 ## What it does
 
@@ -27,15 +31,20 @@ A document-grounded assistant that helps a technician find the faulty part of a 
 
 Without Ollama the assistant still works (symptom graph only). Details: `SETUP_WINDOWS.md`.
 
-## Results (69 held-out cases, never used for building or tuning)
+## Results (as reported in the thesis)
 
-| | Right part first | Within one check | Within two checks |
-|---|---|---|---|
-| Full mode | 65 % (45) | 81 % (56) | 91 % (63) |
+Evaluation on 101 held-out cases (87 real forum cases, 14 constructed), exact faulty part ranked first, from the owner's initial report:
 
-30 of these are real, solved forum cases collected after the model was finished (`data/heldout_cases_batch2-5.json`, each with its source link and a checksum `.lock` file). Full breakdown and limits: `FINAL_MODEL.md`.
+| Configuration | Right part first (of 101) |
+|---|---|
+| Failure model with Bayesian ranking (M5, what the online demo runs without a language model) | 28 |
+| Qwen3.5 27B with the knowledge pack, three steps / single call | 36 / 40 |
+| Nemotron 3 Ultra, single call | 41 |
+| Gemini 3.5 Flash Lite, single call | 46 |
 
-Check the numbers: `py -3.12 src\fmea\evaluate.py --g` (saved language-model answers) or `--live-g` (live, needs Ollama).
+On the final locked batch of 32 cases the frozen failure model found 5. In Study 1 (58 faults, Qwen2.5 7B) component cards raised the exact part among the first three from 20 to 33. Most misses were near misses: for three-step Qwen3.5 27B, 45 of 65 misses concerned a part the model had already considered. All figures, their limits and the statistics are in the thesis; `thesis/reproduce_all.py` recomputes them.
+
+Earlier development figures in `FINAL_MODEL.md` and `DEMO.md` (for example "65 % right part first on 69 cases", 15 November 2026) used an earlier case set and counted accepted alternatives; they are superseded by the thesis results above.
 
 ## Third-party material
 
@@ -51,3 +60,8 @@ Check the numbers: `py -3.12 src\fmea\evaluate.py --g` (saved language-model ans
 ## Other documents
 
 `FINAL_MODEL.md` (final model and results), `SETUP_WINDOWS.md` (step-by-step setup), `BUILD_PLAN.md` (original experiment plan, arms A to E), `GRAPH_VERSION_CHECKLIST.md`.
+
+## Licence and citation
+
+Code: MIT licence (`LICENSE`). Material derived from the Voron project (CAD model, documentation excerpts, knowledge pack text) remains under the Voron licence (GPLv3). Forum cases are short paraphrases with links to their public sources. To cite the work, see `CITATION.cff`.
+

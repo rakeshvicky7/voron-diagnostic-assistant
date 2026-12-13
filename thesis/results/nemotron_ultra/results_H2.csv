@@ -1,0 +1,44 @@
+id,set,primary,ok,top1,top3,model,run
+R16,test_B,x_linear_rail,x_linear_rail y_linear_rails,x_linear_rail,x_linear_rail y_linear_rails xy_belts,nvidia/nemotron-3-ultra-550b-a55b,H2
+R17,test_B,hotend_heater,hotend_heater umbilical_wiring,hotend_heater,hotend_heater umbilical_wiring dc_power_wiring,nvidia/nemotron-3-ultra-550b-a55b,H2
+R19,test_B,slicer_settings,firmware_config_macros slicer_settings xy_motors_drivers,slicer_settings,slicer_settings xy_motors_drivers part_cooling_fan,nvidia/nemotron-3-ultra-550b-a55b,H2
+R20,test_B,xy_motors_drivers,firmware_config_macros xy_motors_drivers,firmware_config_macros,firmware_config_macros xy_belts xy_motors_drivers,nvidia/nemotron-3-ultra-550b-a55b,H2
+R21,test_B,umbilical_wiring,toolhead umbilical_wiring,umbilical_wiring,umbilical_wiring toolhead xy_belts,nvidia/nemotron-3-ultra-550b-a55b,H2
+R25,test_B,z_rails,z_endstop z_motor_leadscrew z_rails,z_rails,z_rails z_motor_leadscrew z_endstop,nvidia/nemotron-3-ultra-550b-a55b,H2
+R27,test_B,power_supply,controller_board extruder_motor power_supply,dc_power_wiring,dc_power_wiring power_supply controller_board,nvidia/nemotron-3-ultra-550b-a55b,H2
+R30,test_B,host_computer,firmware_config_macros host_computer umbilical_wiring,host_computer,host_computer umbilical_wiring controller_board,nvidia/nemotron-3-ultra-550b-a55b,H2
+H05,test_C,extruder_gears_guidler,extruder_gears_guidler extruder_motor,extruder_gears_guidler,extruder_gears_guidler extruder_motor heatbreak_ptfe,nvidia/nemotron-3-ultra-550b-a55b,H2
+H07,test_C,firmware_config_macros,firmware_config_macros xy_belts xy_motors_drivers,xy_motors_drivers,xy_motors_drivers xy_pulleys_idlers,nvidia/nemotron-3-ultra-550b-a55b,H2
+H11,test_D,hotend_fan,hotend_fan umbilical_wiring,umbilical_wiring,umbilical_wiring controller_board dc_power_wiring,nvidia/nemotron-3-ultra-550b-a55b,H2
+H12,test_D,bed_thermal_fuse,bed_thermal_fuse,bed_thermal_fuse,bed_thermal_fuse,nvidia/nemotron-3-ultra-550b-a55b,H2
+H14,test_D,extruder_gears_guidler,extruder_gears_guidler extruder_motor,extruder_motor,extruder_motor extruder_gears_guidler umbilical_wiring,nvidia/nemotron-3-ultra-550b-a55b,H2
+H15,test_D,xy_belts,xy_belts xy_pulleys_idlers,xy_belts,xy_belts xy_motors_drivers xy_pulleys_idlers,nvidia/nemotron-3-ultra-550b-a55b,H2
+H16,test_D,firmware_config_macros,extruder_motor firmware_config_macros,firmware_config_macros,firmware_config_macros xy_motors_drivers xy_pulleys_idlers,nvidia/nemotron-3-ultra-550b-a55b,H2
+H17,test_D,host_computer,host_computer,host_computer,host_computer controller_board umbilical_wiring,nvidia/nemotron-3-ultra-550b-a55b,H2
+H19,test_E,z_rails,z_motor_leadscrew z_rails,z_rails,z_rails z_endstop z_motor_leadscrew,nvidia/nemotron-3-ultra-550b-a55b,H2
+H20,test_E,hotend_heater,hotend_heater umbilical_wiring,hotend_heater,hotend_heater umbilical_wiring dc_power_wiring,nvidia/nemotron-3-ultra-550b-a55b,H2
+H22,test_E,firmware_config_macros,controller_board firmware_config_macros,z_motor_leadscrew,z_motor_leadscrew firmware_config_macros dc_power_wiring,nvidia/nemotron-3-ultra-550b-a55b,H2
+H23,test_E,x_linear_rail,x_linear_rail,x_linear_rail,x_linear_rail toolhead bed_plate_carrier,nvidia/nemotron-3-ultra-550b-a55b,H2
+H24,test_E,firmware_config_macros,firmware_config_macros z_motor_leadscrew z_rails,z_motor_leadscrew,z_motor_leadscrew z_rails xy_motors_drivers,nvidia/nemotron-3-ultra-550b-a55b,H2
+H25,test_E,heatbreak_ptfe,heatbreak_ptfe hotend_fan,hotend_fan,hotend_fan heatbreak_ptfe slicer_settings,nvidia/nemotron-3-ultra-550b-a55b,H2
+H28,test_F,nozzle,nozzle slicer_settings,nozzle,nozzle slicer_settings heatbreak_ptfe,nvidia/nemotron-3-ultra-550b-a55b,H2
+H29,test_F,firmware_config_macros,firmware_config_macros hotend_thermistor,firmware_config_macros,firmware_config_macros hotend_thermistor umbilical_wiring,nvidia/nemotron-3-ultra-550b-a55b,H2
+H32,test_F,firmware_config_macros,bed_heater firmware_config_macros,firmware_config_macros,firmware_config_macros bed_heater bed_thermistor,nvidia/nemotron-3-ultra-550b-a55b,H2
+H36,test_G,extruder_gears_guidler,extruder_gears_guidler,extruder_gears_guidler,extruder_gears_guidler filament_material slicer_settings,nvidia/nemotron-3-ultra-550b-a55b,H2
+H37,test_G,filament_material,filament_material,filament_material,filament_material heatbreak_ptfe extruder_gears_guidler,nvidia/nemotron-3-ultra-550b-a55b,H2
+H42,test_H,power_supply,dc_power_wiring power_supply,power_supply,power_supply mains_power_input dc_power_wiring,nvidia/nemotron-3-ultra-550b-a55b,H2
+H43,test_H,slicer_settings,slicer_settings,slicer_settings,slicer_settings,nvidia/nemotron-3-ultra-550b-a55b,H2
+H44,test_H,filament_material,filament_material heatbreak_ptfe hotend_fan,hotend_fan,hotend_fan filament_material heatbreak_ptfe,nvidia/nemotron-3-ultra-550b-a55b,H2
+H46,test_H,dc_power_wiring,dc_power_wiring umbilical_wiring,dc_power_wiring,dc_power_wiring controller_board umbilical_wiring,nvidia/nemotron-3-ultra-550b-a55b,H2
+H47,test_H,xy_pulleys_idlers,xy_belts xy_pulleys_idlers,xy_belts,xy_belts xy_pulleys_idlers xy_motors_drivers,nvidia/nemotron-3-ultra-550b-a55b,H2
+H51,test_H,heatbreak_ptfe,heatbreak_ptfe hotend_fan,hotend_fan,hotend_fan heatbreak_ptfe slicer_settings,nvidia/nemotron-3-ultra-550b-a55b,H2
+H52,test_H,xy_belts,xy_belts xy_pulleys_idlers,xy_belts,xy_belts xy_pulleys_idlers xy_motors_drivers,nvidia/nemotron-3-ultra-550b-a55b,H2
+H53,test_H,xy_pulleys_idlers,firmware_config_macros xy_pulleys_idlers,firmware_config_macros,firmware_config_macros xy_motors_drivers xy_belts,nvidia/nemotron-3-ultra-550b-a55b,H2
+H54,test_H,extruder_gears_guidler,extruder_gears_guidler,extruder_gears_guidler,extruder_gears_guidler extruder_motor slicer_settings,nvidia/nemotron-3-ultra-550b-a55b,H2
+H57,test_H,slicer_settings,part_cooling_fan slicer_settings,slicer_settings,slicer_settings firmware_config_macros umbilical_wiring,nvidia/nemotron-3-ultra-550b-a55b,H2
+H59,test_H,slicer_settings,slicer_settings xy_motors_drivers,xy_motors_drivers,xy_motors_drivers xy_belts xy_pulleys_idlers,nvidia/nemotron-3-ultra-550b-a55b,H2
+H62,test_H,firmware_config_macros,firmware_config_macros part_cooling_fan,firmware_config_macros,firmware_config_macros part_cooling_fan power_supply,nvidia/nemotron-3-ultra-550b-a55b,H2
+H63,test_H,umbilical_wiring,hotend_thermistor umbilical_wiring,umbilical_wiring,umbilical_wiring hotend_thermistor hotend_heater,nvidia/nemotron-3-ultra-550b-a55b,H2
+H64,test_H,host_computer,host_computer,controller_board,controller_board umbilical_wiring hotend_heater,nvidia/nemotron-3-ultra-550b-a55b,H2
+H65,test_H,umbilical_wiring,extruder_motor umbilical_wiring,extruder_motor,extruder_motor umbilical_wiring xy_motors_drivers,nvidia/nemotron-3-ultra-550b-a55b,H2
+H71,test_H,extruder_gears_guidler,extruder_gears_guidler,extruder_gears_guidler,extruder_gears_guidler extruder_motor filament_material,nvidia/nemotron-3-ultra-550b-a55b,H2

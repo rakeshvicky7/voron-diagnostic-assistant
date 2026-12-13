@@ -48,6 +48,20 @@ Render's free server is too small to run the model itself, so the online version
 - Free Groq limits (requests per minute and per day) are enough for a demo; heavy use can hit them, and then the assistant falls back to the instant answer.
 - To switch the model off again, set `STUB` back to `1`.
 
+### Alternative: Gemini 3.5 Flash Lite (a model evaluated in the thesis)
+1. Create a key in Google AI Studio (https://aistudio.google.com > Get API key). Keep it secret; never paste it into chats, files or screenshots.
+2. In Render > Environment use the same variables as above, with:
+
+| Key | Value |
+|---|---|
+| `OPENAI_BASE_URL` | `https://generativelanguage.googleapis.com/v1beta/openai/` |
+| `OPENAI_API_KEY` | your Google AI Studio key |
+| `LLM_MODEL` | `gemini-3.5-flash-lite` (check the exact name in AI Studio) |
+| `MIN_SECONDS_BETWEEN_CALLS` | `4` (stays under the free per-minute limit) |
+
+- In the online app the language model re-ranks the suspects of the symptom graph (the assistant's own mode). This is not one of the configurations measured in the thesis; the thesis numbers for Gemini 3.5 Flash Lite (46 of 101 exact first) come from the single-call runs in `thesis/results/gemini_lite/`.
+- If the free quota runs out, the assistant falls back to the symptom graph answer.
+
 ## Testbench page (online)
 `https://YOUR-SERVICE.onrender.com/testbench` (also in the top bar). Type any description and compare:
 - **Analyse: symptom graph only**: symptoms found, ranked parts, and the "why" table (prior x P of each symptom).
@@ -61,7 +75,7 @@ The online version has no test sets (part 2 is hidden, `TESTBENCH_SETS=0` in the
 - Still slow on the very first visit: the free server is small (0.1 CPU). Open the page yourself once before a demo.
 
 ## Good to know
-- **Basic mode only** (no language model): 59 % right part first, 78 % within two checks on the 69 held-out cases. Full mode on your laptop: 65 % and 91 %.
+- **Basic mode only** (no language model): the failure model (M5), which ranked the exact part first in 28 of the 101 held-out cases of the thesis.
 - **Sleeps after 15 minutes without visitors.** The next visit wakes it up; the first page then takes about a minute. Open it yourself shortly before a meeting.
 - Visitors cannot change the saved case memory.
 - **Updates:** every `git push` to main rebuilds the site automatically.

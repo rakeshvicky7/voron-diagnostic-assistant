@@ -1,0 +1,36 @@
+cases: 57 | arms complete: ['C', 'CN', 'A']
+
+== exact top-3 (primary)
+C vs CN [all, n=57]: C 35, CN 32 | C only 7, CN only 4 | exact McNemar p = 0.549
+C vs CN [real, n=30]: C 14, CN 13 | C only 4, CN only 3 | exact McNemar p = 1.000
+C vs CN [constructed, n=27]: C 21, CN 19 | C only 3, CN only 1 | exact McNemar p = 0.625
+CN vs A [all, n=57]: CN 32, A 20 | CN only 15, A only 3 | exact McNemar p = 0.008
+CN vs A [real, n=30]: CN 13, A 9 | CN only 6, A only 2 | exact McNemar p = 0.289
+CN vs A [constructed, n=27]: CN 19, A 11 | CN only 9, A only 1 | exact McNemar p = 0.021
+C vs A [all, n=57]: C 35, A 20 | C only 18, A only 3 | exact McNemar p = 0.001
+C vs A [real, n=30]: C 14, A 9 | C only 7, A only 2 | exact McNemar p = 0.180
+C vs A [constructed, n=27]: C 21, A 11 | C only 11, A only 1 | exact McNemar p = 0.006
+
+== accepted top-3
+C vs CN [all, n=57]: C 46, CN 45 | C only 4, CN only 3 | exact McNemar p = 1.000
+C vs CN [real, n=30]: C 22, CN 23 | C only 1, CN only 2 | exact McNemar p = 1.000
+C vs CN [constructed, n=27]: C 24, CN 22 | C only 3, CN only 1 | exact McNemar p = 0.625
+CN vs A [all, n=57]: CN 45, A 32 | CN only 15, A only 2 | exact McNemar p = 0.002
+CN vs A [real, n=30]: CN 23, A 19 | CN only 5, A only 1 | exact McNemar p = 0.219
+CN vs A [constructed, n=27]: CN 22, A 13 | CN only 10, A only 1 | exact McNemar p = 0.012
+C vs A [all, n=57]: C 46, A 32 | C only 17, A only 3 | exact McNemar p = 0.003
+C vs A [real, n=30]: C 22, A 19 | C only 5, A only 2 | exact McNemar p = 0.453
+C vs A [constructed, n=27]: C 24, A 13 | C only 12, A only 1 | exact McNemar p = 0.003
+
+== exact top-1
+C vs CN [all, n=57]: C 19, CN 16 | C only 6, CN only 3 | exact McNemar p = 0.508
+C vs CN [real, n=30]: C 9, CN 6 | C only 3, CN only 0 | exact McNemar p = 0.250
+C vs CN [constructed, n=27]: C 10, CN 10 | C only 3, CN only 3 | exact McNemar p = 1.000
+CN vs A [all, n=57]: CN 16, A 13 | CN only 9, A only 6 | exact McNemar p = 0.607
+CN vs A [real, n=30]: CN 6, A 5 | CN only 3, A only 2 | exact McNemar p = 1.000
+CN vs A [constructed, n=27]: CN 10, A 8 | CN only 6, A only 4 | exact McNemar p = 0.754
+C vs A [all, n=57]: C 19, A 13 | C only 10, A only 4 | exact McNemar p = 0.180
+C vs A [real, n=30]: C 9, A 5 | C only 5, A only 1 | exact McNemar p = 0.219
+C vs A [constructed, n=27]: C 10, A 8 | C only 5, A only 3 | exact McNemar p = 0.727
+
+No valid component id: {'C': 0, 'CN': 0, 'A': 0}
