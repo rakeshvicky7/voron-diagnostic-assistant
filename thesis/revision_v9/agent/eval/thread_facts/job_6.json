@@ -1,0 +1,74 @@
+[
+ {
+  "id": "R21",
+  "source": "https://forum.vorondesign.com/threads/709",
+  "opener": "X shows strong ringing and a much worse resonance result than Y.",
+  "cause_to_leave_out": "Umbilical PCB and printed plate on the motor blocks resonating"
+ },
+ {
+  "id": "R28",
+  "source": "https://forum.vorondesign.com/threads/2174",
+  "opener": "Prints fail with hotend 'temperature out of range' errors; the temperature graph shows sharp dips and spikes even after replacing heater and thermistor.",
+  "cause_to_leave_out": "Intermittent contact in the umbilical breakout connectors for the thermistor"
+ },
+ {
+  "id": "H05",
+  "source": "https://forum.vorondesign.com/threads/new-tridex-build-questions.2218/",
+  "opener": "My new build under-extrudes; walls are thin and have gaps even after calibrating.",
+  "cause_to_leave_out": "extruder gear mesh badly set"
+ },
+ {
+  "id": "H12",
+  "source": "https://forum.vorondesign.com/threads/bed-thermal-fuse-blown-what-should-i-look-for.203/",
+  "opener": "I started warming up for a print today and found that the bed wasn't heating. It worked before.",
+  "cause_to_leave_out": "bed thermal fuse blown"
+ },
+ {
+  "id": "H19",
+  "source": "https://forum.vorondesign.com/threads/endstop-z-still-triggered-after-retract-ldo-0-2-kit.1657/",
+  "opener": "When homing Z the bed fails to retract and I get the error 'Endstop z still triggered after retract'. I can hear the switch click and the bed stops, the motor makes the right noise as though it tries to retract but nothing happens. With the motor off I can wind it by hand and it moves normally.",
+  "cause_to_leave_out": "Z rails out of alignment at the bottom, bed binds"
+ },
+ {
+  "id": "H26",
+  "source": "https://forum.vorondesign.com/threads/underextrusion-but-only-on-the-front-side-of-every-print.1979/",
+  "opener": "The extruder skips and makes clicking noises, but only when the print head is in the front half of the bed. In the back half it extrudes fine, also when not printing. I already swapped the extruder gears and the motor, replaced the nozzle and the filament tube, tried other filaments and checked the crimps.",
+  "cause_to_leave_out": "broken wire of the extruder motor in the toolhead cable"
+ },
+ {
+  "id": "H33",
+  "source": "https://forum.vorondesign.com/threads/theres-no-fool-like-an-old-fool.1571/",
+  "opener": "There is a low spot on the bed that seems to wander around, and the bed meshes look terrible and change from one print to the next.",
+  "cause_to_leave_out": "protective film left on the spring-steel sheet, shrinks and ruffles with heat"
+ },
+ {
+  "id": "H40",
+  "source": "https://forum.vorondesign.com/threads/meanwell-lrs-150-24-failure.1828/",
+  "opener": "My V0.2 was running fine, but after I moved it and plugged it back in there is 0 V on the +V terminal of the Meanwell 24 V supply and its green LED stays off. I didn't see any smoke, but there's a smell like cooked epoxy. I swapped in a brand-new PSU and it does exactly the same thing.",
+  "cause_to_leave_out": "The IEC power inlet/switch module was damaged and open on the neutral side, so no AC reached the PSU."
+ },
+ {
+  "id": "H47",
+  "source": "https://forum.vorondesign.com/threads/solved-v0-1-only-moves-diagonally.875/",
+  "opener": "Bringing up my V0.1, the only movement it makes is diagonal. STEPPER_BUZZ on stepper_x and on stepper_y both work properly.",
+  "cause_to_leave_out": "A motor pulley (pinion) was misaligned with the belt."
+ },
+ {
+  "id": "H54",
+  "source": "https://forum.vorondesign.com/threads/potemkin-print-great-front-messed-up-back.1787/",
+  "opener": "Since I rebuilt the extruder with new helical gears, walls facing the front print cleanly, but the back-facing walls show a diagonal wavy pattern tied to the Y direction. It also shows up on a vase-mode cylinder. I have already calibrated e-steps, pressure advance, flow and input shaper.",
+  "cause_to_leave_out": "Idler/guidler tension and the anti-squish screw were too loose, so the filament grip slipped whenever extra friction appeared during forward Y moves."
+ },
+ {
+  "id": "H61",
+  "source": "https://klipper.discourse.group/t/heater-extruder-not-heating-at-expected-rate-another-one/966",
+  "opener": "Prints keep stopping with \"Heater extruder not heating at expected rate\", always at the same point in a given file, so anything longer than an hour or two fails. I already ran PID calibration, resliced in two different slicers, changed layer height and speed and turned off pressure advance, with no change. The part fan does not seem to pull the temperature down, and the block has a silicone sock.",
+  "cause_to_leave_out": "The hotend heater cartridge was failing and could not keep the block at temperature."
+ },
+ {
+  "id": "H68",
+  "source": "https://klipper.discourse.group/t/part-cooling-fan-rarely-works/4656",
+  "opener": "I only have control of the part cooling fans about one time in ten. M106 S255 is accepted but nothing spins, and sometimes a firmware restart or replugging USB brings them back. It happens with different slicers and directly from the dashboard. Bending and wiggling the fan wires while printing does not make them start.",
+  "cause_to_leave_out": "A crimp pin had slipped out of the part-cooling-fan connector housing."
+ }
+]

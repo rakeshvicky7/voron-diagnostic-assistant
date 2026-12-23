@@ -1,0 +1,92 @@
+{
+ "id": "0c23c422",
+ "notes": [
+  "My nozzle is not working"
+ ],
+ "facts": {
+  "what_happens": "My nozzle is not working"
+ },
+ "measurements": {},
+ "asked_ids": [
+  "kind"
+ ],
+ "pending": [
+  "kind"
+ ],
+ "dont_know": [],
+ "rounds": 1,
+ "status": "gathering",
+ "log": [
+  {
+   "time": "00:02:54",
+   "user": "My nozzle is not working",
+   "reply_type": "questions",
+   "secs": 0.0
+  }
+ ],
+ "_base": {
+  "nozzle": 2.2,
+  "heatbreak_ptfe": 0.85,
+  "filament_material": 0.6,
+  "hotend_heater": 0.6,
+  "part_cooling_fan": 0.9333333333333333,
+  "toolhead": 0.8,
+  "controller_board": 0.5,
+  "mains_power_input": 0.16666666666666666,
+  "slicer_settings": 0.8,
+  "extruder_gears_guidler": 0.75,
+  "hotend_fan": 0.75
+ },
+ "last_hypotheses": [
+  {
+   "id": "nozzle",
+   "name": "Nozzle",
+   "p": 0.184,
+   "score": 0.184,
+   "why": [
+    "the part you mentioned",
+    "matches the description"
+   ]
+  },
+  {
+   "id": "part_cooling_fan",
+   "name": "Part cooling fan",
+   "p": 0.052,
+   "score": 0.052,
+   "why": [
+    "connected upstream of Nozzle (part_cooling_fan --cools_output_of--> nozzle)",
+    "matches the description"
+   ]
+  },
+  {
+   "id": "heatbreak_ptfe",
+   "name": "Heatbreak and PTFE/bowden tube",
+   "p": 0.048,
+   "score": 0.048,
+   "why": [
+    "connected upstream of Nozzle (heatbreak_ptfe --feeds_filament_to--> nozzle)",
+    "matches the description"
+   ]
+  },
+  {
+   "id": "toolhead",
+   "name": "Toolhead body and mounts",
+   "p": 0.045,
+   "score": 0.045,
+   "why": [
+    "connected upstream of Nozzle (toolhead --carries--> nozzle)",
+    "matches the description"
+   ]
+  },
+  {
+   "id": "slicer_settings",
+   "name": "Slicer settings",
+   "p": 0.045,
+   "score": 0.045,
+   "why": [
+    "upstream in the failure graph of Nozzle, Part cooling fan, Toolhead body and mounts"
+   ]
+  }
+ ],
+ "last_calcs": []
+}

@@ -1,0 +1,6 @@
+{
+ "prior": "mix",
+ "beta": 0.0,
+ "k_checks": 3,
+ "m5_add": 3
+}

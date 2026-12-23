@@ -1,0 +1,72 @@
+C R01 ['xy_belts', 'xy_motors_drivers', 'x_linear_rail'] strict3
+C R02 ['z_endstop', 'firmware_config_macros', 'filament_runout_sensor'] strict3
+C R03 ['controller_board', 'umbilical_wiring'] miss
+C R04 ['controller_board', 'power_supply'] strict3
+C R05 ['bed_plate_carrier', 'z_endstop'] strict3
+C R06 ['hotend_heater', 'hotend_thermistor', 'umbilical_wiring'] strict3
+C R07 ['xy_belts', 'x_linear_rail'] miss
+C R08 ['part_cooling_fan', 'umbilical_wiring'] strict3
+C R09 ['firmware_config_macros', 'z_rails', 'toolhead'] miss
+C R10 ['toolhead', 'x_linear_rail', 'bed_plate_carrier'] strict3
+C R11 ['hotend_heater', 'hotend_thermistor', 'umbilical_wiring'] strict3
+C R12 ['toolhead', 'z_rails', 'xy_belts'] miss
+C R13 ['controller_board'] miss
+C R14 ['umbilical_wiring', 'hotend_fan', 'toolhead'] strict3
+C C01 ['heatbreak_ptfe'] miss
+C C02 ['hotend_thermistor', 'hotend_heater', 'umbilical_wiring'] strict3
+C C03 ['hotend_heater', 'hotend_thermistor', 'umbilical_wiring'] strict3
+C C04 ['bed_thermistor', 'controller_board'] strict3
+C C05 ['bed_heater', 'bed_thermistor', 'bed_plate_carrier'] strict3
+C C06 ['bed_plate_carrier', 'z_rails', 'z_endstop'] strict3
+C C07 ['bed_plate_carrier', 'toolhead', 'firmware_config_macros'] miss
+C C08 ['xy_belts', 'hotend_heater', 'filament_material'] strict3
+C C09 ['xy_belts', 'extruder_gears_guidler'] top3
+C C10 ['xy_motors_drivers', 'xy_belts', 'xy_pulleys_idlers'] strict3
+C C11 ['hotend_fan', 'part_cooling_fan', 'heatbreak_ptfe'] strict3
+C C12 ['extruder_motor', 'heatbreak_ptfe', 'extruder_gears_guidler'] top3
+C C13 ['nozzle', 'heatbreak_ptfe', 'filament_material'] strict3
+C C14 ['extruder_gears_guidler', 'heatbreak_ptfe', 'filament_material'] strict3
+C C15 ['extruder_gears_guidler', 'filament_runout_sensor', 'heatbreak_ptfe'] miss
+C C16 ['z_motor_leadscrew', 'z_endstop'] strict3
+C C17 ['toolhead', 'bed_plate_carrier'] strict3
+C C18 ['y_linear_rails', 'x_linear_rail', 'toolhead'] miss
+C C19 ['controller_board', 'extruder_motor', 'umbilical_wiring'] miss
+C C20 ['hotend_thermistor', 'hotend_heater', 'umbilical_wiring'] strict3
+C C21 ['firmware_config_macros', 'slicer_settings', 'toolhead'] strict3
+C C22 ['extruder_motor', 'extruder_gears_guidler', 'slicer_settings'] top3
+C C23 ['hotend_heater', 'hotend_thermistor', 'extruder_motor'] top3
+C C24 ['x_linear_rail', 'xy_motors_drivers'] top3
+C C25 ['nozzle', 'heatbreak_ptfe', 'hotend_heater'] strict3
+C C26 ['umbilical_wiring'] strict3
+C C27 ['firmware_config_macros', 'filament_runout_sensor'] strict3
+C C28 ['filament_material', 'nozzle', 'heatbreak_ptfe'] strict3
+C R15 ['filament_runout_sensor', 'firmware_config_macros'] strict3
+C R16 ['y_linear_rails', 'xy_belts', 'xy_pulleys_idlers'] top3
+C R17 ['hotend_heater', 'power_supply', 'controller_board'] strict3
+C R18 ['hotend_fan', 'hotend_thermistor', 'hotend_heater'] top3
+C R19 ['xy_belts', 'xy_pulleys_idlers'] miss
+C R20 ['xy_motors_drivers', 'z_rails', 'extruder_motor'] strict3
+C R21 ['x_linear_rail', 'toolhead'] top3
+C R22 ['hotend_heater', 'hotend_thermistor', 'toolhead'] miss
+C R23 ['z_motor_leadscrew', 'z_endstop'] strict3
+C R24 ['extruder_motor', 'extruder_gears_guidler'] top3
+C R25 ['z_endstop'] top3
+C R26 ['x_linear_rail', 'toolhead'] miss
+C R27 ['extruder_motor', 'extruder_gears_guidler'] top3
+C R28 ['hotend_heater', 'hotend_thermistor', 'umbilical_wiring'] strict3
+C R29 ['extruder_gears_guidler', 'filament_material', 'extruder_motor'] strict3
+C R30 ['firmware_config_macros', 'controller_board'] top3
+# H2 control: component cards (C) vs the same facts as flat passages (CF)
+
+Model qwen2.5:7b-instruct; 54 paired cases (Study 1 test set); both arms run in the same session. Pre-registration: eval/h2_control_prereg.md.
+
+| Endpoint | C | CF | C only / CF only | exact McNemar p | CF - C (95% CI, Newcombe) |
+|---|---|---|---|---|---|
+| **Top-3, primary only (primary endpoint)** | 31/54 | 27/54 | 8 / 4 | 0.388 | -7.4 pts (-19.2 to +4.8) |
+| Top-3 with accepted alternatives | 41/54 | 43/54 | 5 / 7 | 0.774 | +3.7 pts (-9.0 to +16.3) |
+| Top-1 (primary) | 18/54 | 19/54 | 5 / 6 | 1.000 | +1.9 pts (-10.0 to +13.6) |
+
+Answers without a valid component id: C 0, CF 0.
+
+Reading: a difference near zero means that, with identical content, organising the facts by component did not change accuracy;
+a clear advantage for C would support H2 (structure matters beyond content).

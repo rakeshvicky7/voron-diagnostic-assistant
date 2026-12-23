@@ -1,0 +1,275 @@
+{
+ "cases": [
+  {
+   "id": "K26231",
+   "url": "https://klipper.discourse.group/t/26231",
+   "log_file": "26231.log",
+   "primary": "firmware_config_macros",
+   "accepted": [
+    "firmware_config_macros"
+   ],
+   "cause": "firmware built/flashed for the wrong MCU variant (STM32H723); reflashed correctly",
+   "first_message": "Recently got a SKR 3 EZ board, and i tried to flash the firmware, i tried a different cable, tried pressing and unpressing the switch (Note that the configuration in klippy.log wasnt changed since i dont get anything for /dev/serial/by-id) and i tried even formatting a with lower bytes. Dont know what to do... Newest klipper. It does flash something and the file is renamed to FIRMWARE.CUR. Can anybody pelase help?"
+  },
+  {
+   "id": "K25996",
+   "url": "https://klipper.discourse.group/t/25996",
+   "log_file": "25996.log",
+   "primary": "firmware_config_macros",
+   "accepted": [
+    "firmware_config_macros"
+   ],
+   "cause": "wrong communication pins in the firmware build configuration",
+   "first_message": "Greetings, basically \"mcu 'mcu': Unable to connect\", i have already passed for several posts on the forum already and don't have a working solution for my case (i'm guessing is something in my end), basically, the Host can see the serial and looks like is ok, same for the printer, tried several flashes and configuration (methodically followed the example config instruction for this printer), SD Cards, and USB Cables, all of which is working, dmseg seems ok, please ask whatever you want to help me solve this. I used KIAUH for everything except make clean between builds."
+  },
+  {
+   "id": "K26095",
+   "url": "https://klipper.discourse.group/t/26095",
+   "log_file": "26095.log",
+   "primary": "controller_board",
+   "accepted": [
+    "controller_board"
+   ],
+   "cause": "cheap USB cable between host and board (graph: controller_board / mcu_unstable covers the USB cable)",
+   "first_message": "Hi, I just installed klipper a few days ago on my ender 3 v3 se and using an android TV set top box that I installed armbian onto. Things have been going great until I tried using klipper's adaptive bed meshing where the printer would probe a few points then suddenly it would fail and shows this error: MCU 'mcu' shutdown: Timer too close This often indicates the host computer is overloaded. Check for other processes consuming excessive CPU time, high swap usage, disk errors, overheating, unstable voltage, or similar system problems on the host computer. Once the underlying issue is corrected, use the FIRMWARE_RESTART command to reset the firmware, reload the config, and restart the host software. Printer is shutdown. I thought it could be a problem with the bed mesh process in general so I tried to calibrate it via the UI but nope, it finished without problems. I also tried KAMP plugin but the same problem occurred. Some forum posts have suggested that It's host running out of resources but when I tried adaptive bed mesh calibrating nothing seems abnormal (normal cpu, ram, swap, disk usage)"
+  },
+  {
+   "id": "K5329",
+   "url": "https://klipper.discourse.group/t/5329",
+   "log_file": "5329.log",
+   "primary": "hotend_thermistor",
+   "accepted": [
+    "hotend_thermistor",
+    "hotend_heater"
+   ],
+   "cause": "replaced thermistor + heater cartridge kit (expert pointed to thermistor); fixed",
+   "first_message": "Printer crashes suddenly after printing for x amount of time raising a error message saying the following; Heater extruder not heating at expected rate. Transition to shutdown state: Heater extruder not heating at expected rate. See the 'verify_heater' section in docs/Config_Reference.md for the parameters that control this check. I do not know why this is happening.... some models are printed 100%, other models are halted at a random height? I've already cleaned the nozzle, tried a pid tune and even let the printer stay at 210 degrees for multiple hours to see if the error happens again. For some reason the error happens very inconsistent and I hate it to pop up after a multiple hour long print... does anyone have any clue as to why this is happening? Can I debug this in any easy way?"
+  },
+  {
+   "id": "K22038",
+   "url": "https://klipper.discourse.group/t/22038",
+   "log_file": "22038.log",
+   "primary": "hotend_thermistor",
+   "accepted": [
+    "hotend_thermistor"
+   ],
+   "cause": "bad thermistor in new pre-assembled hotend; replaced, fixed",
+   "first_message": "Got the TZ E3 V3.0 to swap to my Ender 3 Pro and am getting the following: MCU 'can0' shutdown: This generally occurs when a heater temperature exceeds its configured min_temp or max_temp. Once the underlying issue is corrected, use the FIRMWARE_RESTART command to reset the firmware, reload the config, and restart the host software. Printer is shutdown. I already switched the TH0 to Generic 3950 but still get the same math error. I did not set a custom thermal profile so I am guessing that this is a bad thermal probe?"
+  },
+  {
+   "id": "K24856",
+   "url": "https://klipper.discourse.group/t/24856",
+   "log_file": "24856.log",
+   "primary": "mains_power_input",
+   "accepted": [
+    "mains_power_input"
+   ],
+   "cause": "mains cable wall-to-PSU had no ground; swapped cable, no problem since",
+   "first_message": "Hi! Im running Klipper in a MKS SKIPR for a year or two with 0 problems. Then I had that wonderful idea of updating it, since it had a outdated linux (buster) and klipper (0.10 or 0.11). Everything went fine, flashed Linux into a new SD card, then downloaded Kiuah, installed Klipper, imported printer.cfg, made the new firmware for mcu, flashed it into the mcu and in a few hours I had Klipper running again. Problem is now mid print it suddenly stops with message: Lost communication with MCU 'mcu' OR MCU 'mcu' shutdown: Missed scheduling of next digital out event. Any way of the 'mcu' beeing mislabeled? I've defined a [mcu ebb] that indeed is connected thru a usb port to the toolhead. PS: the Host and main mcu are in the same PCB, they're wired directly with a 100Ohm resistor inbetween, so there's no way this is a faulty cable/connector"
+  },
+  {
+   "id": "K9040",
+   "url": "https://klipper.discourse.group/t/9040",
+   "log_file": "9040.log",
+   "primary": "power_supply",
+   "accepted": [
+    "power_supply"
+   ],
+   "cause": "loose metal jumper wire inside the PSU shorting to the case; found and removed",
+   "first_message": "I let a print run while I was at work, and when I came home the print had finished but I had a Lost communication with MCU message. Restarting the firmware didn't change anything. I turned off the PSU and restarted firmware. That worked. On closer inspection, the PSU was in Hiccup Mode. A little digging on the Klipper FAQ revealed this: Make sure the printer's power supply is not being overloaded. (Power fluctuations to the micro-controller's USB chip may result in resets of that chip.) I believe this is the issue, but I'm not sure where to go from here. Update: Tried new USB cable. No luck"
+  },
+  {
+   "id": "K10788",
+   "url": "https://klipper.discourse.group/t/10788",
+   "log_file": "10788.log",
+   "primary": "power_supply",
+   "accepted": [
+    "power_supply"
+   ],
+   "cause": "PSU delivered only 7 V; replaced with Mean Well, fixed",
+   "first_message": "Voron 2.4, BTT Manta M8P V1.1 with EBB36 V1.2. I was trying to heat the dragon flow hot end to 210 C, i am the getting the same kind of error verify the heater in the config, when ever i try to heat the hot end and the heating time also too long, it will go up to 80 C and then getting the same error. Hot end fan also active at the initial state of heating"
+  }
+ ],
+ "screened": [
+  {
+   "thread": "26278",
+   "skip": "log only as zip"
+  },
+  {
+   "thread": "22741",
+   "skip": "no confirmed cause (format test)"
+  },
+  {
+   "thread": "26218",
+   "skip": "probe/homing config, not one of the 31 parts"
+  },
+  {
+   "thread": "26221",
+   "skip": "not a fault (rig question)"
+  },
+  {
+   "thread": "26209",
+   "skip": "checked by title: config of probe/orientation; screened below if needed"
+  },
+  {
+   "thread": "26208",
+   "skip": "software (save_variables file)"
+  },
+  {
+   "thread": "25871",
+   "skip": "probe (Eddy) timing, not one of the 31 parts"
+  },
+  {
+   "thread": "26171",
+   "skip": "Eddy probe, not one of the 31 parts"
+  },
+  {
+   "thread": "26165",
+   "skip": "config question"
+  },
+  {
+   "thread": "26156",
+   "skip": "CAN setup"
+  },
+  {
+   "thread": "26129",
+   "skip": "load cell probe, not one of the 31 parts"
+  },
+  {
+   "thread": "26145",
+   "skip": "Eddy probe"
+  },
+  {
+   "thread": "26103",
+   "skip": "flashing question"
+  },
+  {
+   "thread": "26031",
+   "skip": "CAN toolheads (3 toolheads), not Voron 0.2 parts"
+  },
+  {
+   "thread": "26076",
+   "skip": "not a fault"
+  },
+  {
+   "thread": "26072",
+   "skip": "Eddy probe"
+  },
+  {
+   "thread": "26035",
+   "skip": "Klipper software bug"
+  },
+  {
+   "thread": "26033",
+   "skip": "Eddy probe"
+  },
+  {
+   "thread": "26030",
+   "skip": "question"
+  },
+  {
+   "thread": "25997",
+   "skip": "software install"
+  },
+  {
+   "thread": "26002",
+   "skip": "Cartographer probe"
+  },
+  {
+   "thread": "26001",
+   "skip": "driver question"
+  },
+  {
+   "thread": "25998",
+   "skip": "hybrid corexy config"
+  },
+  {
+   "thread": "25974",
+   "skip": "question"
+  },
+  {
+   "thread": "25989",
+   "skip": "probe tap"
+  },
+  {
+   "thread": "25987",
+   "skip": "no log attached (title)"
+  },
+  {
+   "thread": "25927",
+   "skip": "not a fault"
+  },
+  {
+   "thread": "25978",
+   "skip": "cause not confirmed (lack of power suspected, no final fix)"
+  },
+  {
+   "thread": "25912",
+   "skip": "no klippy.log attached; no confirmed cause"
+  },
+  {
+   "thread": "25594",
+   "skip": "already used in an earlier test set (excluded)"
+  },
+  {
+   "thread": "13264",
+   "skip": "already used in an earlier test set (excluded)"
+  },
+  {
+   "thread": "17748",
+   "skip": "already used in an earlier test set (excluded)"
+  },
+  {
+   "thread": "4117",
+   "skip": "cause not confirmed (many changes at once, poster unsure)"
+  },
+  {
+   "thread": "10894",
+   "skip": "cause not confirmed"
+  },
+  {
+   "thread": "2139",
+   "skip": "cause not confirmed (board suspected, fix not reported)"
+  },
+  {
+   "thread": "17674",
+   "skip": "cause not confirmed"
+  },
+  {
+   "thread": "18085",
+   "skip": "cause not stated (poster says solved, not how)"
+  },
+  {
+   "thread": "12538",
+   "skip": "chamber sensor (not one of the 31 parts); log only on Dropbox"
+  },
+  {
+   "thread": "11796",
+   "skip": "log only as zip"
+  },
+  {
+   "thread": "21458",
+   "skip": "cause not confirmed"
+  },
+  {
+   "thread": "19014",
+   "skip": "log only as zip (cause: fake PSU)"
+  },
+  {
+   "thread": "13251",
+   "skip": "cause not confirmed"
+  },
+  {
+   "thread": "22776",
+   "skip": "log only as zip (cause: config max_power)"
+  },
+  {
+   "thread": "21738",
+   "skip": "cause not found (only error check relaxed)"
+  },
+  {
+   "thread": "18952",
+   "skip": "log only as zip; cause uncertain"
+  }
+ ]
+}

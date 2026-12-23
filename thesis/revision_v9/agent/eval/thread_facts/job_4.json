@@ -1,0 +1,74 @@
+[
+ {
+  "id": "R19",
+  "source": "https://forum.vorondesign.com/threads/17477",
+  "opener": "Layer shifts appear late in the print, and the X/Y motors are very hot to the touch.",
+  "cause_to_leave_out": "Overhangs curl up and the nozzle hits them; XY run_current set too high (0.79 A) heats motors"
+ },
+ {
+  "id": "R26",
+  "source": "https://forum.vorondesign.com/threads/1259",
+  "opener": "At start-up X homing fails with 'No trigger on x after full movement' and the head keeps pushing into the rear right corner.",
+  "cause_to_leave_out": "position_endstop/position_max for X not matching the V0 geometry (0,0 front left; X endstop at 120)"
+ },
+ {
+  "id": "H03",
+  "source": "https://klipper.discourse.group/t/adc-out-of-range-changed-my-heater-cartridge-but-still-nothing/22135",
+  "opener": "Klipper shuts down with 'ADC out of range'. I changed the heater cartridge but nothing changed.",
+  "cause_to_leave_out": "broken thermistor wire; replaced the thermistor"
+ },
+ {
+  "id": "H10",
+  "source": "https://forum.vorondesign.com/threads/part-cooling-fan-troubleshoot.1959/",
+  "opener": "Neither part cooling fan turns on. They make about 5 revolutions, then halt, and repeat that every 2-3 seconds. I can spin them by hand. The hotend fan is fine.",
+  "cause_to_leave_out": "both part cooling fans defective"
+ },
+ {
+  "id": "H17",
+  "source": "https://klipper.discourse.group/t/random-timeout-with-mcu-mcu/21366",
+  "opener": "I get random 'Timeout with MCU mcu', sometimes after a couple of minutes, sometimes after 24 hours, mostly in the middle of prints but once in standby. I tried different power supplies for the Raspberry, different USB cables and another SD card.",
+  "cause_to_leave_out": "defective Raspberry Pi"
+ },
+ {
+  "id": "H24",
+  "source": "https://forum.vorondesign.com/threads/new-build-z-axis-issues.1665/",
+  "opener": "New build. The Z stepper moves down, contacts the Z endstop, moves away from it, then makes a terrible ratcheting sound and will not move anymore. I can command it 1 mm at a time for 5 or 10 mm, then it just grinds.",
+  "cause_to_leave_out": "Z motor run_current too low"
+ },
+ {
+  "id": "H31",
+  "source": "https://forum.vorondesign.com/threads/pancake-extruder-motor-klipper-reports-short-to-positive.1716/",
+  "opener": "New build. When I try to extrude filament Klipper shuts down and reports that the extruder motor driver is shorted. Everything else works fine.",
+  "cause_to_leave_out": "wrong wire order in the extruder motor connector"
+ },
+ {
+  "id": "H38",
+  "source": "https://forum.vorondesign.com/threads/random-halts-freezes-of-klipper-rpi-software-hardware.2148/",
+  "opener": "The printer randomly freezes during prints, after 20, 35, 60 or 80 minutes. The web page and the screen stop responding, only a power cycle helps. There are no errors in any log. I changed USB cables, ports and the Pi power supply.",
+  "cause_to_leave_out": "64-bit OS on a Raspberry Pi 3B+"
+ },
+ {
+  "id": "H45",
+  "source": "https://forum.vorondesign.com/threads/v0-1-running-btt-e3-v3-0-extruder-doesnt-extrude.1225/",
+  "opener": "I just swapped my SKR Mini E3 V2 for a V3.0 and now the extruder motor never turns, although homing and the rest of a print run normally. The motor is definitely in the right connector, the hotend heats and passed PID tuning, min extrude temp is set to 0, and I can push filament through the nozzle by hand. I built the new printer.cfg using my old one as a reference.",
+  "cause_to_leave_out": "The extruder enable_pin was carried over from the SKR Mini E3 V2 config (!PD2) instead of the V3 pin (!PD1)."
+ },
+ {
+  "id": "H52",
+  "source": "https://forum.vorondesign.com/threads/stepper-motors-are-too-hard.65/",
+  "opener": "On my first V0.1 build the toolhead is very hard to move by hand, even with the belts so loose they almost fall off. The rails feel smooth as long as the belt isn't running past the stepper motors, and the frame is square. Another V0.1 I have access to has much tighter belts and still moves easily.",
+  "cause_to_leave_out": "Both belts were routed on the wrong side of the bearings at the motors, so they dragged on plastic."
+ },
+ {
+  "id": "H59",
+  "source": "https://forum.vorondesign.com/threads/skipping-issues-during-printing-big-prints.1460/",
+  "opener": "Small prints in the middle of the bed are fine, but on large or full-plate prints a high-pitched sound starts at random moments and the axes skip. I have thread-locked the pulley grub screws, re-tensioned the belts, raised motor current and confirmed stealthChop is off. The motors are only lukewarm.",
+  "cause_to_leave_out": "The default OrcaSlicer profile speeds were far too high for the motion system, causing skipped steps."
+ },
+ {
+  "id": "H66",
+  "source": "https://klipper.discourse.group/t/x-endstop-triggers-then-does-not-release/20998",
+  "opener": "When homing starts, the X endstop goes to triggered right away and stays that way until I power-cycle; a firmware restart does not clear it. Homing ends with \"endstop still triggered after retract\", even with no switch plugged in. Inverting the pin, a short USB cable, a fresh config and reflashing the MCU did not help, and other endstop ports behave the same once that axis homes.",
+  "cause_to_leave_out": "DIAG jumpers were fitted on the board, linking the drivers' diag outputs to the endstop inputs, so the endstops showed triggered as soon as the motors moved."
+ }
+]

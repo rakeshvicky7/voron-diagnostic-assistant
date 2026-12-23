@@ -1,0 +1,155 @@
+{
+ "44c8c534efbc767788afb7bc44023b3c": {
+  "intent": "greeting",
+  "observations": [
+   {
+    "symptom": "layer_shift",
+    "status": "seen",
+    "quote": "invented words here"
+   }
+  ],
+  "ruled_out": [],
+  "parts_asked": []
+ },
+ "4e8f8d66a5d1424004c2ceca8227730f": {
+  "intent": "unrelated",
+  "observations": [
+   {
+    "symptom": "layer_shift",
+    "status": "seen",
+    "quote": "invented words here"
+   }
+  ],
+  "ruled_out": [],
+  "parts_asked": []
+ },
+ "7a1f51f2d53f4275902529d9bd8e9413": {
+  "intent": "question",
+  "observations": [
+   {
+    "symptom": "layer_shift",
+    "status": "seen",
+    "quote": "invented words here"
+   }
+  ],
+  "ruled_out": [],
+  "parts_asked": [
+   "extruder_gears_guidler"
+  ]
+ },
+ "6c6d0f167061bbe68b3b52ebc990157f": {
+  "answer": "The extruder gears grip the filament (from the facts)."
+ },
+ "a2de7d7ac2a6f1a3353e24e2b304fd2b": {
+  "intent": "problem",
+  "observations": [
+   {
+    "symptom": "clicking",
+    "status": "seen",
+    "quote": "the extruder clicks"
+   },
+   {
+    "symptom": "layer_shift",
+    "status": "seen",
+    "quote": "invented words here"
+   }
+  ],
+  "ruled_out": [
+   {
+    "part": "hotend_fan",
+    "quote": "replaced the hotend fan"
+   }
+  ],
+  "parts_asked": []
+ },
+ "df0650405b8ba538aac308d9c4ff3c09": {
+  "verdict": "need_more_information",
+  "reason": "suspects are close",
+  "correction": {
+   "type": "none",
+   "target": "none"
+  },
+  "reply": "Not enough yet. I suspect Heatbreak and PTFE/bowden tube, Hotend (heatsink) fan, Extruder motor and driver.",
+  "ask": [
+   "hotend_fan_stop"
+  ]
+ },
+ "862ec186120d9ef6c8378da8690ef116": {
+  "verdict": "inconsistent",
+  "reason": "first suspect already replaced",
+  "correction": {
+   "type": "rule_out_part",
+   "target": "hotend_fan"
+  },
+  "reply": "x",
+  "ask": []
+ },
+ "d041ce1654dc7891b45892fbe2296585": {
+  "verdict": "need_more_information",
+  "reason": "suspects are close",
+  "correction": {
+   "type": "none",
+   "target": "none"
+  },
+  "reply": "Not enough yet. I suspect Heatbreak and PTFE/bowden tube, Hotend (heatsink) fan, Extruder motor and driver.",
+  "ask": [
+   "worse_fast"
+  ]
+ },
+ "43fc2248279bb55ba90634788ea160bc": {
+  "verdict": "inconsistent",
+  "reason": "first suspect already replaced",
+  "correction": {
+   "type": "rule_out_part",
+   "target": "hotend_fan"
+  },
+  "reply": "x",
+  "ask": []
+ },
+ "51d8fe9720a8b0f3ec10a5005eba625e": {
+  "verdict": "need_more_information",
+  "reason": "suspects are close",
+  "correction": {
+   "type": "none",
+   "target": "none"
+  },
+  "reply": "Not enough yet. I suspect Extruder motor and driver, Nozzle, Extruder gears and guidler (idler arm).",
+  "ask": [
+   "worse_fast"
+  ]
+ },
+ "1e2066991d3aa186aa1baf1aa76beed6": {
+  "intent": "problem",
+  "observations": [
+   {
+    "symptom": "layer_shift",
+    "status": "seen",
+    "quote": "invented words here"
+   }
+  ],
+  "ruled_out": [],
+  "parts_asked": []
+ },
+ "bf9ce3fb6bffb25c534b11d74d7a28d4": {
+  "verdict": "inconsistent",
+  "reason": "first suspect already replaced",
+  "correction": {
+   "type": "rule_out_part",
+   "target": "hotend_fan"
+  },
+  "reply": "x",
+  "ask": []
+ },
+ "c789ae1772c7d4a250978972381dc8d2": {
+  "verdict": "need_more_information",
+  "reason": "suspects are close",
+  "correction": {
+   "type": "none",
+   "target": "none"
+  },
+  "reply": "Not enough yet. I suspect Nozzle, Extruder motor and driver, Hotend (heatsink) fan.",
+  "ask": [
+   "hard_push"
+  ]
+ }
+}

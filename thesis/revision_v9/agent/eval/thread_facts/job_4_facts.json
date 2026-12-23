@@ -1,0 +1,195 @@
+[
+ {
+  "id": "R19",
+  "fetched": true,
+  "facts": [
+   "Before this the prints were flawless.",
+   "The problem started when I began printing a new set of parts (for an MPCNC).",
+   "The layer shifts appear late in the print.",
+   "The model is about 5 x 5 cm with 45% infill.",
+   "The shift happens exactly at the height where a hole is bridged over.",
+   "The shift was about 0.8 mm.",
+   "When the print finishes the X and Y motors are so hot you don't want to touch them.",
+   "The motors are silent while printing.",
+   "Microsteps are set to 32.",
+   "I have Klipper TMC Autotune installed.",
+   "Blowing fans on the motors cooled them down but did not stop the layer shifts."
+  ]
+ },
+ {
+  "id": "R26",
+  "fetched": true,
+  "facts": [
+   "The printer is a new FYSETC Voron 0.2 Pro R1 kit with the preloaded Catalyst board.",
+   "On boot I get the error 'No trigger on x after full movement'.",
+   "The X axis keeps pushing the toolhead into the rear right side.",
+   "X and Y use sensorless homing, which should be active by default.",
+   "The X axis does move at boot, it just never registers a trigger.",
+   "Y homes fine with sensorless homing; only X fails.",
+   "Z uses a physical Z endstop and works fine.",
+   "I did not change anything in the config files from the FYSETC GitHub; there are no jumpers mentioned for sensorless homing.",
+   "Separately, the bed and nozzle heaters do not heat up and error out when I set temperatures manually."
+  ]
+ },
+ {
+  "id": "H03",
+  "fetched": true,
+  "facts": [
+   "The printer is a custom Ender 6 with the stock board and a Raspberry Pi 3B+.",
+   "The error is: MCU 'mcu' shutdown: ADC out of range.",
+   "Klipper also reports: Sensor 'extruder' temperature -99.585 not in range 0.000:300.000.",
+   "I have not been able to get rid of this error for about a month.",
+   "I replaced the heater cartridge and nothing changed.",
+   "The hotend is a Micro Swiss NG with a glass bead thermistor.",
+   "The thermistor wire goes to a daughterboard on the toolhead.",
+   "I checked the thermistor with a multimeter and it seemed OK to me."
+  ]
+ },
+ {
+  "id": "H10",
+  "fetched": true,
+  "facts": [
+   "The printer is a newly assembled V0.2 S-1 kit from Fabreeko with a mini Stealthburner toolhead.",
+   "I noticed it on my first test cube: neither part cooling fan turns on.",
+   "With a multimeter the part fan pins on the toolhead board read 12V at rest and 24V after M106 S255.",
+   "The fans make about 5 revolutions, stop, and repeat that every 2-3 seconds.",
+   "I can spin the fans freely by hand; nothing is catching.",
+   "The hotend fan works normally.",
+   "When I plug the part cooling fans into the hotend fan terminal they still don't work.",
+   "When I plug the hotend fan into each part cooling fan terminal it runs.",
+   "I swapped the ends of the umbilical cable and nothing changed; the plug was seated properly.",
+   "The hotend is a very tight fit in the toolhead, so I can't easily get at the fan wires."
+  ]
+ },
+ {
+  "id": "H17",
+  "fetched": true,
+  "facts": [
+   "The printer has a stock STM32F103 board with a Raspberry Pi 3B+ as host.",
+   "I have been running Klipper for about 3 weeks.",
+   "The error is 'Timeout with MCU 'mcu'' followed by 'Lost communication with MCU 'mcu''.",
+   "It happens randomly, sometimes after a couple of minutes, sometimes after 24 hours.",
+   "It mostly happens in the middle of prints, but once happened in standby.",
+   "Different power supplies for the Raspberry Pi did not help.",
+   "Different USB cables and isolating the 5V pin of the USB cable did not help.",
+   "A different micro SD card and a different OS image (MainsailOS) did not help.",
+   "Reflashing the firmware several times, including a prebuilt one, did not help.",
+   "Lowering the baud rate from 250000 to 115200 made it less frequent but it still timed out after 3 days.",
+   "dmesg shows 'ch341-uart ttyUSB0: usb_serial_generic_read_bulk_callback - urb stopped: -32' every time.",
+   "dmesg also shows 'mmc1: Controller never released inhibit bit(s)' and brcmfmac sdio read failures."
+  ]
+ },
+ {
+  "id": "H24",
+  "fetched": true,
+  "facts": [
+   "I recently completed my Voron 0.2 build and am still calibrating.",
+   "The Z stepper moves down, contacts the Z endstop, and moves away from it.",
+   "After that it makes a terrible ratcheting sound and will not move anymore.",
+   "I can command Z 1 mm at a time for about 5 to 10 mm, then it just grinds.",
+   "I used the LDO stepper motor kit.",
+   "The config settings look OK to me."
+  ]
+ },
+ {
+  "id": "H31",
+  "fetched": true,
+  "facts": [
+   "This is a new build that I am still checking motors and motion on.",
+   "When I try to extrude, Klipper shuts down and reports the extruder motor driver shorted to positive.",
+   "Everything else works fine.",
+   "The extruder is a Clockwork 2 with a round LDO pancake motor (LDO-36STH20-1004AHG).",
+   "The mainboard is an Octopus with the extruder on MOTOR6.",
+   "The toolhead uses a Hartk 2-piece PCB.",
+   "I re-pinned the extruder motor connector myself during the build.",
+   "Each motor coil measures about 2.1 ohm and there is no short between the coils.",
+   "The harness between the mainboard and the toolhead PCB connector checks out fine."
+  ]
+ },
+ {
+  "id": "H38",
+  "fetched": true,
+  "facts": [
+   "The printer is an LDO kit with a Leviathan mainboard and a Nitehawk toolhead board.",
+   "The host is a Raspberry Pi 3B+ running fully updated Raspberry Pi OS and Klipper.",
+   "I have had the printer for about two weeks and it prints beautifully apart from this.",
+   "So far I have only printed PLA at 215 C nozzle and 60 C bed.",
+   "It freezes randomly during prints, after 20, 35, 60 or 80 minutes.",
+   "The whole Pi freezes: no web interface, no SSH, and KlipperScreen stops working.",
+   "Only a power off and on brings it back.",
+   "There are no errors in klippy, moonraker or fluidd logs, journalctl or dmesg.",
+   "Different USB cables and USB ports between the Leviathan and the Pi did not help.",
+   "Giving the Pi its own 3A power adapter did not help.",
+   "Reinstalling the OS on a different USB thumb drive did not help.",
+   "The Pi runs at about 40 C with the fans on and about 50 C at idle."
+  ]
+ },
+ {
+  "id": "H45",
+  "fetched": true,
+  "facts": [
+   "I replaced an SKR Mini E3 V2 with an SKR Mini E3 V3.0 in my Voron 0.1.",
+   "Since the swap the extruder motor does not rotate at all.",
+   "Homing works and a print runs normally except for the extruder.",
+   "I have checked several times that the extruder motor is plugged into the correct connector.",
+   "I built the new printer.cfg using my old printer.cfg as a reference.",
+   "Using the reference V3.0 driver settings (interpolate False, no hold_current) did not help.",
+   "The extruder motor is an LDO 36STH17-1004AHG on a TMC2209 with run_current 0.3.",
+   "The hotend heats and the PID tune ran without issues.",
+   "min_extrude_temp is set to 0.",
+   "I can push filament through the nozzle by hand."
+  ]
+ },
+ {
+  "id": "H52",
+  "fetched": true,
+  "facts": [
+   "This is my first Voron 0.1 build.",
+   "The toolhead is almost stuck and needs a lot of force to move by hand.",
+   "I loosened the belts until they almost fall off and it is still very hard to move.",
+   "The linear rails feel smooth as long as the belt is not running past the stepper motors.",
+   "The frame is as square as I can get it.",
+   "Another Voron 0.1 I have access to has much tighter belts and its toolhead still moves easily."
+  ]
+ },
+ {
+  "id": "H59",
+  "fetched": true,
+  "facts": [
+   "The printer has about 300 hours on it.",
+   "Small prints in the center of the bed come out fine.",
+   "On big or full-plate prints a high-pitched sound starts and then the axes skip.",
+   "It happens at random moments: sometimes at the start of the print, sometimes at the end.",
+   "It happened with TPU and also with full plates of ABS.",
+   "When it skips it keeps skipping for several seconds while still partly moving.",
+   "The X/Y pulley grub screws are thread-locked and still solid.",
+   "Tensioning the belts more made the sound start even earlier.",
+   "stealthChop is not enabled.",
+   "Raising the motor current did not help.",
+   "Belt paths look correct and the belts show no wear.",
+   "First layers look perfect.",
+   "The X/Y steppers are only lukewarm during printing.",
+   "The print surface shows no serious defects when I abort the print.",
+   "The X/Y steppers are the ones that came with the kit."
+  ]
+ },
+ {
+  "id": "H66",
+  "fetched": true,
+  "facts": [
+   "It is a custom printer on an MKS Gen L V2 board with a Raspberry Pi host.",
+   "I wired the steppers and endstops directly, without the original module boards.",
+   "The first moves worked, then homing started failing with 'endstop still triggered after retract'.",
+   "The X endstop shows triggered as soon as X homing starts, even with no switch plugged in.",
+   "The motor turns a bit in one direction and stops; there is no retract.",
+   "Once triggered it stays triggered until I power cycle; a FIRMWARE_RESTART does not clear it.",
+   "After a reboot, triggering the switch by hand works normally until I home.",
+   "Inverting or un-inverting the endstop pin made no difference.",
+   "A short USB cable and a completely new config gave the same result.",
+   "With all steppers and endstops unplugged, homing still gives the same error.",
+   "Reflashing the MCU made no difference.",
+   "Moving the X endstop to another endstop port fixed X, but then the axis on that port showed the same problem.",
+   "Shorting the endstop signal pin to ground toggles the state correctly until that axis homes."
+  ]
+ }
+]

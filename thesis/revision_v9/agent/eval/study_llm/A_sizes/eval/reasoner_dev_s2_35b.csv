@@ -1,0 +1,44 @@
+id,set,answer,graph,R,graph+R,graph+G,R_top3,enough_info,revised,secs
+P01,practice,hotend_fan,1,1,1,,hotend_fan umbilical_wiring heatbreak_ptfe,False,True,91
+P02,practice,umbilical_wiring,1,1,1,,hotend_thermistor umbilical_wiring,False,False,43
+P03,practice,umbilical_wiring,2,3,3,,extruder_gears_guidler filament_material extruder_motor,False,True,88
+P04,practice,firmware_config_macros,3,1,1,,firmware_config_macros extruder_motor extruder_gears_guidler,False,False,67
+P05,practice,host_computer,1,2,1,,power_supply host_computer dc_power_wiring,False,True,72
+P06,practice,umbilical_wiring,1,2,1,,hotend_fan umbilical_wiring hotend_thermistor,False,True,71
+P07,practice,firmware_config_macros,1,1,1,,firmware_config_macros z_endstop bed_plate_carrier,False,True,76
+P08,practice,filament_material,4,5,,,umbilical_wiring slicer_settings extruder_motor,False,False,100
+P09,practice,xy_belts,1,1,1,,xy_belts xy_motors_drivers xy_pulleys_idlers,False,False,79
+P10,practice,xy_pulleys_idlers,1,1,1,,xy_belts xy_pulleys_idlers x_linear_rail,False,False,52
+P11,practice,xy_pulleys_idlers,1,1,1,,xy_belts xy_pulleys_idlers,False,False,34
+P12,practice,firmware_config_macros,1,5,1,,dc_power_wiring power_supply umbilical_wiring,False,False,103
+P13,practice,bed_plate_carrier,4,,4,,z_motor_leadscrew z_rails x_linear_rail,False,False,58
+P14,practice,z_motor_leadscrew,1,1,1,,z_motor_leadscrew z_rails,False,False,42
+P15,practice,umbilical_wiring,1,1,1,,umbilical_wiring controller_board,False,False,60
+R01,test_A,xy_motors_drivers,1,3,1,1,firmware_config_macros xy_belts xy_motors_drivers,False,True,70
+R02,test_A,firmware_config_macros,1,1,1,1,firmware_config_macros controller_board,False,True,65
+R03,test_A,hotend_thermistor,1,1,1,1,firmware_config_macros,True,False,41
+R04,test_A,power_supply,2,4,4,2,umbilical_wiring controller_board dc_power_wiring,False,True,67
+R05,test_A,bed_plate_carrier,1,1,1,1,bed_plate_carrier z_motor_leadscrew z_endstop,False,True,70
+R06,test_A,hotend_thermistor,1,1,1,1,hotend_thermistor firmware_config_macros umbilical_wiring,False,True,59
+R07,test_A,extruder_motor,3,,3,3,xy_belts xy_pulleys_idlers toolhead,False,True,63
+R08,test_A,part_cooling_fan,1,2,1,1,umbilical_wiring part_cooling_fan,False,False,45
+R09,test_A,xy_motors_drivers,3,2,1,5,firmware_config_macros xy_motors_drivers,True,True,60
+R10,test_A,x_linear_rail,1,4,3,1,z_motor_leadscrew z_rails bed_plate_carrier,False,True,86
+R11,test_A,umbilical_wiring,1,2,1,1,hotend_fan umbilical_wiring hotend_thermistor,False,True,59
+R12,test_A,slicer_settings,5,,,,x_linear_rail xy_belts z_motor_leadscrew,False,True,81
+R13,test_A,host_computer,2,2,3,2,dc_power_wiring power_supply controller_board,False,True,71
+R14,test_A,umbilical_wiring,1,1,1,1,umbilical_wiring part_cooling_fan hotend_fan,False,True,71
+C01,test_A,extruder_motor,2,4,4,2,slicer_settings nozzle filament_material,False,True,74
+C02,test_A,hotend_thermistor,1,1,1,1,hotend_thermistor umbilical_wiring hotend_fan,True,False,55
+C03,test_A,hotend_heater,1,2,1,1,hotend_fan hotend_heater firmware_config_macros,False,True,64
+C04,test_A,bed_thermistor,1,1,1,1,bed_thermistor controller_board bed_heater,False,False,51
+C05,test_A,bed_heater,2,1,2,1,bed_heater bed_thermal_fuse bed_thermistor,False,False,63
+C06,test_A,z_endstop,5,2,3,5,firmware_config_macros z_endstop bed_plate_carrier,False,True,75
+C07,test_A,z_endstop,2,2,1,4,bed_plate_carrier z_endstop z_motor_leadscrew,False,False,65
+C08,test_A,xy_belts,3,3,3,1,xy_pulleys_idlers xy_motors_drivers xy_belts,False,True,73
+C09,test_A,xy_pulleys_idlers,2,1,2,1,xy_pulleys_idlers xy_motors_drivers xy_belts,False,True,67
+C10,test_A,xy_motors_drivers,1,1,1,1,xy_motors_drivers xy_belts x_linear_rail,False,False,56
+C11,test_A,part_cooling_fan,1,2,1,1,hotend_fan part_cooling_fan slicer_settings,False,True,66
+C12,test_A,hotend_fan,1,1,1,1,hotend_fan extruder_motor extruder_gears_guidler,False,True,72
+C13,test_A,nozzle,1,2,1,1,filament_material nozzle hotend_fan,False,True,68
+C14,test_A,extruder_gears_guidler,1,2,1,1,hotend_fan extruder_gears_guidler heatbreak_ptfe,False,False,79

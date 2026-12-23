@@ -1,0 +1,74 @@
+[
+ {
+  "id": "R18",
+  "source": "https://forum.vorondesign.com/threads/903",
+  "opener": "After about 100 hours, toolhead functions drop out at random: the hotend temperature reading jumps and the hotend fan stops when the head moves.",
+  "cause_to_leave_out": "Poor pin contact in the umbilical connector"
+ },
+ {
+  "id": "R25",
+  "source": "https://forum.vorondesign.com/threads/1657",
+  "opener": "Z homing fails with 'endstop z still triggered after retract'; the motor sounds like it is turning but the bed does not move up off the switch.",
+  "cause_to_leave_out": "Z rails misaligned near the bottom of travel, binding the bed"
+ },
+ {
+  "id": "H02",
+  "source": "https://klipper.discourse.group/t/heater-extruder-not-heating-at-expected-rate-once-more/9886",
+  "opener": "The hotend heater randomly cuts out during prints and Klipper stops with 'heater extruder not heating at expected rate'.",
+  "cause_to_leave_out": "heater wires from the cartridge to the board damaged; replacing them fixed it"
+ },
+ {
+  "id": "H09",
+  "source": "https://klipper.discourse.group/t/wrong-thermistor-readings/9356",
+  "opener": "The temperature readings are wrong, the hotend shows a value far from the real temperature even when cold.",
+  "cause_to_leave_out": "damaged thermistor"
+ },
+ {
+  "id": "H16",
+  "source": "https://forum.vorondesign.com/threads/layer-shift-along-x-and-y-at-third-layer.17422/",
+  "opener": "New build. On my first print the printhead skipped about 15 mm along X and along Y when printing the third layer, always at the same spot. I checked the grub screws on all motors and re-tensioned the belts, no change.",
+  "cause_to_leave_out": "extruder driver uart_pin wrong in printer.cfg"
+ },
+ {
+  "id": "H23",
+  "source": "https://forum.vorondesign.com/threads/irregular-first-layer.404/",
+  "opener": "My first layer is irregular in a band that runs across X near the front of the bed. In that band every other line is squished well and every other line bulges up, depending on the direction the head moves. The middle of the bed prints fine. The bed is clean and level and the extruder is calibrated.",
+  "cause_to_leave_out": "X rail carriage has play (preload too low), toolhead rocks"
+ },
+ {
+  "id": "H30",
+  "source": "https://forum.vorondesign.com/threads/voron-2-4-300mm-belt-moves-up-on-b-drive-corner.225/",
+  "opener": "In certain moves I hear a really loud noise that sounds like step skipping. Watching the belts, the belt at the B drive moves up until it scratches the printed housing. It happens when the head is near the front right corner and on quick moves from there.",
+  "cause_to_leave_out": "idlers let the belt climb; belt damaged"
+ },
+ {
+  "id": "H37",
+  "source": "https://forum.vorondesign.com/threads/print-splitting-at-certain-height.313/",
+  "opener": "On tall prints, at around 8 inches height, the layers start to look like they are splitting. When I extrude by hand the line starts thick and smooth and then gets thin and rough, and the filament tube jerks.",
+  "cause_to_leave_out": "kink in the filament on the spool, high resistance in the filament path"
+ },
+ {
+  "id": "H44",
+  "source": "https://forum.vorondesign.com/threads/v0-1-extruder-stops-extruding-after-20-30-min.912/",
+  "opener": "When printing PLA, after about 20-30 minutes the extruder starts to stick or under-extrude. Pushing the filament by hand gets it going for a few minutes, then it happens again, and the filament shows a worn spot from the drive gears. I replaced both PTFE tubes and the extruder gears, set retraction to zero and tried different hotend temperatures without success. The printer is fully enclosed, and with the top cover off it seems to happen less.",
+  "cause_to_leave_out": "PLA was being printed in a fully closed, heated-up enclosure, so it softened and jammed (heat creep)."
+ },
+ {
+  "id": "H51",
+  "source": "https://forum.vorondesign.com/threads/heat-creep-issues-with-lgx-shroud.513/",
+  "opener": "Printing ABS at 245/110 °C, some prints keep failing late in the job with full heat creep all the way up the heatsink, and it's more likely after a couple of prints that day. The hotend fan is new and never seems to slow. Switching from a Dragon HF to an SF and then a Dragonfly with a 3010 fan, and printing faster, only helped a little. It started after I changed to the LGX toolhead.",
+  "cause_to_leave_out": "Enclosure air above 60 °C overheated the hotend heatsink and caused heat creep; a temperature-controlled exhaust fan fixed it."
+ },
+ {
+  "id": "H58",
+  "source": "https://forum.vorondesign.com/threads/raspi-freezing-on-startup.8467/",
+  "opener": "Most of the time the Pi hangs at startup on the login prompt before Klipper starts: Mainsail is unreachable and a USB keyboard does nothing. I tried isolating the USB 5 V line, a separate power supply for the Pi and a fresh install. It only boots reliably if the Pi gets power before the controller board.",
+  "cause_to_leave_out": "The Raspberry Pi was faulty (hardware); a replacement Pi with the same SD card worked."
+ },
+ {
+  "id": "H65",
+  "source": "https://klipper.discourse.group/t/extruder-motor-flicking-back-and-forwards-no-feed/17406",
+  "opener": "After I stripped and reassembled the hotend to clear a clog, the extruder motor only clicks back and forth and does not feed filament. When I move it to another driver socket, the fault stays with this motor. A different driver, a brand-new motor and a clean reinstall of Klipper and the config made no difference. The motor turns freely out of the extruder.",
+  "cause_to_leave_out": "One conductor of the extruder motor cable had broken (open circuit) at the crimp by the motor-end connector."
+ }
+]

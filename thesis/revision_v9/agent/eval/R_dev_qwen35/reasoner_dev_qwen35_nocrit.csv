@@ -1,0 +1,44 @@
+id,set,answer,graph,R,graph+R,graph+G,R_top3,enough_info,revised,secs
+P01,practice,hotend_fan,1,1,1,,hotend_fan heatbreak_ptfe umbilical_wiring,True,False,0
+P02,practice,umbilical_wiring,1,1,1,,umbilical_wiring hotend_thermistor,False,False,0
+P03,practice,umbilical_wiring,2,5,2,,x_linear_rail y_linear_rails bed_plate_carrier,False,False,0
+P04,practice,firmware_config_macros,3,1,1,,firmware_config_macros slicer_settings extruder_gears_guidler,False,False,0
+P05,practice,host_computer,1,1,1,,host_computer power_supply dc_power_wiring,False,False,0
+P06,practice,umbilical_wiring,1,1,1,,umbilical_wiring hotend_thermistor hotend_heater,False,False,0
+P07,practice,firmware_config_macros,1,1,1,,firmware_config_macros z_endstop z_motor_leadscrew,False,False,0
+P08,practice,filament_material,4,1,1,,filament_material hotend_fan extruder_gears_guidler,False,False,0
+P09,practice,xy_belts,1,1,1,,xy_belts xy_pulleys_idlers x_linear_rail,False,False,0
+P10,practice,xy_pulleys_idlers,1,1,1,,xy_pulleys_idlers xy_belts x_linear_rail,True,False,0
+P11,practice,xy_pulleys_idlers,1,1,1,,xy_belts xy_pulleys_idlers,False,False,0
+P12,practice,firmware_config_macros,1,2,1,,umbilical_wiring hotend_heater power_supply,False,False,0
+P13,practice,bed_plate_carrier,4,3,3,,z_motor_leadscrew z_rails bed_plate_carrier,False,False,0
+P14,practice,z_motor_leadscrew,1,1,1,,z_motor_leadscrew z_rails bed_plate_carrier,False,False,0
+P15,practice,umbilical_wiring,1,1,1,,umbilical_wiring controller_board dc_power_wiring,False,False,0
+R01,test_A,xy_motors_drivers,1,4,3,1,firmware_config_macros xy_belts x_linear_rail,True,False,0
+R02,test_A,firmware_config_macros,1,1,1,1,firmware_config_macros controller_board,False,False,0
+R03,test_A,hotend_thermistor,1,1,1,1,firmware_config_macros,True,False,0
+R04,test_A,power_supply,2,3,3,2,controller_board dc_power_wiring power_supply,False,False,0
+R05,test_A,bed_plate_carrier,1,1,1,1,bed_plate_carrier z_endstop z_rails,False,False,0
+R06,test_A,hotend_thermistor,1,2,1,1,firmware_config_macros hotend_thermistor umbilical_wiring,False,False,0
+R07,test_A,extruder_motor,3,,3,3,toolhead xy_pulleys_idlers xy_belts,False,False,0
+R08,test_A,part_cooling_fan,1,3,1,1,umbilical_wiring power_supply part_cooling_fan,False,False,0
+R09,test_A,xy_motors_drivers,3,,4,5,firmware_config_macros umbilical_wiring controller_board,False,False,0
+R10,test_A,x_linear_rail,1,4,3,1,bed_plate_carrier z_motor_leadscrew z_rails,False,False,0
+R11,test_A,umbilical_wiring,1,1,1,1,umbilical_wiring hotend_thermistor controller_board,False,False,0
+R12,test_A,slicer_settings,5,4,,,x_linear_rail y_linear_rails xy_belts,False,False,0
+R13,test_A,host_computer,2,2,3,2,dc_power_wiring power_supply mains_power_input,False,False,0
+R14,test_A,umbilical_wiring,1,1,1,1,umbilical_wiring firmware_config_macros part_cooling_fan,False,False,0
+C01,test_A,extruder_motor,2,3,4,2,firmware_config_macros slicer_settings extruder_gears_guidler,False,False,0
+C02,test_A,hotend_thermistor,1,1,1,1,hotend_thermistor umbilical_wiring controller_board,False,False,0
+C03,test_A,hotend_heater,1,1,1,1,hotend_heater umbilical_wiring part_cooling_fan,False,False,0
+C04,test_A,bed_thermistor,1,1,1,1,bed_thermistor firmware_config_macros controller_board,False,False,0
+C05,test_A,bed_heater,2,2,2,1,bed_thermal_fuse bed_heater dc_power_wiring,True,False,0
+C06,test_A,z_endstop,5,3,3,5,firmware_config_macros bed_plate_carrier z_endstop,False,False,0
+C07,test_A,z_endstop,2,2,1,4,bed_plate_carrier z_endstop z_motor_leadscrew,False,False,0
+C08,test_A,xy_belts,3,1,3,1,xy_belts xy_pulleys_idlers xy_motors_drivers,False,False,0
+C09,test_A,xy_pulleys_idlers,2,2,2,1,xy_motors_drivers xy_pulleys_idlers xy_belts,True,False,0
+C10,test_A,xy_motors_drivers,1,1,1,1,xy_motors_drivers xy_pulleys_idlers xy_belts,False,False,0
+C11,test_A,part_cooling_fan,1,1,1,1,part_cooling_fan slicer_settings hotend_fan,False,False,0
+C12,test_A,hotend_fan,1,1,1,1,hotend_fan heatbreak_ptfe umbilical_wiring,False,False,0
+C13,test_A,nozzle,1,1,1,1,nozzle heatbreak_ptfe slicer_settings,False,False,0
+C14,test_A,extruder_gears_guidler,1,2,1,1,hotend_fan extruder_gears_guidler extruder_motor,False,False,0

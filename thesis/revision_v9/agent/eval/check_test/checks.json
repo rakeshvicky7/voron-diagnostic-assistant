@@ -1,0 +1,174 @@
+{
+ "H05": {
+  "type": "mechanical",
+  "check": "Marking the filament and extruding 100 mm while watching the drive: the gears turn continuously but the filament advances unevenly, and the two drive gears mesh only at their tooth tips, one gear sitting visibly further out than the other."
+ },
+ "H07": {
+  "type": "configuration",
+  "check": "Reading printer.cfg: the TMC driver sections for the A and B motors contain 'interpolate: True'. With the motors disabled, moving Y by hand, the rails and belts run smooth and silent."
+ },
+ "H11": {
+  "type": "electrical",
+  "check": "Continuity test on the toolhead wiring: the hotend fan's 24 V lead is shorted to ground where its insulation is broken next to the fan; the heater and thermistor leads test normal."
+ },
+ "H12": {
+  "type": "electrical",
+  "check": "Multimeter on the bed heating circuit with the power off: the heater element itself measures its normal resistance, but the circuit is open across the inline thermal fuse."
+ },
+ "H14": {
+  "type": "mechanical",
+  "check": "With the filament removed and the extruder motor turning under command, the motor shaft keeps rotating but the drive gear on it stops whenever it is lightly held with a finger."
+ },
+ "H15": {
+  "type": "mechanical",
+  "check": "Inspecting the belt path at the A motor: the belt runs over an edge of an idler instead of through its intended path and its teeth are frayed at that spot; the motor shaft and pulley turn together without slipping."
+ },
+ "H16": {
+  "type": "configuration",
+  "check": "Reading printer.cfg: the uart_pin of the [tmc2209 extruder] section is the same pin as in the [tmc2209 stepper_x] section; DUMP_TMC on the extruder returns the register values of a different driver."
+ },
+ "H17": {
+  "type": "electrical",
+  "check": "The Pi's system log (dmesg) shows the Pi's own USB host controller resetting the whole USB bus, including its on-board Wi-Fi chip, at the moments of the timeouts; the printer board's uptime does not reset."
+ },
+ "H19": {
+  "type": "mechanical",
+  "check": "Measuring the spacing of the two Z rails: about 0.6 mm wider at the bottom than at the top; the bed carriages bind when the bed is within a few mm of the switch, and the Z switch toggles cleanly."
+ },
+ "H20": {
+  "type": "electrical",
+  "check": "Measuring the heater resistance while flexing the hotend's short heater cable near the hotend: it jumps between its normal value and 0 ohm (short) at the heater's own connector; the longer cable to the board stays normal when flexed."
+ },
+ "H22": {
+  "type": "configuration",
+  "check": "klippy.log shows that the firmware on the board was compiled from an old Klipper version that does not match the host software, with a version-mismatch warning."
+ },
+ "H23": {
+  "type": "mechanical",
+  "check": "With the toolhead removed, the bare X carriage rocks on its rail by about 0.2 mm when pushed forward and back; the toolhead parts bolted together on the bench have no play."
+ },
+ "H24": {
+  "type": "configuration",
+  "check": "Reading printer.cfg: [tmc2209 stepper_z] run_current is 0.1 A, far below the motor's rating; the Z endstop toggles cleanly in QUERY_ENDSTOPS."
+ },
+ "H25": {
+  "type": "thermal",
+  "check": "At the moment of a clog the hotend fan runs at full speed and the heatsink is only warm; the pulled filament shows a solid plug formed in the heatbreak above the melt zone, and the clogs occur during slow sections with low flow."
+ },
+ "H28": {
+  "type": "mechanical",
+  "check": "Inspecting the nozzle under magnification: the flat face of the tip is worn away and the orifice is widened and out of round compared with a new nozzle."
+ },
+ "H29": {
+  "type": "configuration",
+  "check": "Reading printer.cfg: the [extruder] section sets pullup_resistor: 4700, while the toolhead board's thermistor input uses a 2200 ohm pullup; the thermistor itself measures 100 kOhm at 25 C."
+ },
+ "H32": {
+  "type": "configuration",
+  "check": "Reading printer.cfg: [heater_bed] contains 'max_power: 0.6'; the bed heater measures its rated resistance and the SSR switches fully."
+ },
+ "H36": {
+  "type": "mechanical",
+  "check": "Tightening the tension thumbscrew does not increase the spring force on the idler: the threaded insert spins in the plastic, so the idler presses only lightly on the filament."
+ },
+ "H37": {
+  "type": "mechanical",
+  "check": "Pulling the filament through the whole path by hand with the extruder open: it binds and jerks where a kinked section of filament from the spool enters the tube; the hotend lets filament pass easily when pushed by hand from above."
+ },
+ "H42": {
+  "type": "electrical",
+  "check": "Logging the 24 V rail with an oscilloscope at the power supply terminals: at the moment of a stop the supply's own output dips to about 18 V for a few milliseconds, and both boards see the same dip at the same time."
+ },
+ "H43": {
+  "type": "software",
+  "check": "Opening the sliced G-code file in an independent G-code viewer: the file itself prints the bottom layer before the walls and omits the second wall on the upper layers, matching what the printer does."
+ },
+ "H44": {
+  "type": "thermal",
+  "check": "Measuring the air temperature inside the closed enclosure during a PLA print: about 50 C after 25 minutes; the hotend fan runs at full speed throughout."
+ },
+ "H46": {
+  "type": "electrical",
+  "check": "Measuring on the Picobilical frame PCB itself, on the board side of its 24 V input terminal: 0 V, while the wire end in that terminal reads 24 V; the wire end is not clamped by the terminal."
+ },
+ "H47": {
+  "type": "mechanical",
+  "check": "Watching the belts while jogging X: one motor pulley sits about 2 mm lower than its belt path, so the belt rides on the pulley flange; printer.cfg correctly states 'kinematics: corexy'."
+ },
+ "H51": {
+  "type": "thermal",
+  "check": "Measuring the enclosure air temperature when a print fails: above 60 C; the hotend fan's speed and airflow measured at that moment are normal."
+ },
+ "H52": {
+  "type": "mechanical",
+  "check": "Inspecting the belts at the motors: on both A and B the belt runs on the wrong side of the idler bearings and rubs against the printed motor mount; the pulleys and bearings turn freely with the belt removed."
+ },
+ "H53": {
+  "type": "mechanical",
+  "check": "Counting the teeth on the A and B motor pulleys: 16 teeth each, while the printer's documentation specifies 20-tooth pulleys."
+ },
+ "H54": {
+  "type": "mechanical",
+  "check": "Marking the filament and the drive gear while printing a back-facing wall: the filament slips against the drive gear during forward Y moves; the idler presses only lightly and the guidler screw is loose."
+ },
+ "H57": {
+  "type": "software",
+  "check": "Viewing the sliced file in a G-code viewer with fan speed shown: the part-fan speed rises to 100 % at every bridge section and stays at 0 % elsewhere."
+ },
+ "H59": {
+  "type": "software",
+  "check": "Reading the G-code: wall and travel moves request about 500 mm/s and 20000 mm/s2, far above what the printer's resonance test recommends for this machine."
+ },
+ "H62": {
+  "type": "configuration",
+  "check": "Reading printer.cfg: the stored hotend PID values come from a calibration run with the part cooling fan off; the new heater cartridge measures its rated resistance."
+ },
+ "H63": {
+  "type": "electrical",
+  "check": "Watching the hotend temperature while slowly moving the toolhead by hand: the reading drops sharply for a moment at one position of the cable; heater and thermistor measure normal at their own leads."
+ },
+ "H64": {
+  "type": "electrical",
+  "check": "The host's system log shows the USB webcam resetting the USB bus a moment before each MCU timeout."
+ },
+ "H65": {
+  "type": "electrical",
+  "check": "Continuity test of the extruder motor cable: one of the four conductors is open at the crimp of the motor-end connector."
+ },
+ "H71": {
+  "type": "mechanical",
+  "check": "Inspecting the extruder drive gear: its teeth are worn smooth on one side and the filament shows only shallow, irregular bite marks; the motor turns smoothly with steady torque."
+ },
+ "R16": {
+  "type": "mechanical",
+  "check": "Checking the linear rails with the belts removed: the X carriage and both Y carriages rock noticeably on their rails, and the X carriage has visible play when twisted by hand."
+ },
+ "R17": {
+  "type": "electrical",
+  "check": "Measuring the heater circuit while flexing the heater's own lead at its connector: the resistance drops to near 0 ohm (short) at that spot; the rest of the cable run tests normal."
+ },
+ "R19": {
+  "type": "observation",
+  "check": "Watching the print at the bridged hole: the overhang edges curl upward, the nozzle audibly strikes the curled edges, and the shift occurs at that strike."
+ },
+ "R20": {
+  "type": "configuration",
+  "check": "Reading printer.cfg: rotation_distance is 40 for stepper_x but 33 for stepper_y."
+ },
+ "R21": {
+  "type": "mechanical",
+  "check": "Tap test with the accelerometer: the umbilical PCB and its printed mounting plate on the motor block vibrate strongly at the same frequency as the X ringing peak; pressing a finger on the PCB lowers that peak."
+ },
+ "R25": {
+  "type": "mechanical",
+  "check": "Measuring the spacing of the two Z rails: about 0.6 mm narrower at the bottom than at the top, and the bed carriages bind when the bed is within a few mm of the switch; the lead screw turns freely when the motor is unbolted."
+ },
+ "R27": {
+  "type": "electrical",
+  "check": "Measuring the voltage between the power supply's negative terminal and the board's ground input during a print: up to 1.5 V at high load; the 24 V output measured at the supply itself is steady."
+ },
+ "R30": {
+  "type": "electrical",
+  "check": "The Pi 4's system log shows USB enumeration errors for the umbilical board's accelerometer device; the umbilical cable tests normal for continuity."
+ }
+}

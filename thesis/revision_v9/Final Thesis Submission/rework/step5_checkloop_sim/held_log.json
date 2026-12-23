@@ -1,0 +1,11 @@
+[
+"Baseline M7 Qwen3.5 27B held-out: first 36/101, top3 69/101",
+"| Scenario | Dev first (43) | Held first (101) | Held top 3 | Held accepted first | readings/case |",
+"|---|---|---|---|---|---|",
+"| Reliable answers, no error, read once | 36.0 | 61.0 | 84.0 | 77.0 | 3.0 |",
+"| Reliable answers, 10% reading error, read once | 29.9 | 51.3 | 79.9 | 68.2 | 3.0 |",
+"| Reliable answers, 10% reading error, read twice (+third on conflict) | 34.2 | 58.5 | 82.7 | 74.9 | 6.4 |",
+"| Reliable answers, 20% reading error, read twice (+third) | 29.6 | 51.7 | 80.2 | 67.4 | 6.9 |",
+"| Fault shows symptom only sometimes (sampled), 10% error, read twice | 28.4 | 51.4 | 78.9 | 68.8 | 6.5 |",
+"Paired vs M7 (reliable, no error): gained 29, lost 4, exact McNemar p = 1.1e-05"
+]

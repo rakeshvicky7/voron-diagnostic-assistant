@@ -1,0 +1,7 @@
+{
+ "text:my printer is not working properly; the nozzle is stuck": [
+  "extruder_gears_guidler",
+  "nozzle",
+  "hotend_heater"
+ ]
+}

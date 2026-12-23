@@ -1,0 +1,81 @@
+{
+ "id": "7ae118a7",
+ "notes": [
+  "the printer suddenly turned off"
+ ],
+ "facts": {
+  "problem_kind": "An error message / Klipper shutdown",
+  "stop_type": "Everything goes off: lights, fans, Raspberry Pi",
+  "onset": "Suddenly",
+  "what_happens": "the printer suddenly turned off"
+ },
+ "measurements": {},
+ "asked_ids": [
+  "hot_behaviour"
+ ],
+ "pending": [
+  "hot_behaviour"
+ ],
+ "dont_know": [],
+ "rounds": 1,
+ "status": "gathering",
+ "log": [
+  {
+   "time": "23:36:20",
+   "user": "the printer suddenly turned off ",
+   "reply_type": "questions",
+   "secs": 53.3
+  }
+ ],
+ "last_hypotheses": [
+  {
+   "id": "mains_power_input",
+   "name": "Mains power input (C13 power cord, IEC C14 inlet, AC wiring to the PSU)",
+   "p": 0.175,
+   "score": 0.175,
+   "why": [
+    "matches the description",
+    "your answer: Everything goes off: lights, fans, Raspberry Pi"
+   ]
+  },
+  {
+   "id": "power_supply",
+   "name": "Power supply (24 V) and 5 V rail",
+   "p": 0.103,
+   "score": 0.103,
+   "why": [
+    "your answer: Everything goes off: lights, fans, Raspberry Pi"
+   ]
+  },
+  {
+   "id": "bed_thermistor",
+   "name": "Bed thermistor",
+   "p": 0.096,
+   "score": 0.096,
+   "why": [
+    "your answer: An error message / Klipper shutdown"
+   ]
+  },
+  {
+   "id": "firmware_config_macros",
+   "name": "Firmware configuration and macros (limits, PAUSE, PID, input shaper)",
+   "p": 0.067,
+   "score": 0.067,
+   "why": [
+    "matches the description",
+    "your answer: An error message / Klipper shutdown"
+   ]
+  },
+  {
+   "id": "umbilical_wiring",
+   "name": "Umbilical / Picobilical wiring and connectors",
+   "p": 0.056,
+   "score": 0.056,
+   "why": [
+    "upstream in the failure graph of Hotend heater cartridge, Extruder gears and guidler (idler arm)",
+    "your answer: An error message / Klipper shutdown"
+   ]
+  }
+ ],
+ "last_calcs": []
+}

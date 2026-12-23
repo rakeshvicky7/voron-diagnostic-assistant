@@ -1,0 +1,5 @@
+SENSITIVITY (not used for decision) beta=0.25: held first 57, top3 85, accepted 75
+SENSITIVITY (not used for decision) beta=0.5: held first 58, top3 82, accepted 76
+SENSITIVITY (not used for decision) beta=1.0: held first 57, top3 81, accepted 77
+held-out cases whose part never occurs in dev history: 16 of 101
+held most common: [('firmware_config_macros', 17), ('umbilical_wiring', 11), ('extruder_gears_guidler', 7), ('host_computer', 7), ('hotend_heater', 4), ('heatbreak_ptfe', 4)]

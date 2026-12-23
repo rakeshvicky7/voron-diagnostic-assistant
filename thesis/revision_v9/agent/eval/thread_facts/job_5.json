@@ -1,0 +1,74 @@
+[
+ {
+  "id": "R20",
+  "source": "https://forum.vorondesign.com/threads/1307",
+  "opener": "When homing or jogging one axis the other axis also moves; prints come out skewed and the head crashes into the frame.",
+  "cause_to_leave_out": "Y rotation_distance set to 33 instead of 40"
+ },
+ {
+  "id": "R27",
+  "source": "https://forum.vorondesign.com/threads/1685",
+  "opener": "About two out of three prints stop with driver errors: extruder 'reset' and X or Y 'undervoltage' GSTAT messages, usually 30+ minutes into the print.",
+  "cause_to_leave_out": "Insufficient ground connection; fixed by an extra ground wire from the PSU"
+ },
+ {
+  "id": "H04",
+  "source": "https://klipper.discourse.group/t/heater-heater-bed-not-heating-at-expected-rate-pls-help/25594",
+  "opener": "Since I replaced the mainboard I get 'heater_bed not heating at expected rate' and the bed stays cold.",
+  "cause_to_leave_out": "bad bed-heater connection after replacing the mainboard; no voltage at the bed"
+ },
+ {
+  "id": "H11",
+  "source": "https://forum.vorondesign.com/threads/trouble-shooting.1006/",
+  "opener": "Whenever I set a hotend temperature it immediately does an mcu disconnect. Everything else works. I tried another power supply for the Pi and a different USB cable, no difference.",
+  "cause_to_leave_out": "broken wire of the hotend cooling fan"
+ },
+ {
+  "id": "H18",
+  "source": "https://forum.vorondesign.com/threads/incomplete-layers.943/",
+  "opener": "Small parts print fine, but as soon as we print a longer flat layer we get gaps in the layer. We already cleaned the hotend and replaced the nozzle, the heater, the thermistor and the extruder motor.",
+  "cause_to_leave_out": "hotend fan too weak, partial clog from heat creep"
+ },
+ {
+  "id": "H25",
+  "source": "https://forum.vorondesign.com/threads/heatcreep-stealthburner-dragon-hf.1570/",
+  "opener": "Prints are perfect, but after 1-2 hours of printing the nozzle gets clogged. When I heat the hotend I can push the filament through by hand and it is unclogged again. The hotend fan is running and the filament tube has no kinks.",
+  "cause_to_leave_out": "heat creep in the hotend at low print speeds"
+ },
+ {
+  "id": "H32",
+  "source": "https://forum.vorondesign.com/threads/im-having-a-bed-heating-problem-in-that-it-is-stair-stepping-instead-of-heating-smoothly.940/",
+  "opener": "My bed heats in stair steps instead of smoothly. It reaches 60 C but does not get to 105 C, and then Klipper stops with 'not heating at expected rate'. I double checked the bed thermistor connections. It worked before I took the printer apart to replace panels.",
+  "cause_to_leave_out": "bed heater power limited to 60 % in the config"
+ },
+ {
+  "id": "H39",
+  "source": "https://forum.vorondesign.com/threads/phaetus-rapido-2-filament-leakage.1543/",
+  "opener": "After long prints I found blobs of old filament color getting deposited on new prints. Under the silicone sock there is a large blob of plastic around the heater block and the thermistor.",
+  "cause_to_leave_out": "loose nozzle leaking at the threads"
+ },
+ {
+  "id": "H46",
+  "source": "https://forum.vorondesign.com/threads/no-5v-out-of-picobilical-frame-pcb.1043/",
+  "opener": "Freshly wired LDO V0.2: no 5 V comes out of the Picobilical frame PCB for the Pi. The SKR Pico gets 24 V and I measure 24 V at the cable going to the Picobilical; it's wired exactly as the LDO docs show, with no sparks or smoke. I got the board flashed once, but afterwards couldn't get anything out of it again.",
+  "cause_to_leave_out": "The 24 V input leads (and 5 V output leads) were not properly secured in the Picobilical frame PCB terminals."
+ },
+ {
+  "id": "H53",
+  "source": "https://forum.vorondesign.com/threads/problems-with-xy-motors.2040/",
+  "opener": "With rotation_distance at the usual value, a commanded 100 mm move on X or Y only travels about 80 mm. I tuned the rotation distance down to about 32 for each axis, but Y still falls a few mm short of full travel and both axes seem to lose steps.",
+  "cause_to_leave_out": "16-tooth pulleys were fitted on the A/B motors instead of 20-tooth pulleys."
+ },
+ {
+  "id": "H60",
+  "source": "https://forum.vorondesign.com/threads/stealthburner-with-rapido2-hf-clogging.1757/",
+  "opener": "The hotend keeps clogging, mostly around the heat block and heatsink, and it seems to happen when filament is retracted. I already replaced the hotend fan and added an unload macro, but I still have to strip the toolhead every time.",
+  "cause_to_leave_out": "A low-quality PTFE tube between extruder and hotend (2.2 mm ID, unknown brand) caused clogs on retraction; a Capricorn 2 mm ID tube fixed it."
+ },
+ {
+  "id": "H67",
+  "source": "https://klipper.discourse.group/t/klipper-disconnects-from-mcu-after-printing-3-5-layers/9325",
+  "opener": "After rebuilding the printer (new 24 V supply, new controller board, new hotend and bed) I got one short successful print. Since then, every print ends after 3 to 5 layers with Klipper saying it lost the connection to the MCU.",
+  "cause_to_leave_out": "The Raspberry Pi's 5 V supply was failing: its output sagged below about 4.65 V over time and the Pi shut down."
+ }
+]

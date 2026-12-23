@@ -1,0 +1,399 @@
+{
+ "PR001": {
+  "split": "dev",
+  "text": "Prints fail in the base or first few layers; layers seem to skip and, as it gets worse, prints turn into spaghetti. Little or no extrusion, filament sometimes stops feeding, and the extruder clicks when it stops extruding. Filament gets ground and stuck. Getting worse over time. Already tried cold pulls, a new nozzle, new filament (PLA better than PETG), idler tension adjustment, checking the cables and replacing the planetary gear assembly.",
+  "primary": "extruder_motor",
+  "ok": [
+   "extruder_motor",
+   "extruder_gearbox"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4s-hardware-firmware-and-software-help/mk4-s-prints-failing-under-extrusion-no-extrusion-clicking-extruder/",
+  "model": "MK4S (with MMU3)",
+  "label_basis": "H",
+  "llm_top3": []
+ },
+ "PR002": {
+  "split": "held",
+  "text": "After about 56 hours of printing, filament suddenly stops extruding at random points while the print carries on to 100%. Happens with different filaments and files; nothing changed in the environment. Already bought new extruder parts and a nozzle, adjusted the idler screws, cleaned the filament sensor, aligned the gears and updated the firmware.",
+  "primary": "extruder_motor",
+  "ok": [
+   "extruder_motor"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4s-general-discussion-announcements-and-releases/mk4-mid-print-filament-stops-feeding-print-continues",
+  "model": "MK4",
+  "label_basis": "H",
+  "llm_top3": []
+ },
+ "PR003": {
+  "split": "held",
+  "text": "After printing for a while the hotend always clogs. Small files print, but larger prints keep clogging.",
+  "primary": "hotend_fan",
+  "ok": [
+   "hotend_fan",
+   "loveboard_toolhead_cable",
+   "heatbreak_heatsink"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4-hardware-firmware-and-software-help/clogged-nozzle-solution",
+  "model": "MK4 (factory assembled)",
+  "label_basis": "M",
+  "llm_top3": []
+ },
+ "PR004": {
+  "split": "dev",
+  "text": "Benchy shows what looks like an X-axis layer shift; the bow leans to the right. Worst with the STRUCTURAL profile. All calibrations pass. Updated firmware to 6.1.3 after the printer ignored the file several times. No error messages.",
+  "primary": "xy_belts",
+  "ok": [
+   "xy_belts"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4-assembly-and-first-prints-troubleshooting/benchy-increasingly-bad-x-axis-layer-shift",
+  "model": "MK4 (pre-assembled)",
+  "label_basis": "H",
+  "llm_top3": []
+ },
+ "PR005": {
+  "split": "dev",
+  "text": "First-layer calibration is inconsistent across the bed: sometimes far too high so the part barely touches, sometimes too low; errors appear randomly, and the nozzle eventually dug into the bed after a bad calibration point. Already cleaned nozzle and bed, loosened the spool, re-tightened the nozzle and the bed screws.",
+  "primary": "z_motors_leadscrews",
+  "ok": [
+   "z_motors_leadscrews",
+   "loadcell"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4-hardware-firmware-and-software-help/inconsistent-first-layer-calibration-solved",
+  "model": "MK4 (upgraded from MK3)",
+  "label_basis": "H",
+  "llm_top3": []
+ },
+ "PR006": {
+  "split": "held",
+  "text": "MINTEMP error roughly every second or third print, sometimes after about an hour. Started after moving to firmware 5.1.x; 4.7 and 5.0 had no such errors, and downgrading to 5.0 makes it stop. Followed the QR-code troubleshooting page without finding a cause; filed a firmware bug report.",
+  "primary": "bed_thermistor",
+  "ok": [
+   "bed_thermistor",
+   "wiring_connectors"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4-general-discussion-announcements-and-releases/in-explicable-mintemp-error-on-the-mk4-with-fw-5-1-x",
+  "model": "MK4",
+  "label_basis": "H",
+  "llm_top3": []
+ },
+ "PR007": {
+  "split": "held",
+  "text": "First print worked; a day later new prints will not start. The printer sits at printing temperature for 20+ minutes with no progress and no errors, and passes all sensor tests. Later it shows Hotend preheat error #31202 several times and reboots. Checked the wiring and removed and reinstalled the nozzle.",
+  "primary": "hotend_thermistor",
+  "ok": [
+   "hotend_thermistor",
+   "heater_block"
+  ],
+  "source": "https://forum.prusa3d.com/forum/prusa-core-one-hardware-firmware-and-software-help/core-one-just-sits-idle-and-wont-start-a-print",
+  "model": "Core One",
+  "label_basis": "M",
+  "llm_top3": []
+ },
+ "PR008": {
+  "split": "dev",
+  "text": "Printer that ran without issues since December 2025 is no longer printing properly, and the filament sensor test fails during calibration. Log file attached.",
+  "primary": "firmware_configuration",
+  "ok": [
+   "firmware_configuration",
+   "filament_sensor"
+  ],
+  "source": "https://forum.prusa3d.com/forum/prusa-core-one-hardware-firmware-and-software-help/core-one-calibration-and-filament-sensor-issue/",
+  "model": "Core One+",
+  "label_basis": "M",
+  "llm_top3": []
+ },
+ "PR009": {
+  "split": "dev",
+  "text": "New kit: during the self-test the heatbed test sits on 'preparing' for 4+ minutes while the bed climbs to 125 C, then the printer resets with a heatbed overheat error. After a factory reset and firmware reflash the bed stays on and keeps heating whenever the PSU is on. About 23 V measured across the bed while the screen shows 0.0 V / 0.0 A. Thermistor (~75 kOhm at 30 C) and bed (~3.5 Ohm) measure fine; cables rechecked.",
+  "primary": "xbuddy_board",
+  "ok": [
+   "xbuddy_board",
+   "heatbed",
+   "bed_thermistor"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4-hardware-firmware-and-software-help/headbed-stuck-on-and-incorrect-sensor-values-on-brand-new-kit",
+  "model": "MK4 (kit)",
+  "label_basis": "H",
+  "llm_top3": []
+ },
+ "PR010": {
+  "split": "held",
+  "text": "After the Y tensioner came off and the Y belt was reseated (a loose tensioner had caused large layer shifts), the Y axis now jams during a print attempt and keeps jamming. Suspect tension at the back of the Y axis or the moving belt.",
+  "primary": "xy_belts",
+  "ok": [
+   "xy_belts",
+   "xy_pulleys_idlers"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4s-hardware-firmware-and-software-help/mk4s-tension-in-back-of-y-axis-causes-failed-homes",
+  "model": "MK4S",
+  "label_basis": "M",
+  "llm_top3": []
+ },
+ "PR011": {
+  "split": "held",
+  "text": "New printer: boot stops halfway, the progress bar halts and the bootloader text disappears. Reseating the front display several times did not help; pins look fine. Firmware update from the supplied and a freshly formatted USB stick fails; forcing the update shows a red screen 'no USB drive is detected'. Some board LEDs change between boot stages.",
+  "primary": "xbuddy_board",
+  "ok": [
+   "xbuddy_board",
+   "display_knob"
+  ],
+  "source": "https://forum.prusa3d.com/forum/prusa-core-one-hardware-firmware-and-software-help/new-pre-assembled-core-one-stuck-booting-halfway",
+  "model": "Core One (pre-assembled)",
+  "label_basis": "H",
+  "llm_top3": []
+ },
+ "PR012": {
+  "split": "held",
+  "text": "Layer shifts on a printed knob that printed fine before the printer upgrade and on an earlier slicer version. Only change: perimeters increased to 7 around the screw hole.",
+  "primary": "xy_belts",
+  "ok": [
+   "xy_belts",
+   "xy_rods_bearings"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4s-how-do-i-print-this/frustrating-layer-shift-on-print/",
+  "model": "MK4S (upgraded)",
+  "label_basis": "MH",
+  "llm_top3": []
+ },
+ "PR013": {
+  "split": "held",
+  "text": "Grinding noise when a print finishes and the bed lowers, also during self-tests. Manual Z moves from the menu are silent but much slower. About 8 prints done; rods not lubricated yet. No error messages.",
+  "primary": "z_motors_leadscrews",
+  "ok": [
+   "z_motors_leadscrews",
+   "z_frame_rods"
+  ],
+  "source": "https://forum.prusa3d.com/forum/prusa-core-one-hardware-firmware-and-software-help/grinding-noise-on-z-axis",
+  "model": "Core One",
+  "label_basis": "H",
+  "llm_top3": []
+ },
+ "PR014": {
+  "split": "held",
+  "text": "Clicking from the print head started a few days ago after many good prints; under-extrusion, with clicks and slips during faster moves. No errors. Already cleaned the nozzle and extruder gear, ran gear calibration, checked the feed path and re-tensioned the idler many times. Seems to have started after the latest update.",
+  "primary": "nozzle",
+  "ok": [
+   "nozzle",
+   "slicer_profile",
+   "extruder_gearbox"
+  ],
+  "source": "https://forum.prusa3d.com/forum/prusa-core-one-assembly-and-first-prints-troubleshooting/under-extruding-and-clicking-extruder-gear",
+  "model": "Core One",
+  "label_basis": "M",
+  "llm_top3": []
+ },
+ "PR015": {
+  "split": "held",
+  "text": "Wi-Fi setup step fails after about 5 seconds when updating the Wi-Fi adapter. With a config file written in PrusaSlicer the Wi-Fi icon appears, but no IP or MAC address is shown and the printer never appears on the router. Credentials are correct. Ethernet works and PrusaLink is reachable over it.",
+  "primary": "network_module",
+  "ok": [
+   "network_module",
+   "firmware_configuration"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4-hardware-firmware-and-software-help/new-mk4-cant-get-wifi-to-work",
+  "model": "MK4 (kit)",
+  "label_basis": "H",
+  "llm_top3": []
+ },
+ "PR016": {
+  "split": "held",
+  "text": "First print after the MK4S upgrade: the hotend reaches temperature, but once printing the actual temperature drops below target, and after a few layers the print stops with a thermal runaway error at the same point on two prints. Thermistor seems to work; the hotend just can't keep up. Already updated the slicer, loaded the MK4S HF0.4 profile and resliced.",
+  "primary": "slicer_profile",
+  "ok": [
+   "slicer_profile",
+   "print_fan",
+   "heater_block"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4s-assembly-and-first-prints-troubleshooting/thermal-runaway-on-first-print-after-8-or-9-layers",
+  "model": "MK4S (upgraded from MK4)",
+  "label_basis": "H",
+  "llm_top3": []
+ },
+ "PR017": {
+  "split": "held",
+  "text": "After six days of silent printing, loud squeaking during fast X moves; barely audible on slow perimeters but very loud on infill and supports. Only PLA printed. Already swapped filament brands, checked part-cooling fan, X bearings and hotend fan, re-ran Nextruder gear alignment and blew out the gears (filament bits found).",
+  "primary": "extruder_idler",
+  "ok": [
+   "extruder_idler",
+   "extruder_gearbox"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4-assembly-and-first-prints-troubleshooting/horrible-squeaking-developed-after-6-days-of-perfectly-silent-printing",
+  "model": "MK4 (kit)",
+  "label_basis": "MH",
+  "llm_top3": []
+ },
+ "PR018": {
+  "split": "held",
+  "text": "Since the upgrade the Y axis randomly slips by several centimetres during printing, sometimes after days without problems. Axis self-tests always pass. Seen once during a fast travel move with a high-pitched noise from the motor. Y moves smoothly by hand. Speeds and accelerations unchanged. Happened on firmware 5.0.0 and 5.1.2. Cleaned the rods and checked cabling.",
+  "primary": "xy_belts",
+  "ok": [
+   "xy_belts",
+   "xy_rods_bearings",
+   "xy_pulleys_idlers"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4-hardware-firmware-and-software-help/y-axis-randomly-slipping-since-mk4-upgrade",
+  "model": "MK4 (upgraded from MK3S+)",
+  "label_basis": "MH",
+  "llm_top3": []
+ },
+ "PR019": {
+  "split": "held",
+  "text": "Load cell test and Z-axis test fail. At print start the nozzle-cleaning step pushed very hard into the sheet and damaged it. Afterwards the load cell test no longer reacts when the nozzle is tapped; sensor info shows 0.0, which changes when the load cell is unplugged from the extruder board and returns to 0.0 when reconnected.",
+  "primary": "loadcell",
+  "ok": [
+   "loadcell",
+   "loveboard_toolhead_cable"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4s-hardware-firmware-and-software-help/loadcell-issue-mk4s-mmu3-high-flow-nozzle/",
+  "model": "MK4S (with MMU3, HF nozzle)",
+  "label_basis": "M",
+  "llm_top3": []
+ },
+ "PR020": {
+  "split": "held",
+  "text": "After the MK4S upgrade the nozzle heater test failed and passed only with the silicone sock removed. A simple print then stops after a few minutes with thermal runaway. The error appears only after the print fan switches on: nozzle drops from about 230 C and keeps falling. Swapping in the old nozzle did not help; reinstalling the sock lets it work.",
+  "primary": "heater_block",
+  "ok": [
+   "heater_block",
+   "print_fan",
+   "firmware_configuration"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4s-assembly-and-first-prints-troubleshooting/thermal-runaway-24",
+  "model": "MK4S (upgraded from MK4)",
+  "label_basis": "H",
+  "llm_top3": []
+ },
+ "PR021": {
+  "split": "dev",
+  "text": "After updating to firmware 5.1.2 the Wi-Fi icon is greyed out and the Wi-Fi menu shows IPv4 address 'N/A', so PrusaSlicer cannot connect. Credentials double-checked and uploaded; waited without change.",
+  "primary": "network_module",
+  "ok": [
+   "network_module",
+   "firmware_configuration"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4-hardware-firmware-and-software-help/connectivity-problems-after-latest-firmware-update-5-1-2-on-mk4",
+  "model": "MK4",
+  "label_basis": "MH",
+  "llm_top3": []
+ },
+ "PR022": {
+  "split": "held",
+  "text": "After a 12-hour PLA print the printer beeps with 'Hot End Fan Not Running'. About 500 print hours. Fan tests fail every time although the fan seems to spin normally. Fan removed, cleaned with compressed air and reinstalled; wiring and plug checked.",
+  "primary": "loveboard_toolhead_cable",
+  "ok": [
+   "loveboard_toolhead_cable",
+   "hotend_fan"
+  ],
+  "source": "https://forum.prusa3d.com/forum/prusa-core-one-hardware-firmware-and-software-help/hot-end-fan-not-running-error",
+  "model": "Core One (factory assembled)",
+  "label_basis": "H",
+  "llm_top3": []
+ },
+ "PR023": {
+  "split": "held",
+  "text": "Hotend preheat error #13202 after updating to firmware 6.0.4. The printer has only about 1.5 days of use.",
+  "primary": "hotend_heater",
+  "ok": [
+   "hotend_heater",
+   "hotend_thermistor",
+   "loveboard_toolhead_cable"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4-general-discussion-announcements-and-releases/hotend-preheat-error-13202-mk4",
+  "model": "MK4",
+  "label_basis": "H",
+  "llm_top3": []
+ },
+ "PR024": {
+  "split": "dev",
+  "text": "'Print fan RPM not detected' when starting a print and the fan test fails for that fan. After a power cycle: 'unable to verify extruder type' error. Reconnected the main cable, inspected cables and boards (look fine), tried a new spare cable and reconnecting the nozzle block; same error. The printer shows a CORE One error code.",
+  "primary": "loveboard_toolhead_cable",
+  "ok": [
+   "loveboard_toolhead_cable",
+   "print_fan",
+   "xbuddy_board"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4s-hardware-firmware-and-software-help/mk4s-unable-to-verify-extruder-type-error",
+  "model": "MK4S",
+  "label_basis": "MH",
+  "llm_top3": []
+ },
+ "PR025": {
+  "split": "dev",
+  "text": "Rattling/vibration noise apparently from the Y carriage / heatbed area (video attached); first suspected the X carriage. Lubricated the rods, torque-checked bolts and nuts, put the printer on squash-ball feet; support had no solution yet.",
+  "primary": "xy_motors",
+  "ok": [
+   "xy_motors",
+   "xy_rods_bearings"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4-assembly-and-first-prints-troubleshooting/mk4-vibration-ratteling-noise-y-carriage",
+  "model": "MK4",
+  "label_basis": "H",
+  "llm_top3": []
+ },
+ "PR026": {
+  "split": "held",
+  "text": "Bad first layer after upgrading to firmware 5.1.2, mainly in the centre and bottom left. Recalibrated the load cell: the tap step failed with a soft tap and passed with a harder push; sensor read about 12220 after a power cycle and once about 350, rising as the nozzle cooled. Suspect the load cell.",
+  "primary": "print_sheet",
+  "ok": [
+   "print_sheet",
+   "loadcell"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4-general-discussion-announcements-and-releases/issue-with-first-layer-4",
+  "model": "MK4",
+  "label_basis": "H",
+  "llm_top3": []
+ },
+ "PR027": {
+  "split": "held",
+  "text": "After the upgrade, Z-axis calibration fails; the axis makes a grinding sound, although the bed can still move up to the top.",
+  "primary": "nozzle",
+  "ok": [
+   "nozzle",
+   "z_motors_leadscrews",
+   "loadcell"
+  ],
+  "source": "https://forum.prusa3d.com/forum/prusa-core-one-assembly-and-first-prints-troubleshooting/failed-z-axis-calibration-after-mk4s-core-one-upgrade",
+  "model": "Core One (upgraded from MK4S)",
+  "label_basis": "H",
+  "llm_top3": []
+ },
+ "PR028": {
+  "split": "held",
+  "text": "Just finished building; initial calibration fails. The printer only makes a strange noise and the bed won't move; after about 4 minutes it stops with a Z calibration error. Already loosened the trapezoidal nuts and lubricated the rods; the nuts move freely when detached.",
+  "primary": "z_motors_leadscrews",
+  "ok": [
+   "z_motors_leadscrews",
+   "z_frame_rods"
+  ],
+  "source": "https://forum.prusa3d.com/forum/prusa-core-one-assembly-and-first-prints-troubleshooting/first-time-calibration-z-level-error",
+  "model": "Core One (kit)",
+  "label_basis": "H",
+  "llm_top3": []
+ },
+ "PR029": {
+  "split": "dev",
+  "text": "Kit assembled; at the power-supply connection step no power runs through the unit. Tried several outlets and double-checked the setup and connections.",
+  "primary": "psu",
+  "ok": [
+   "psu",
+   "wiring_connectors"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4-assembly-and-first-prints-troubleshooting/delta-power-supply-unit-issue",
+  "model": "MK4 (kit)",
+  "label_basis": "H",
+  "llm_top3": []
+ },
+ "PR030": {
+  "split": "held",
+  "text": "New printer worked fine for about a month; now PETG prints don't stick to the supplied Satin sheet, detaching or curling at the edges. Filament is dried, the sheet thoroughly cleaned, bed at 80 C. A Smooth PEI sheet gives the opposite problem (sticks too well, even at 40 C).",
+  "primary": "slicer_profile",
+  "ok": [
+   "slicer_profile",
+   "print_sheet"
+  ],
+  "source": "https://forum.prusa3d.com/forum/english-forum-original-prusa-i3-mk4s-how-do-i-print-this/mk4-prints-not-sticking-to-satin-sheet",
+  "model": "MK4",
+  "label_basis": "MH",
+  "llm_top3": []
+ }
+}

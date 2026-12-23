@@ -1,0 +1,82 @@
+{
+ "id": "f3219dfd",
+ "notes": [
+  "ff"
+ ],
+ "facts": {
+  "machine": "Yes, my Voron 0.2 3D printer"
+ },
+ "measurements": {},
+ "asked_ids": [
+  "kind"
+ ],
+ "pending": [
+  "kind"
+ ],
+ "dont_know": [],
+ "rounds": 1,
+ "status": "gathering",
+ "log": [
+  {
+   "time": "20:03:54",
+   "user": "ff",
+   "reply_type": "questions",
+   "secs": 36.8
+  },
+  {
+   "time": "20:05:40",
+   "user": null,
+   "reply_type": "questions",
+   "secs": 47.6
+  }
+ ],
+ "clarified": true,
+ "last_hypotheses": [
+  {
+   "id": "heatbreak_ptfe",
+   "name": "Heatbreak and PTFE/bowden tube",
+   "p": 0.071,
+   "score": 0.071,
+   "why": [
+    "matches the description"
+   ]
+  },
+  {
+   "id": "extruder_motor",
+   "name": "Extruder motor and driver",
+   "p": 0.058,
+   "score": 0.058,
+   "why": [
+    "upstream in the failure graph of Heatbreak and PTFE/bowden tube, Extruder gears and guidler (idler arm)"
+   ]
+  },
+  {
+   "id": "hotend_fan",
+   "name": "Hotend (heatsink) fan",
+   "p": 0.058,
+   "score": 0.058,
+   "why": [
+    "upstream in the failure graph of Heatbreak and PTFE/bowden tube, Nozzle"
+   ]
+  },
+  {
+   "id": "filament_material",
+   "name": "Filament (material condition)",
+   "p": 0.058,
+   "score": 0.058,
+   "why": [
+    "upstream in the failure graph of Heatbreak and PTFE/bowden tube, Extruder gears and guidler (idler arm), Nozzle"
+   ]
+  },
+  {
+   "id": "extruder_gears_guidler",
+   "name": "Extruder gears and guidler (idler arm)",
+   "p": 0.043,
+   "score": 0.043,
+   "why": [
+    "matches the description"
+   ]
+  }
+ ],
+ "last_calcs": []
+}

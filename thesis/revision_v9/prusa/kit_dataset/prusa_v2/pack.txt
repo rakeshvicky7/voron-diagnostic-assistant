@@ -1,0 +1,739 @@
+PRUSA MK4 / MK4S / CORE ONE: KNOWLEDGE PACK (one block per part; failure modes with symptoms and checks)
+
+=== PART bed_thermistor (Bed thermistor)
+Function: Measures bed temperature.
+Connections: bed cable to xBuddy
+Correct values: MINTEMP xx207 / MAXTEMP xx205 'check the heatbed thermistor wiring'
+- Failure mode bt_fault: bed thermistor open/short or intermittent
+    usually: Does a 'MINTEMP ERROR' for the heatbed appear (ERR xx207)?
+    usually: Measured (unplugged), is a thermistor's resistance open, near 0, far from about 100 kOhm at room temperature, or jumping?
+    usually: Does the bed temperature reading jump or drop out?
+    often: Does it happen at random times?
+    sometimes: When the printer is cold, does a temperature reading show far from room temperature (e.g. 0, -something, very high)?
+    sometimes: Does a 'MAXTEMP ERROR' or overheat error for the heatbed appear (ERR xx205)?
+    sometimes: Does a 'THERMAL RUNAWAY' error for the heatbed appear (ERR xx203)?
+    sometimes: Does a 'PREHEAT ERROR' for the heatbed appear (ERR xx201)?
+    Check: Measure the bed thermistor (about 100 kOhm at room temp) while flexing the bed cable.
+
+=== PART display_knob (Display and knob)
+Function: User interface; connected by a ribbon cable and a power cable.
+Connections: xBuddy display connector
+Correct values: mind ribbon orientation (HB1 3.2)
+- Failure mode disp_cable: display ribbon cable loose / damaged
+    usually: Does the display go blank or black while the printer is on?
+    usually: Does the display show garbage, flicker, freeze or ignore the knob?
+    usually: Does unplugging and re-plugging a connector or cable change the problem?
+    sometimes: Does a red error screen or blue screen (BSOD, 'INTERNAL ERROR', I2C/EEPROM error) appear?
+    sometimes: Did it start after maintenance or a part change (belts, nozzle, fan, wiring, cleaning)?
+    sometimes: Does the printer stop during start-up (boot screen or progress bar never finishes)?
+    Check: Reseat the display ribbon cable (mind the orientation) and the display power cable.
+- Failure mode disp_fault: display or knob faulty
+    usually: Does the display show garbage, flicker, freeze or ignore the knob?
+    often: Does the display go blank or black while the printer is on?
+    sometimes: Does it happen all the time, every print?
+    sometimes: Is it a newly built kit or brand-new printer that has had the problem from the start?
+    Check: Try a known-good display; check that the knob encoder responds in the menu.
+
+=== PART enclosure_chamber (Enclosure and chamber (CORE One))
+Function: Enclosed chamber up to 55 C; top vent and fans manage the temperature; door sensor.
+Connections: chamber fans; door sensor
+Correct values: open the top vent for PLA/PETG (HB1 6.1)
+- Failure mode encl_hot: chamber too hot for the material (vent closed with PLA/PETG)
+    almost always: Does it happen with the door closed / chamber hot, or with the top vent closed for PLA/PETG?
+    often: Does it start only after some minutes or hours of printing?
+    often: When you pull the filament out, is the end swollen or is there a soft plug above the nozzle?
+    often: Does extrusion start fine and then stop partway, while the head keeps moving?
+    sometimes: Does a chamber error appear (chamber fan, chamber temperature, door)?
+    sometimes: Do corners lift or curl off the sheet?
+    Check: Open the top ventilation grille for PLA/PETG; check the chamber temperature.
+- Failure mode encl_fan: chamber fan or door sensor faulty
+    almost always: Does a chamber error appear (chamber fan, chamber temperature, door)?
+    sometimes: Does it happen at random times?
+    Check: Check the chamber fan and the door sensor in the menu.
+
+=== PART extruder_gearbox (Planetary gearbox and drive gears)
+Function: Reduces motor speed and grips the filament; needs alignment after assembly.
+Connections: driven by extruder_motor; pressed by extruder_idler
+Correct values: gearbox alignment in the menu; never open without the alignment tool (HB4 8.5)
+- Failure mode gb_align: planetary gearbox misaligned / worn (gear alignment)
+    often: Does the extruder click, knock or skip?
+    often: Is there less plastic than normal: thin walls, gaps, weak or stringy parts?
+    often: Does the gearbox / gear alignment step fail or need repeating?
+    often: Did it start after maintenance or a part change (belts, nozzle, fan, wiring, cleaning)?
+    often: Does an extrusion test (mark, extrude 100 mm) feed clearly more or less than commanded?
+    sometimes: Is there squeaking or creaking from the extruder / print head during fast moves?
+    sometimes: Is it a newly built kit or brand-new printer that has had the problem from the start?
+    Check: Run the gearbox alignment from the menu; do not open the gearbox without the alignment tool.
+- Failure mode gb_debris: drive gear clogged with filament dust / teeth worn
+    almost always: Is there filament dust or shavings in the extruder gears?
+    usually: Do the extruder gears turn but the filament does not move (chewed or ground filament)?
+    often: Is there less plastic than normal: thin walls, gaps, weak or stringy parts?
+    often: Did it get worse slowly over weeks or after many print hours?
+    sometimes: Does the extruder click, knock or skip?
+    Check: Open the idler, clean the drive gear with a brush/compressed air, rotate it from the menu.
+
+=== PART extruder_idler (Extruder idler and printed Nextruder parts)
+Function: Presses the filament against the drive gear; set with two idler screws.
+Connections: main plate and idler door (printed parts); extruder_gearbox
+Correct values: two idler screws on top adjust the pressure (HB4 8.7)
+- Failure mode idler_tension: idler pressure wrong (screws too tight or too loose, door not latched)
+    almost always: Is the idler tension wrong (screws very tight or very loose, idler door not closed)?
+    often: Do the extruder gears turn but the filament does not move (chewed or ground filament)?
+    often: Is there less plastic than normal: thin walls, gaps, weak or stringy parts?
+    sometimes: Does the extruder click, knock or skip?
+    sometimes: Is it a newly built kit or brand-new printer that has had the problem from the start?
+    sometimes: Did it start after maintenance or a part change (belts, nozzle, fan, wiring, cleaning)?
+    sometimes: Does no plastic come out at all?
+    Check: Set the two idler screws per the manual; filament must pass with light grip.
+- Failure mode idler_worn: printed extruder parts (main plate, idler, levers) warped/worn - friction or poor grip
+    almost always: Are printed parts of the extruder (main plate, idler, levers) warped, cracked or worn?
+    often: Is there squeaking or creaking from the extruder / print head during fast moves?
+    sometimes: Is there less plastic than normal: thin walls, gaps, weak or stringy parts?
+    sometimes: Is it worse at high speed or with thick layers, fine when slow?
+    sometimes: Does the extruder click, knock or skip?
+    sometimes: Does it start only after some minutes or hours of printing?
+    sometimes: Does it happen with the door closed / chamber hot, or with the top vent closed for PLA/PETG?
+    Check: Inspect the Nextruder printed parts for warping or wear; reprint/replace them.
+
+=== PART extruder_motor (Extruder motor)
+Function: Drives the planetary gearbox and drive gears that push the filament.
+Connections: LoveBoard / main cable; xBuddy E driver (TMC2130)
+- Failure mode em_bearing: extruder motor bearings worn / motor mechanically rough
+    usually: Does the extruder motor feel rough/notchy when turned by hand, or make a grinding bearing noise?
+    often: Does the extruder click, knock or skip?
+    often: Is there less plastic than normal: thin walls, gaps, weak or stringy parts?
+    often: Did it get worse slowly over weeks or after many print hours?
+    often: Did it print fine for a long time (weeks, hundreds of hours) before this started?
+    sometimes: Do the extruder gears turn but the filament does not move (chewed or ground filament)?
+    sometimes: Does extrusion start fine and then stop partway, while the head keeps moving?
+    sometimes: Is there squeaking or creaking from the extruder / print head during fast moves?
+    Check: Remove the motor from the gearbox and turn it by hand: it must turn smoothly and silently.
+- Failure mode em_elec: extruder motor or its winding/cable failing (stops feeding)
+    usually: Does extrusion start fine and then stop partway, while the head keeps moving?
+    often: Does the extruder motor not turn at all, or only hum?
+    often: Does it happen at random times?
+    sometimes: Is there less plastic than normal: thin walls, gaps, weak or stringy parts?
+    sometimes: Did it print fine for a long time (weeks, hundreds of hours) before this started?
+    sometimes: Does the extruder click, knock or skip?
+    Check: Watch the extruder gear when it stops; measure the motor coil resistances; swap the motor.
+
+=== PART filament_sensor (Toolhead filament sensor)
+Function: Detects filament for autoload and runout; calibrated in the Selftest.
+Connections: LoveBoard socket
+Correct values: recalibrate from Control menu; clean debris if readings are random (HB4 8.10)
+- Failure mode fs_dirty: filament sensor dirty or stuck (false readings)
+    usually: Does the printer report no filament (runout) while filament is loaded, or not detect inserted filament?
+    often: Does the filament sensor test / calibration fail?
+    sometimes: Does it happen at random times?
+    sometimes: Does no plastic come out at all?
+    Check: Unload, power off, clean the sensor channel; recalibrate from the Control menu.
+- Failure mode fs_fault: filament sensor faulty (magnet/hall sensor) or its wiring
+    usually: Does the filament sensor test / calibration fail?
+    often: Does the printer report no filament (runout) while filament is loaded, or not detect inserted filament?
+    often: Does it happen all the time, every print?
+    sometimes: Does unplugging and re-plugging a connector or cable change the problem?
+    Check: Check the sensor value in Sensor info with and without filament; replace the sensor.
+
+=== PART firmware_configuration (Firmware and printer settings)
+Function: Buddy firmware, hardware settings and stored calibrations.
+Connections: xBuddy
+Correct values: revert firmware: hold the knob at boot (HB4 9.7)
+- Failure mode fw_bug: firmware version bug / regression
+    almost always: Did it start right after a firmware update?
+    almost always: If you go back to the previous firmware version, does the problem go away?
+    sometimes: Did it print fine for a long time (weeks, hundreds of hours) before this started?
+    sometimes: Does it happen at random times?
+    sometimes: Does the filament sensor test / calibration fail?
+    sometimes: Does a red error screen or blue screen (BSOD, 'INTERNAL ERROR', I2C/EEPROM error) appear?
+    sometimes: Does registration to Prusa Connect fail while the network itself works?
+    Check: Read the release notes; flash the previous stable firmware and test.
+- Failure mode fw_setting: wrong printer setting or calibration not done (nozzle type, sock, sensor, printer type)
+    almost always: In the printer menu, is a hardware setting wrong (nozzle type/diameter, sheet, sensor disabled, printer type)?
+    often: Did it start after an upgrade to another model (e.g. MK4 to MK4S, or to Core One)?
+    sometimes: Does the screen say the firmware does not match the printer / hardware ('FIRMWARE MISMATCH', 'Firmware update required')?
+    sometimes: Did it start right after a firmware update?
+    sometimes: Is it a newly built kit or brand-new printer that has had the problem from the start?
+    sometimes: Does the printer report no filament (runout) while filament is loaded, or not detect inserted filament?
+    sometimes: Does a 'THERMAL RUNAWAY' error for the hotend / print head appear (ERR xx204)?
+    Check: Check Settings - Hardware against the installed parts; run the Selftest/calibrations again.
+
+=== PART heatbed (Heatbed (MK52))
+Function: Heats the print sheet; switched by a MOSFET on the xBuddy.
+Connections: xBuddy bed output; bed_thermistor
+Correct values: PREHEAT ERROR xx201 'check the heatbed heater & thermistor wiring'
+- Failure mode bed_heater: heatbed heater open / damaged
+    almost always: Does the bed heat slowly, not reach its target, or not heat at all?
+    almost always: Measured (unplugged), is the heatbed resistance open or clearly wrong?
+    usually: Does a 'PREHEAT ERROR' for the heatbed appear (ERR xx201)?
+    often: Does it happen while heating up (before printing)?
+    Check: Measure the heatbed resistance at its connector (power off).
+- Failure mode bed_conn: heatbed connector/cable at the bed damaged or burnt
+    often: Does the bed heat slowly, not reach its target, or not heat at all?
+    often: Is there a burning smell, smoke, or a melted/discoloured connector?
+    often: Does a 'PREHEAT ERROR' for the heatbed appear (ERR xx201)?
+    sometimes: Does the bed temperature reading jump or drop out?
+    sometimes: Does it happen at random times?
+    sometimes: Does a 'THERMAL RUNAWAY' error for the heatbed appear (ERR xx203)?
+    Check: Inspect the bed cable and connector for discolouration; reseat or replace.
+
+=== PART heatbreak_heatsink (Heatbreak and heatsink)
+Function: Thermal barrier: filament must stay solid above the melt zone; cooled by the hotend fan.
+Connections: between extruder_gearbox and heater_block; cooled by hotend_fan
+Correct values: over-tightened thumbscrews can deform the steel filament guide (HB1 12.3.4)
+- Failure mode hb_creep: heat creep: filament softens in the heatbreak (heatsink cooling poor / dirty)
+    usually: Does extrusion start fine and then stop partway, while the head keeps moving?
+    usually: When you pull the filament out, is the end swollen or is there a soft plug above the nozzle?
+    usually: Does it start only after some minutes or hours of printing?
+    often: Does the extruder click, knock or skip?
+    often: Is there less plastic than normal: thin walls, gaps, weak or stringy parts?
+    often: With the idler opened and the hotend hot, is it hard to push filament through by hand?
+    sometimes: Does it happen with the door closed / chamber hot, or with the top vent closed for PLA/PETG?
+    sometimes: Does it happen only with one material or one spool (e.g. only PETG)?
+    sometimes: Does it happen at random times?
+    Check: Pull the filament hot and look for a swollen end; check the heatsink fins and fan airflow.
+- Failure mode hb_guide: steel filament guide / heatbreak deformed or damaged (over-tightened thumbscrews)
+    usually: With the idler opened and the hotend hot, is it hard to push filament through by hand?
+    often: Does extrusion start fine and then stop partway, while the head keeps moving?
+    often: Does it start only after some minutes or hours of printing?
+    often: Is there less plastic than normal: thin walls, gaps, weak or stringy parts?
+    often: Did it start after maintenance or a part change (belts, nozzle, fan, wiring, cleaning)?
+    sometimes: Does the extruder click, knock or skip?
+    Check: Remove the hotend and inspect the steel filament guide for deformation.
+
+=== PART heater_block (Heater block (with optional silicone sock))
+Function: Holds nozzle, heater and thermistor; the sock shields it from the print-fan airflow.
+Connections: holds hotend_heater and hotend_thermistor; cooled by print_fan airflow
+Correct values: MK4S 360-degree cooling: silicone sock recommended for stable temperatures (MANU)
+- Failure mode hb_sock: heater block without silicone sock / heat loss to airflow
+    almost always: Does the nozzle temperature drop when the part-cooling fan turns on?
+    almost always: Is the silicone sock missing from the heater block?
+    usually: Does a 'THERMAL RUNAWAY' error for the hotend / print head appear (ERR xx204)?
+    often: Does the hotend heat slowly or never reach its target temperature?
+    often: Does it start only after some minutes or hours of printing?
+    sometimes: Did it start after an upgrade to another model (e.g. MK4 to MK4S, or to Core One)?
+    sometimes: Did it start after maintenance or a part change (belts, nozzle, fan, wiring, cleaning)?
+    sometimes: Does a 'PREHEAT ERROR' for the print head / hotend appear (ERR xx202)?
+    Check: Fit the silicone sock and enable it in the menu; watch the nozzle temperature when the print fan starts.
+- Failure mode hb_leak: heater block/nozzle joint leaking or damaged (thread, set screw)
+    almost always: Does plastic leak around the nozzle thread or the heater block?
+    sometimes: Is there less plastic than normal: thin walls, gaps, weak or stringy parts?
+    sometimes: Did it start after maintenance or a part change (belts, nozzle, fan, wiring, cleaning)?
+    sometimes: Does 'Measured temperature is not matching expected value' appear?
+    sometimes: Does the hotend reading jump suddenly (spikes or drops) and then come back?
+    Check: Inspect the heater block for plastic around the nozzle and the thermistor set screw.
+
+=== PART hotend_fan (Hotend (heatsink) fan)
+Function: Cools the heatsink to stop heat creep; RPM is monitored.
+Connections: LoveBoard fan socket; tachometer read by xBuddy
+Correct values: 'Hotend fan not spinning' warning xx828; must run whenever the hotend is hot
+- Failure mode hf_dead: hotend (heatsink) fan failed or blocked
+    almost always: Does 'Hotend fan not spinning' (or a heatsink fan error) appear, or does the hotend fan test fail?
+    usually: Is the hotend (heatsink) fan not spinning, or spinning slowly, while the hotend is hot?
+    often: When you pull the filament out, is the end swollen or is there a soft plug above the nozzle?
+    sometimes: Does extrusion start fine and then stop partway, while the head keeps moving?
+    sometimes: Did it print fine for a long time (weeks, hundreds of hours) before this started?
+    sometimes: Is there a rattling, buzzing or scraping fan noise?
+    sometimes: If you swap in a known-good fan or swap the two fan plugs, does the error stay at the same connector (not follow the fan)?
+    Check: Watch the heatsink fan with the hotend hot; clean it; swap with a known-good fan.
+- Failure mode hf_wrongplug: hotend fan not cooling the heatsink: plugs swapped / wrong fan running (assembly)
+    almost always: Does the wrong fan run (e.g. the big print fan runs when the heatsink fan should, or the plugs are swapped)?
+    usually: When you pull the filament out, is the end swollen or is there a soft plug above the nozzle?
+    often: Does extrusion start fine and then stop partway, while the head keeps moving?
+    often: Does it start only after some minutes or hours of printing?
+    often: Is it a newly built kit or brand-new printer that has had the problem from the start?
+    sometimes: Does the extruder click, knock or skip?
+    sometimes: Does 'Hotend fan not spinning' (or a heatsink fan error) appear, or does the hotend fan test fail?
+    Check: With the hotend hot, check that the heatsink fan (not the print fan) runs at full speed; compare plugs with the manual.
+
+=== PART hotend_heater (Hotend heater)
+Function: Heats the heater block; switched by the xBuddy through the LoveBoard.
+Connections: LoveBoard socket; xBuddy heater output (overcurrent monitored)
+Correct values: error screens: PREHEAT ERROR xx202, THERMAL RUNAWAY xx204, NOZZLE HEATER OVERCURRENT xx308
+- Failure mode heater_open: hotend heater open circuit / broken heater wire
+    almost always: Does a 'PREHEAT ERROR' for the print head / hotend appear (ERR xx202)?
+    almost always: Measured (unplugged), is the hotend heater resistance open (OL) or clearly wrong?
+    usually: Does the hotend heat slowly or never reach its target temperature?
+    usually: Does it happen while heating up (before printing)?
+    sometimes: Does the temperature fault appear or change when the print head moves or you move its cable?
+    sometimes: Did it start right after a firmware update?
+    Check: Unplug the heater at the LoveBoard and measure its resistance; open (OL) = broken heater or wire.
+- Failure mode heater_weak: hotend heater weak / intermittent (high resistance, loose crimp)
+    usually: Does the hotend heat slowly or never reach its target temperature?
+    often: Does a 'THERMAL RUNAWAY' error for the hotend / print head appear (ERR xx204)?
+    often: Measured (unplugged), is the hotend heater resistance open (OL) or clearly wrong?
+    often: Does a 'PREHEAT ERROR' for the print head / hotend appear (ERR xx202)?
+    sometimes: Does the temperature fault appear or change when the print head moves or you move its cable?
+    sometimes: Does it start only after some minutes or hours of printing?
+    Check: Measure the heater resistance and wiggle its cable while measuring.
+- Failure mode heater_short: hotend heater shorted (overcurrent)
+    almost always: Does 'NOZZLE HEATER OVERCURRENT' or another overcurrent error appear?
+    usually: Measured (unplugged), is the hotend heater resistance open (OL) or clearly wrong?
+    often: Does it happen while heating up (before printing)?
+    sometimes: Is there a burning smell, smoke, or a melted/discoloured connector?
+    Check: Measure heater resistance and insulation to the block; replace on short.
+
+=== PART hotend_thermistor (Hotend thermistor)
+Function: Measures nozzle temperature; held in the heater block by a set screw.
+Connections: LoveBoard socket; xBuddy analog input
+Correct values: about 100 kOhm at room temperature; MINTEMP xx208 = open, MAXTEMP xx206 = short
+- Failure mode ht_open: hotend thermistor open/short or wire broken
+    almost always: Measured (unplugged), is a thermistor's resistance open, near 0, far from about 100 kOhm at room temperature, or jumping?
+    usually: Does a 'MINTEMP ERROR' for the print head / hotend appear (ERR xx208)?
+    usually: When the printer is cold, does a temperature reading show far from room temperature (e.g. 0, -something, very high)?
+    often: Does a 'MAXTEMP ERROR' for the print head / hotend appear (ERR xx206)?
+    often: Does it happen all the time, every print?
+    sometimes: Does a 'PREHEAT ERROR' for the print head / hotend appear (ERR xx202)?
+    Check: Unplug at the LoveBoard and measure: about 100 kOhm at room temperature.
+- Failure mode ht_intermittent: hotend thermistor intermittent / crushed by set screw / poor contact in block
+    usually: Does the hotend reading jump suddenly (spikes or drops) and then come back?
+    usually: Does the temperature fault appear or change when the print head moves or you move its cable?
+    often: Does a 'PREHEAT ERROR' for the print head / hotend appear (ERR xx202)?
+    often: Measured (unplugged), is a thermistor's resistance open, near 0, far from about 100 kOhm at room temperature, or jumping?
+    often: Does a 'THERMAL RUNAWAY' error for the hotend / print head appear (ERR xx204)?
+    often: Does 'Measured temperature is not matching expected value' appear?
+    often: Does it happen at random times?
+    sometimes: Does a 'MINTEMP ERROR' for the print head / hotend appear (ERR xx208)?
+    sometimes: After it goes off or resets, does it restart by itself?
+    Check: Measure the thermistor while flexing its wire; inspect the set screw and the thermistor seat in the heater block.
+
+=== PART loadcell (Load cell)
+Function: Senses nozzle contact for Z homing, first-layer calibration and mesh bed leveling.
+Connections: LoveBoard socket; xBuddy
+Correct values: HOMING ERROR Z xx301 'make sure the loadcell is working'; LOADCELL MEASURE FAILED xx526, TIMEOUT xx528
+- Failure mode lc_dead: load cell broken or not reading (no reaction to taps)
+    almost always: In sensor info, does the load cell value not change when you tap the nozzle (stuck at 0 or a fixed value)?
+    usually: Does the load cell test fail, or 'LOADCELL MEASURE FAILED' / 'LOADCELL TIMEOUT' appear?
+    usually: Does the Z-axis calibration / Z test fail, or 'HOMING ERROR Z' appear?
+    usually: Does the nozzle dig into, press hard on, or hit the print sheet (during probing, cleaning or calibration)?
+    usually: Does mesh bed leveling (probing) fail, or does 'Bed leveling failed' appear?
+    sometimes: Does the first layer change from print to print or across calibration points?
+    sometimes: Does 'HOMING ERROR X' or 'HOMING ERROR Y' appear, or does the X/Y axis test fail?
+    Check: Settings - Sensor info: tap the nozzle, the load cell value must change; run the Load cell test.
+- Failure mode lc_noisy: load cell noisy / mis-calibrated (first layer inconsistent)
+    usually: Does the first layer change from print to print or across calibration points?
+    often: Does the load cell tap step pass only when you push the nozzle hard?
+    often: Does mesh bed leveling (probing) fail, or does 'Bed leveling failed' appear?
+    sometimes: Is the first layer good in some areas and bad in others (e.g. centre or one corner)?
+    sometimes: Is the first layer too high / not sticking everywhere?
+    sometimes: Is the first layer squished everywhere (nozzle too close)?
+    sometimes: Does the load cell test fail, or 'LOADCELL MEASURE FAILED' / 'LOADCELL TIMEOUT' appear?
+    Check: Repeat the load cell calibration; check the load cell cable on the LoveBoard.
+
+=== PART loveboard_toolhead_cable (LoveBoard and toolhead main cable)
+Function: Connector board on the Nextruder joining heater, thermistor, fans, load cell and filament sensor to the xBuddy via the main cable.
+Connections: hotend_heater, hotend_thermistor, hotend_fan, print_fan, loadcell, filament_sensor; xBuddy (main cable)
+Correct values: check and reconnect connectors every 600-800 h (HB4 8.6); 'Unable to verify the extruder type, check wiring and connectors' xx615
+- Failure mode lb_fail: LoveBoard (toolhead connector board) failed
+    usually: If you swap in a known-good fan or swap the two fan plugs, does the error stay at the same connector (not follow the fan)?
+    often: Does the fan clearly spin normally, yet the printer reports a fan error?
+    often: Does 'Hotend fan not spinning' (or a heatsink fan error) appear, or does the hotend fan test fail?
+    often: Does 'Print fan not spinning' / 'Print fan RPM not detected' appear, or does the print fan test fail?
+    sometimes: Did it print fine for a long time (weeks, hundreds of hours) before this started?
+    sometimes: Does the load cell test fail, or 'LOADCELL MEASURE FAILED' / 'LOADCELL TIMEOUT' appear?
+    sometimes: Does the filament sensor test / calibration fail?
+    sometimes: Does a red error screen or blue screen (BSOD, 'INTERNAL ERROR', I2C/EEPROM error) appear?
+    sometimes: Does a 'PREHEAT ERROR' for the print head / hotend appear (ERR xx202)?
+    sometimes: Does unplugging and re-plugging a connector or cable change the problem?
+    Check: If a known-good fan/sensor gives the same error on the same LoveBoard socket, replace the LoveBoard.
+- Failure mode lb_cable: toolhead main cable / LoveBoard connector loose or damaged
+    usually: Does the temperature fault appear or change when the print head moves or you move its cable?
+    usually: Does unplugging and re-plugging a connector or cable change the problem?
+    often: Does it happen at random times?
+    sometimes: Does the hotend reading jump suddenly (spikes or drops) and then come back?
+    sometimes: Does 'Print fan not spinning' / 'Print fan RPM not detected' appear, or does the print fan test fail?
+    sometimes: Did it start after maintenance or a part change (belts, nozzle, fan, wiring, cleaning)?
+    sometimes: Does 'Hotend fan not spinning' (or a heatsink fan error) appear, or does the hotend fan test fail?
+    sometimes: Does the load cell test fail, or 'LOADCELL MEASURE FAILED' / 'LOADCELL TIMEOUT' appear?
+    sometimes: Does a red error screen or blue screen (BSOD, 'INTERNAL ERROR', I2C/EEPROM error) appear?
+    sometimes: Does a 'PREHEAT ERROR' for the print head / hotend appear (ERR xx202)?
+    Check: Reseat the main cable at the LoveBoard and xBuddy; check for crushed or chafed wires along the cable path.
+
+=== PART network_module (Wi-Fi (ESP) module)
+Function: Detachable Wi-Fi module; Ethernet is on the xBuddy.
+Connections: xBuddy ESP header
+Correct values: ESP ERROR xx504-506, ESP not connected xx533
+- Failure mode esp_fault: Wi-Fi (ESP) module faulty or not seated
+    almost always: Does the Wi-Fi setup fail, or does the printer never join the Wi-Fi network?
+    usually: Does the printer work over an Ethernet cable (only Wi-Fi fails)?
+    usually: In the network info, is the IP address 'N/A' (or no MAC address shown for Wi-Fi)?
+    often: Does an 'ESP ERROR' or 'ESP not connected' message appear?
+    sometimes: Is it a newly built kit or brand-new printer that has had the problem from the start?
+    sometimes: Does unplugging and re-plugging a connector or cable change the problem?
+    Check: Check that the Wi-Fi module is seated; Network info must show a Wi-Fi MAC; Ethernet works if only the module fails.
+- Failure mode esp_fw: Wi-Fi module firmware not updated after a firmware update (flash step skipped)
+    usually: Does the Wi-Fi setup fail, or does the printer never join the Wi-Fi network?
+    usually: In the network info, is the IP address 'N/A' (or no MAC address shown for Wi-Fi)?
+    usually: Did it start right after a firmware update?
+    often: Does the printer work over an Ethernet cable (only Wi-Fi fails)?
+    sometimes: Does an 'ESP ERROR' or 'ESP not connected' message appear?
+    Check: Run the Wi-Fi module flash from the network menu (or with the USB drive) after the firmware update.
+
+=== PART nozzle (Nozzle (Prusa Nozzle / CHT, 0.4 mm default))
+Function: Melts and meters the filament; Nextruder nozzles have a steel filament guide and are held by thumbscrews.
+Connections: sits in heater_block; guide runs into heatbreak_heatsink; must match the nozzle setting in firmware and the PrusaSlicer profile
+Correct values: MK4S/CORE One ship with CHT 0.4 mm; diameter set in Settings - Hardware - Nozzle
+- Failure mode nozzle_clog: nozzle partly or fully clogged (debris, burnt material)
+    usually: Is the nozzle blocked (needle or cold pull shows a blockage, nothing passes when pushed by hand)?
+    usually: Is there less plastic than normal: thin walls, gaps, weak or stringy parts?
+    usually: Does the extruder click, knock or skip?
+    usually: With the idler opened and the hotend hot, is it hard to push filament through by hand?
+    often: Does no plastic come out at all?
+    sometimes: Do the extruder gears turn but the filament does not move (chewed or ground filament)?
+    sometimes: Is it worse at high speed or with thick layers, fine when slow?
+    sometimes: Does extrusion start fine and then stop partway, while the head keeps moving?
+    sometimes: Does 'STUCK FILAMENT DETECTED' appear?
+    sometimes: Is there filament dust or shavings in the extruder gears?
+    Check: Heat up, push the cleaning needle up the nozzle, then run the Cold Pull wizard; filament must flow freely.
+- Failure mode nozzle_type: wrong nozzle type/size for the printer setting or slicer profile (e.g. standard vs high-flow/CHT)
+    almost always: Is a different nozzle type installed than the profile expects (e.g. standard vs high-flow/CHT, other brand)?
+    usually: Is there less plastic than normal: thin walls, gaps, weak or stringy parts?
+    usually: Is it worse at high speed or with thick layers, fine when slow?
+    often: Does the extruder click, knock or skip?
+    often: Did it start after maintenance or a part change (belts, nozzle, fan, wiring, cleaning)?
+    sometimes: In the printer menu, is a hardware setting wrong (nozzle type/diameter, sheet, sensor disabled, printer type)?
+    sometimes: Did it start after you changed slicer settings, the profile or the printer/nozzle selection?
+    Check: Compare the installed nozzle with Settings - Hardware - Nozzle and with the printer/nozzle profile in PrusaSlicer.
+- Failure mode nozzle_seat: nozzle/hotend seated at the wrong height or loose after swap/upgrade (thumbscrews)
+    almost always: Is the nozzle / hotend seated lower or higher than intended (nozzle tip position wrong after reassembly)?
+    usually: Does the nozzle dig into, press hard on, or hit the print sheet (during probing, cleaning or calibration)?
+    often: Does the Z-axis calibration / Z test fail, or 'HOMING ERROR Z' appear?
+    often: Did it start after an upgrade to another model (e.g. MK4 to MK4S, or to Core One)?
+    often: Did it start after maintenance or a part change (belts, nozzle, fan, wiring, cleaning)?
+    sometimes: Does mesh bed leveling (probing) fail, or does 'Bed leveling failed' appear?
+    sometimes: Is the first layer squished everywhere (nozzle too close)?
+    sometimes: Is there a grinding, groaning or clicking noise when the bed (or X axis) moves in Z?
+    sometimes: Does plastic leak around the nozzle thread or the heater block?
+    sometimes: Is there a grinding or scraping noise when the head or bed moves?
+    Check: Check the nozzle seating and thumbscrews per the manual; compare the nozzle tip height with the fan shroud.
+
+=== PART print_fan (Print (part-cooling) fan)
+Function: Turbine fan that cools the printed plastic; RPM is monitored.
+Connections: LoveBoard fan socket; fan speed from the slicer profile
+Correct values: 'Print fan not spinning' warning xx816
+- Failure mode pf_dead: print (part-cooling) fan failed, blocked or its wire damaged
+    almost always: Does 'Print fan not spinning' / 'Print fan RPM not detected' appear, or does the print fan test fail?
+    usually: Does the print (part-cooling) fan not spin when it should?
+    sometimes: Is there a rattling, buzzing or scraping fan noise?
+    sometimes: Do corners lift or curl off the sheet?
+    sometimes: If you swap in a known-good fan or swap the two fan plugs, does the error stay at the same connector (not follow the fan)?
+    Check: Spin the turbine by hand (power off) and watch it during the fan test; clean debris.
+
+=== PART print_sheet (Print sheet)
+Function: Removable magnetic steel sheet (smooth, satin, textured PEI).
+Connections: sits on the heatbed pins
+Correct values: clean with IPA 90%+, dish soap and warm water if needed (HB4 8.1)
+- Failure mode sheet_dirty: print sheet greasy or dirty
+    almost always: After washing the sheet (dish soap and hot water, then IPA), is the problem gone?
+    usually: Do prints detach from the sheet or not stick?
+    usually: Is the sheet greasy or dirty (fingerprints, residue), or not cleaned recently?
+    often: Is the first layer good in some areas and bad in others (e.g. centre or one corner)?
+    often: Do corners lift or curl off the sheet?
+    sometimes: Did it print fine for a long time (weeks, hundreds of hours) before this started?
+    sometimes: Did it get worse slowly over weeks or after many print hours?
+    Check: Wash the sheet with warm water and dish soap, then IPA; do not touch the surface.
+- Failure mode sheet_wrong: sheet surface worn or unsuitable for the material
+    usually: Does another sheet, or the other side of the sheet, work fine?
+    often: Do prints detach from the sheet or not stick?
+    often: Is the sheet surface visibly worn, scratched, bubbled or damaged?
+    often: Does it happen only with one material or one spool (e.g. only PETG)?
+    often: Do prints stick too strongly (sheet surface gets damaged when removing)?
+    sometimes: Do corners lift or curl off the sheet?
+    Check: Check the sheet type against the material table; try the other side or another sheet.
+- Failure mode sheet_seat: sheet not seated on the pins / debris under the sheet
+    often: Is the first layer good in some areas and bad in others (e.g. centre or one corner)?
+    sometimes: Does mesh bed leveling (probing) fail, or does 'Bed leveling failed' appear?
+    sometimes: Does the nozzle dig into, press hard on, or hit the print sheet (during probing, cleaning or calibration)?
+    sometimes: Does the first layer change from print to print or across calibration points?
+    Check: Lift the sheet, clean the heatbed surface, place the sheet on the two pins.
+
+=== PART psu (Power supply)
+Function: Supplies 24 V; protected by a replaceable fuse (CORE One handbook).
+Connections: mains inlet and switch; xBuddy power input
+Correct values: 24 V output
+- Failure mode psu_dead: power supply dead (no 24 V)
+    almost always: Does the printer stay completely dead when switched on (no display, no fans)?
+    almost always: Measured at the power supply output (or xBuddy input), is the 24 V missing?
+    usually: Is the LED on the power supply off while the switch is on?
+    usually: With power on, are the LEDs on the xBuddy board off?
+    sometimes: Is it a newly built kit or brand-new printer that has had the problem from the start?
+    Check: With mains present, measure the 24 V output; LED off and 0 V = dead PSU.
+- Failure mode psu_fuse: fuse blown (PSU / mains inlet)
+    almost always: Does the printer stay completely dead when switched on (no display, no fans)?
+    almost always: Is a fuse open (blown) - the PSU/inlet fuse, or a fuse on the xBuddy board?
+    usually: Measured at the power supply output (or xBuddy input), is the 24 V missing?
+    often: Is the LED on the power supply off while the switch is on?
+    sometimes: Is it a newly built kit or brand-new printer that has had the problem from the start?
+    sometimes: Did it start after maintenance or a part change (belts, nozzle, fan, wiring, cleaning)?
+    Check: Switch off and unplug; check and replace the fuse with the same value.
+- Failure mode psu_weak: power supply weak / resets under load
+    usually: Does it switch off or reset only when the heaters are on full (heating up)?
+    usually: Does everything switch off at once during use (display, fans, LEDs)?
+    often: After it goes off or resets, does it restart by itself?
+    often: Does it happen while heating up (before printing)?
+    sometimes: Does it happen at random times?
+    sometimes: Does the screen show 'POWER PANIC' or a power-loss recovery screen without a real power cut?
+    Check: Measure 24 V while the bed and hotend heat; it must stay stable.
+
+=== PART ptfe_filament_path (PTFE tube, spool and filament)
+Function: Guides the filament from the spool to the toolhead; includes the filament itself (dryness, quality).
+Connections: spool holder; filament_sensor; extruder_gearbox
+- Failure mode path_snag: filament path or spool snag (PTFE kinked, spool tangled, buffer drag)
+    usually: Is the spool tangled, hard to pull, or does the filament path snag?
+    often: Is there less plastic than normal: thin walls, gaps, weak or stringy parts?
+    often: Does the extruder click, knock or skip?
+    sometimes: Does extrusion start fine and then stop partway, while the head keeps moving?
+    sometimes: Does it happen at random times?
+    sometimes: Do the extruder gears turn but the filament does not move (chewed or ground filament)?
+    sometimes: Does the printer report no filament (runout) while filament is loaded, or not detect inserted filament?
+    Check: Pull the filament by hand from the toolhead: it must come freely off the spool through the PTFE tube.
+- Failure mode fil_wet: filament itself wet or poor (popping, stringing, brittle)
+    usually: Does the filament pop, crackle or steam while extruding?
+    usually: Are there many strings, oozing or blobs?
+    often: Does it happen only with one material or one spool (e.g. only PETG)?
+    sometimes: Is there less plastic than normal: thin walls, gaps, weak or stringy parts?
+    sometimes: Do prints detach from the sheet or not stick?
+    Check: Dry the spool (or try a new spool of a known brand); listen for popping.
+
+=== PART slicer_profile (Slicer profile and G-code)
+Function: PrusaSlicer printer, nozzle and material settings (temperatures, fan, speeds).
+Connections: G-code to the printer
+Correct values: sample G-codes on the USB drive test the printer independently of slicing (HB1 6.4)
+- Failure mode sl_profile: wrong printer/nozzle/material profile or custom setting in the slicer
+    almost always: Do the sample G-codes from the original USB drive print fine (only your own sliced files fail)?
+    often: Did it start after you changed slicer settings, the profile or the printer/nozzle selection?
+    sometimes: Is there less plastic than normal: thin walls, gaps, weak or stringy parts?
+    sometimes: Are there many strings, oozing or blobs?
+    sometimes: Did it start after an upgrade to another model (e.g. MK4 to MK4S, or to Core One)?
+    sometimes: Is it worse at high speed or with thick layers, fine when slow?
+    sometimes: Is there too much plastic: blobs, rough top layers, parts too wide?
+    sometimes: Do layers shift sideways partway up the print?
+    Check: Print a sample G-code from the USB drive; reslice with the default profile for this printer and nozzle.
+- Failure mode sl_fan: part-cooling fan set too high in the profile (cools the nozzle)
+    almost always: Does the nozzle temperature drop when the part-cooling fan turns on?
+    usually: Does a 'THERMAL RUNAWAY' error for the hotend / print head appear (ERR xx204)?
+    often: Does it happen only with one material or one spool (e.g. only PETG)?
+    often: Does it start only after some minutes or hours of printing?
+    often: Do the sample G-codes from the original USB drive print fine (only your own sliced files fail)?
+    sometimes: Does the hotend heat slowly or never reach its target temperature?
+    Check: Lower the fan speed for the material and watch the nozzle temperature during the first layers.
+- Failure mode sl_bedtemp: bed temperature / first-layer settings too low for the material
+    almost always: Is the bed temperature set lower than the material's default (e.g. PETG below 85-90 C)?
+    usually: Do prints detach from the sheet or not stick?
+    often: Do corners lift or curl off the sheet?
+    often: Does it happen only with one material or one spool (e.g. only PETG)?
+    sometimes: Did it start after you changed slicer settings, the profile or the printer/nozzle selection?
+    Check: Compare the bed temperature with the material preset (PETG about 85-90 C); reslice with the default.
+
+=== PART wiring_connectors (Other wiring and connectors)
+Function: Motor, bed, power and power-panic cables between parts and the xBuddy.
+Connections: xBuddy sockets
+Correct values: POWER PANIC xx321 'check power panic cable'
+- Failure mode wire_bed: bed or PSU power cable/terminal loose or overheated
+    often: Is there a burning smell, smoke, or a melted/discoloured connector?
+    often: Does unplugging and re-plugging a connector or cable change the problem?
+    often: Does it flicker or switch off when you wiggle the power cord or a cable?
+    sometimes: Does the bed heat slowly, not reach its target, or not heat at all?
+    sometimes: Does it happen at random times?
+    sometimes: Does everything switch off at once during use (display, fans, LEDs)?
+    sometimes: Does the bed temperature reading jump or drop out?
+    Check: Inspect the power and bed terminals on the xBuddy for discolouration; tighten/reseat.
+- Failure mode wire_motor: motor or sensor cable loose/damaged (intermittent)
+    usually: Does unplugging and re-plugging a connector or cable change the problem?
+    often: Does it happen at random times?
+    sometimes: Do layers shift sideways partway up the print?
+    sometimes: Does 'HOMING ERROR X' or 'HOMING ERROR Y' appear, or does the X/Y axis test fail?
+    sometimes: Does it flicker or switch off when you wiggle the power cord or a cable?
+    sometimes: Does the Z-axis calibration / Z test fail, or 'HOMING ERROR Z' appear?
+    sometimes: Does a 'MINTEMP ERROR' for the heatbed appear (ERR xx207)?
+    Check: Reseat each motor and sensor connector on the xBuddy; check for chafed cables at moving points.
+- Failure mode wire_panic: power panic cable loose or damaged
+    almost always: Does the screen show 'POWER PANIC' or a power-loss recovery screen without a real power cut?
+    often: Does it happen at random times?
+    often: Does unplugging and re-plugging a connector or cable change the problem?
+    sometimes: Is it a newly built kit or brand-new printer that has had the problem from the start?
+    Check: Reseat the power panic cable at the xBuddy (bottom right slot).
+
+=== PART xbuddy_board (xBuddy mainboard)
+Function: Controls everything: motor drivers, heaters (MOSFETs), sensors, USB, display, network.
+Connections: psu; all motors, heaters, sensors; display_knob; network_module
+Correct values: STM32F427 MCU, TMC2130 drivers, bed MOSFET (SCH rev 44)
+- Failure mode xb_mosfet: bed MOSFET on the xBuddy failed short (bed always on)
+    almost always: Does the bed keep heating even when it is set to 0 / switched off (uncontrolled heating)?
+    almost always: Measured at the bed connector with the bed set to off, is there still about 24 V?
+    usually: Does a 'MAXTEMP ERROR' or overheat error for the heatbed appear (ERR xx205)?
+    sometimes: Does a 'THERMAL RUNAWAY' error for the heatbed appear (ERR xx203)?
+    sometimes: Is it a newly built kit or brand-new printer that has had the problem from the start?
+    sometimes: Is there a burning smell, smoke, or a melted/discoloured connector?
+    Check: With the bed set to 0, measure the bed voltage; 24 V means the bed switch on the board is shorted.
+- Failure mode xb_fault: xBuddy mainboard faulty (boot, USB, I2C, resets)
+    often: Does the printer stop during start-up (boot screen or progress bar never finishes)?
+    often: Is the USB drive not recognised, or does a firmware update from USB fail ('no USB drive detected')?
+    often: Does a red error screen or blue screen (BSOD, 'INTERNAL ERROR', I2C/EEPROM error) appear?
+    sometimes: After it goes off or resets, does it restart by itself?
+    sometimes: With power on, are the LEDs on the xBuddy board off?
+    sometimes: Is it a newly built kit or brand-new printer that has had the problem from the start?
+    sometimes: Does it happen at random times?
+    sometimes: Does the display show garbage, flicker, freeze or ignore the knob?
+    sometimes: Does the xBuddy area get very hot, or does an MCU overheat warning appear?
+    sometimes: Does the screen say the firmware does not match the printer / hardware ('FIRMWARE MISMATCH', 'Firmware update required')?
+    Check: Reflash firmware from a FAT32 USB drive; if the board still fails at boot or cannot read USB, replace the xBuddy.
+- Failure mode xb_driver: stepper driver on the xBuddy damaged (one axis dead or weak)
+    often: Does 'HOMING ERROR X' or 'HOMING ERROR Y' appear, or does the X/Y axis test fail?
+    sometimes: Do layers shift sideways partway up the print?
+    sometimes: Does it happen all the time, every print?
+    sometimes: Does the Z-axis calibration / Z test fail, or 'HOMING ERROR Z' appear?
+    sometimes: Does the extruder motor not turn at all, or only hum?
+    sometimes: Does the Z axis (bed or X gantry) not move, or move unevenly on one side?
+    sometimes: Does the xBuddy area get very hot, or does an MCU overheat warning appear?
+    Check: Swap the motor cable to a known-good motor; if the axis output stays dead, the driver is damaged.
+
+=== PART xy_belts (X/Y belts)
+Function: Transmit motor motion; tension must be correct.
+Connections: xy_pulleys_idlers; belt tensioners/holders
+Correct values: check tension by printing a circle or the frequency check (HB4 9.3)
+- Failure mode belt_loose: X or Y belt too loose
+    almost always: Is a belt loose (low pitch when plucked, or the belt-tension check says too loose)?
+    usually: Do layers shift sideways partway up the print?
+    often: Are circles not round, squares skewed, or dimensions off (belt tension check print)?
+    often: Are there ripples / ghosting after corners?
+    sometimes: Does the shift go only along X (left-right)?
+    sometimes: Does the shift go only along Y (front-back)?
+    sometimes: If you lower speed and acceleration, do the shifts stop?
+    sometimes: Did it get worse slowly over weeks or after many print hours?
+    sometimes: Does it happen at random times?
+    sometimes: Did it start after maintenance or a part change (belts, nozzle, fan, wiring, cleaning)?
+    Check: Check the belt tension (pluck / Prusa app frequency check) and print a circle; tighten per manual.
+- Failure mode belt_tight: X or Y belt over-tightened (drag, skipped steps)
+    almost always: Is a belt over-tightened (very high pitch / belt-tension check says too tight)?
+    often: Do layers shift sideways partway up the print?
+    sometimes: Do the X/Y motors get very hot or skip after some minutes?
+    sometimes: With motors off, does the head or bed feel rough, tight or notchy when moved by hand?
+    sometimes: Did it start after maintenance or a part change (belts, nozzle, fan, wiring, cleaning)?
+    sometimes: Is there squeaking when the head or bed moves?
+    sometimes: Does 'HOMING ERROR X' or 'HOMING ERROR Y' appear, or does the X/Y axis test fail?
+    Check: Check the belt tension with the app; loosen to the recommended value.
+- Failure mode belt_route: belt misrouted, twisted or belt part installed backwards
+    almost always: Is a belt twisted, misrouted, skewed, or a belt part (tensioner, holder, toothed end) installed the wrong way?
+    usually: Did it start after maintenance or a part change (belts, nozzle, fan, wiring, cleaning)?
+    often: Is there a loud click, thump or bang from the X/Y motion?
+    often: Do layers shift sideways partway up the print?
+    often: Does 'HOMING ERROR X' or 'HOMING ERROR Y' appear, or does the X/Y axis test fail?
+    sometimes: Is it a newly built kit or brand-new printer that has had the problem from the start?
+    sometimes: With motors off, does the head or bed feel rough, tight or notchy when moved by hand?
+    sometimes: Does the shift go only along Y (front-back)?
+    sometimes: Is there a grinding or scraping noise when the head or bed moves?
+    Check: Compare the belt path and the tensioner/holder orientation with the assembly manual pictures.
+
+=== PART xy_motors (X/Y stepper motors)
+Function: Move the print head (MK4: X head, Y bed; CORE One: CoreXY A/B).
+Connections: xBuddy X/Y drivers (TMC2130); xy_pulleys_idlers
+- Failure mode xym_fault: X/Y motor faulty (bearing noise, rough or weak)
+    almost always: Disconnected from the belt, does an X/Y motor shaft feel rough or make noise by itself?
+    usually: Is there a rattling or vibrating noise from the motion system (bed/Y carriage or X carriage)?
+    often: Did cleaning and lubricating the rods NOT help?
+    sometimes: Do layers shift sideways partway up the print?
+    sometimes: Is there a grinding or scraping noise when the head or bed moves?
+    sometimes: With motors off, does the head or bed feel rough, tight or notchy when moved by hand?
+    Check: Remove the belt from the motor pulley and run/turn the motor alone: a rough or noisy motor is faulty.
+- Failure mode xym_skip: X/Y motor skipping steps (driver current, overheating, cable)
+    usually: Do layers shift sideways partway up the print?
+    often: Do the X/Y motors get very hot or skip after some minutes?
+    often: If you lower speed and acceleration, do the shifts stop?
+    often: Does it start only after some minutes or hours of printing?
+    sometimes: Is there a loud click, thump or bang from the X/Y motion?
+    sometimes: Does 'HOMING ERROR X' or 'HOMING ERROR Y' appear, or does the X/Y axis test fail?
+    Check: Feel the motors after a print; check the motor cable; try Stealth mode / lower speed.
+
+=== PART xy_pulleys_idlers (Pulleys and idlers)
+Function: Motor pulleys (grub screws) and idler bearings guide the belts.
+Connections: xy_motors shafts; xy_belts
+- Failure mode pulley_loose: motor pulley grub screw loose (pulley slips on shaft)
+    almost always: Mark the pulleys and motor shafts with a pen. After a print, have the marks moved apart (slipping pulley)?
+    usually: Do layers shift sideways partway up the print?
+    often: Does it happen at random times?
+    sometimes: Does the shift go only along X (left-right)?
+    sometimes: Does the shift go only along Y (front-back)?
+    sometimes: Is there a loud click, thump or bang from the X/Y motion?
+    sometimes: With the same model, does the shift happen at about the same height every time?
+    Check: Mark pulley and shaft; tighten the grub screws on the flat of the shaft.
+- Failure mode idler_brg: idler pulley bearing worn or misaligned
+    often: Is there a grinding or scraping noise when the head or bed moves?
+    sometimes: Is there squeaking when the head or bed moves?
+    sometimes: Is there a rattling or vibrating noise from the motion system (bed/Y carriage or X carriage)?
+    sometimes: Is a belt twisted, misrouted, skewed, or a belt part (tensioner, holder, toothed end) installed the wrong way?
+    sometimes: With motors off, does the head or bed feel rough, tight or notchy when moved by hand?
+    sometimes: Do layers shift sideways partway up the print?
+    Check: Remove the belt and spin each idler by hand: it must turn freely and quietly.
+
+=== PART xy_rods_bearings (Smooth rods and linear bearings (rails on CORE One))
+Function: Guide the head and bed; need cleaning and Prusa lubricant.
+Connections: carriages
+Correct values: clean and lubricate every couple hundred hours (HB4 8.3)
+- Failure mode rods_dry: rods / linear bearings (rails) dry or dirty
+    usually: After cleaning and lubricating the rods / lead screws, does the noise or problem go away?
+    usually: Is there squeaking when the head or bed moves?
+    often: With motors off, does the head or bed feel rough, tight or notchy when moved by hand?
+    often: Did it get worse slowly over weeks or after many print hours?
+    sometimes: Do layers shift sideways partway up the print?
+    sometimes: Did it print fine for a long time (weeks, hundreds of hours) before this started?
+    sometimes: Is there a rattling or vibrating noise from the motion system (bed/Y carriage or X carriage)?
+    Check: Clean the rods, apply the Prusa lubricant, move the axis back and forth.
+- Failure mode brg_worn: linear bearing worn or damaged (play, notchy)
+    usually: With motors off, does the head or bed feel rough, tight or notchy when moved by hand?
+    often: Is there a rattling or vibrating noise from the motion system (bed/Y carriage or X carriage)?
+    often: Did cleaning and lubricating the rods NOT help?
+    sometimes: Do layers shift sideways partway up the print?
+    sometimes: Is there a grinding or scraping noise when the head or bed moves?
+    sometimes: Are there ripples / ghosting after corners?
+    Check: With motors off, feel for notches or play; regrease or replace the bearing.
+
+=== PART z_frame_rods (Z rods, bearings and frame)
+Function: Keep the Z motion straight and the axis square.
+Connections: frame; z_motors_leadscrews
+Correct values: Z calibration: move to the top until the motors click (HB4 9.1)
+- Failure mode z_frame: Z rods/bearings bind or X axis / bed not square (frame)
+    usually: With motors off, does the Z axis feel tight or uneven when moved by hand?
+    often: Is the first layer good in some areas and bad in others (e.g. centre or one corner)?
+    sometimes: Is there a grinding, groaning or clicking noise when the bed (or X axis) moves in Z?
+    sometimes: Does the Z-axis calibration / Z test fail, or 'HOMING ERROR Z' appear?
+    sometimes: Is it a newly built kit or brand-new printer that has had the problem from the start?
+    sometimes: Does mesh bed leveling (probing) fail, or does 'Bed leveling failed' appear?
+    sometimes: With motors off, does the head or bed feel rough, tight or notchy when moved by hand?
+    Check: Run Z calibration (move to the top until it stops); check the rods and frame screws for squareness.
+
+=== PART z_motors_leadscrews (Z motors, lead screws and trapezoidal nuts)
+Function: Move the X axis (MK4) or the bed (CORE One, 3 motors) in Z.
+Connections: xBuddy Z driver; trapezoidal nuts screwed to the carriage
+Correct values: nut orientation and seating per manual (MAN4 ch 4 step 12; MAN1)
+- Failure mode nut_misalign: trapezoidal nuts misaligned / binding (assembly or after maintenance)
+    almost always: After loosening the trapezoidal-nut screws, moving the axis and re-tightening, is it better?
+    usually: Is there a grinding, groaning or clicking noise when the bed (or X axis) moves in Z?
+    often: Does the Z-axis calibration / Z test fail, or 'HOMING ERROR Z' appear?
+    often: With motors off, does the Z axis feel tight or uneven when moved by hand?
+    often: Is it a newly built kit or brand-new printer that has had the problem from the start?
+    sometimes: Is there play in a trapezoidal (lead-screw) nut, or does a nut look misaligned / not seated?
+    sometimes: Does the Z axis (bed or X gantry) not move, or move unevenly on one side?
+    sometimes: Are there regular wavy lines / bands along Z on the walls?
+    sometimes: After cleaning and lubricating the rods / lead screws, does the noise or problem go away?
+    Check: Loosen the screws of each trapezoidal nut, move the axis to its end, let the nuts settle and re-tighten.
+- Failure mode nut_play: trapezoidal nut worn / play on the lead screw
+    almost always: Is there play in a trapezoidal (lead-screw) nut, or does a nut look misaligned / not seated?
+    usually: Does the first layer change from print to print or across calibration points?
+    sometimes: Is the first layer good in some areas and bad in others (e.g. centre or one corner)?
+    sometimes: Are there regular wavy lines / bands along Z on the walls?
+    sometimes: Does mesh bed leveling (probing) fail, or does 'Bed leveling failed' appear?
+    sometimes: Does the nozzle dig into, press hard on, or hit the print sheet (during probing, cleaning or calibration)?
+    Check: Lift the X axis/bed by hand near each nut and feel for vertical play; replace worn nuts.
+- Failure mode screw_dry: lead screws dry or dirty
+    usually: After cleaning and lubricating the rods / lead screws, does the noise or problem go away?
+    usually: Is there a grinding, groaning or clicking noise when the bed (or X axis) moves in Z?
+    sometimes: Did it get worse slowly over weeks or after many print hours?
+    sometimes: With motors off, does the Z axis feel tight or uneven when moved by hand?
+    sometimes: Did it print fine for a long time (weeks, hundreds of hours) before this started?
+    Check: Clean and lightly grease the lead screws; move Z over its full travel.
+- Failure mode zmotor: Z motor or its cable faulty (one side does not move)
+    usually: Does the Z axis (bed or X gantry) not move, or move unevenly on one side?
+    usually: Does the Z-axis calibration / Z test fail, or 'HOMING ERROR Z' appear?
+    sometimes: Is there a grinding, groaning or clicking noise when the bed (or X axis) moves in Z?
+    sometimes: Is the first layer good in some areas and bad in others (e.g. centre or one corner)?
+    Check: Watch both/all Z motors during Z calibration; swap the motor cables.

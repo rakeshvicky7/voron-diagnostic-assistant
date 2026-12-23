@@ -1,0 +1,106 @@
+{
+ "id": "a1a5d988",
+ "notes": [
+  "fan not working",
+  "machine not working properly"
+ ],
+ "facts": {
+  "machine": "Yes, my Voron 0.2 3D printer",
+  "which_part": "Something else"
+ },
+ "measurements": {},
+ "asked_ids": [
+  "wiggle",
+  "kind"
+ ],
+ "pending": [
+  "kind"
+ ],
+ "dont_know": [],
+ "rounds": 2,
+ "status": "gathering",
+ "log": [
+  {
+   "time": "12:09:18",
+   "user": "fvfvfbfff",
+   "reply_type": "notice",
+   "secs": 0.0
+  },
+  {
+   "time": "12:09:26",
+   "user": "fan not working",
+   "reply_type": "questions",
+   "secs": 3.0
+  },
+  {
+   "time": "12:10:02",
+   "user": null,
+   "reply_type": "questions",
+   "secs": 12.5
+  },
+  {
+   "time": "12:12:57",
+   "user": "machine not working properly",
+   "reply_type": "questions",
+   "secs": 8.7
+  }
+ ],
+ "clarified": true,
+ "last_hypotheses": [
+  {
+   "id": "part_cooling_fan",
+   "name": "Part cooling fan",
+   "p": 0.471,
+   "score": 0.471,
+   "why": [
+    "graph agent's reading of your description (rank 1)",
+    "the part you mentioned",
+    "matches the description"
+   ]
+  },
+  {
+   "id": "hotend_fan",
+   "name": "Hotend (heatsink) fan",
+   "p": 0.173,
+   "score": 0.173,
+   "why": [
+    "graph agent's reading of your description (rank 2)",
+    "the part you mentioned",
+    "matches the description"
+   ]
+  },
+  {
+   "id": "umbilical_wiring",
+   "name": "Umbilical / Picobilical wiring and connectors",
+   "p": 0.102,
+   "score": 0.102,
+   "why": [
+    "graph agent's reading of your description (rank 3)",
+    "connected upstream of Hotend (heatsink) fan (umbilical_wiring --carries_power_to--> hotend_fan)",
+    "connected upstream of Part cooling fan (umbilical_wiring --carries_power_to--> part_cooling_fan)",
+    "upstream in the failure graph of Part cooling fan, Hotend (heatsink) fan"
+   ]
+  },
+  {
+   "id": "controller_board",
+   "name": "Controller board (SKR Pico) incl. jumpers",
+   "p": 0.032,
+   "score": 0.032,
+   "why": [
+    "connected upstream of Hotend (heatsink) fan (controller_board --drives--> hotend_fan)",
+    "connected upstream of Part cooling fan (controller_board --drives--> part_cooling_fan)",
+    "matches the description"
+   ]
+  },
+  {
+   "id": "power_supply",
+   "name": "Power supply (24 V) and 5 V rail",
+   "p": 0.011,
+   "score": 0.011,
+   "why": [
+    "matches the description"
+   ]
+  }
+ ],
+ "last_calcs": []
+}

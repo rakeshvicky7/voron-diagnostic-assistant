@@ -1,0 +1,80 @@
+[
+ {
+  "id": "R15",
+  "source": "https://forum.vorondesign.com/threads/1962",
+  "opener": "During fast travel moves the print pauses by itself at random points, although filament is still loaded.",
+  "cause_to_leave_out": "Runout switch in the filament path false-triggers when the filament moves/whips during fast moves"
+ },
+ {
+  "id": "R22",
+  "source": "https://forum.vorondesign.com/threads/17427",
+  "opener": "On the first heat-up the extruder jams and the hotend mounting adapter has melted.",
+  "cause_to_leave_out": "Hotend (heatsink) fan not running"
+ },
+ {
+  "id": "R29",
+  "source": "https://forum.vorondesign.com/threads/1166",
+  "opener": "The extruder cannot grip the filament: filament slides through and gets no teeth marks even with full tension.",
+  "cause_to_leave_out": "Poor-quality drive gears / gears unable to reach the filament"
+ },
+ {
+  "id": "H06",
+  "source": "https://forum.vorondesign.com/threads/after-bed-mesh-print-head-digs-into-bed-also-on-wrong-place.1098/",
+  "opener": "Since I added bed mesh the nozzle digs into the bed at the start of the print, and in the wrong place.",
+  "cause_to_leave_out": "zero_reference_position missing in [bed_mesh] in printer.cfg"
+ },
+ {
+  "id": "H13",
+  "source": "https://forum.vorondesign.com/threads/voron-mini-sb-not-pulling-correctly.1166/",
+  "opener": "The filament will go through the extruder, the gears just don't have any grip, it will not feed. The tension screw is screwed all the way in.",
+  "cause_to_leave_out": "drive gears do not grip the filament"
+ },
+ {
+  "id": "H20",
+  "source": "https://forum.vorondesign.com/threads/setting-the-revo-hotend-temp-sometimes-causes-a-powercycle.233/",
+  "opener": "Sometimes when the hotend temperature is set to start heating, the power supply seems to go into a failsafe restart, as if it detects a short. It happens whether or not the bed is heating. If I unclip and reclip the connector of the hotend cable it seems to work again for a while.",
+  "cause_to_leave_out": "heater wire broke off at the hotend connector"
+ },
+ {
+  "id": "H27",
+  "source": "https://forum.vorondesign.com/threads/printer-did-not-start-up-anymore-sd-card-slot-loose.1966/",
+  "opener": "The printer did not start up anymore. The Raspberry Pi stopped booting, just like that, right after I fitted a fan to it. The SD card itself reads fine in my computer.",
+  "cause_to_leave_out": "SD card holder of the Raspberry Pi loose, card lost contact"
+ },
+ {
+  "id": "H34",
+  "source": "https://forum.vorondesign.com/threads/fysetc-0-2-r1-print-failures-under-voltage-reset.1685/",
+  "opener": "Only about 1 in 3 prints completes. 30 minutes or more into a print I get TMC GSTAT errors: the extruder driver reports a reset and the X or Y driver reports undervoltage. I already replaced the controller board and the power supply, lowered the motor currents and removed the LEDs.",
+  "cause_to_leave_out": "missing ground wire; an extra ground from the PSU fixed it"
+ },
+ {
+  "id": "H41",
+  "source": "https://forum.vorondesign.com/threads/crooked-prints.1637/",
+  "opener": "Some prints come out crooked, leaning toward +X and -Y more and more as they get taller, while other prints of the same part are perfectly straight. A/B belt tension is matched, I swapped the A and B TMC drivers, raised and lowered motor current, re-checked the motion system and tried a fresh slicer profile, and none of it helped.",
+  "cause_to_leave_out": "The A/B stepper sections were missing step_pulse_duration: 0.000001, which the Mellow board needs, so steps were lost."
+ },
+ {
+  "id": "H48",
+  "source": "https://forum.vorondesign.com/threads/y-travel-limited-to-115mm-on-a-basically-stock-v0-1-using-sensorless-homing.677/",
+  "opener": "Since building my V0.1 I've only had about 116-117 mm of Y travel before the carriage hits the front idler blocks, so I limit Y to 115 mm. I assumed the endstop setup was to blame and switched to sensorless homing, but I still can't get the full travel.",
+  "cause_to_leave_out": "The StallGuard sensitivity for Y was set too high, so homing triggered before the true end of travel."
+ },
+ {
+  "id": "H55",
+  "source": "https://forum.vorondesign.com/threads/first-time-build-2-4-using-2-4-kit-cant-home.1594/",
+  "opener": "New build: QUERY_ENDSTOPS always reports X as triggered, whether the switch is pressed or not, so the printer cannot home. The X switch is wired through the toolhead board. Stepper directions are already corrected, and everything else on that board (heater, temperature, LEDs) works.",
+  "cause_to_leave_out": "The X endstop pin was missing the pull-up (^) in the endstop_pin config."
+ },
+ {
+  "id": "H62",
+  "source": "https://klipper.discourse.group/t/both-extruder-and-bed-heater-not-heating-at-expected-rate-suddenly/17748",
+  "opener": "After hundreds of hours of good printing, the printer now stops mid-print with \"extruder not heating at expected rate\". I replaced the thermistor and heater cartridge, re-ran PID, and then rewired everything, but the error came back on the next print. The log also seems to show the bed losing heat.",
+  "cause_to_leave_out": "The hotend PID had been tuned with the part fan off, so it could not hold temperature with the fan on in a colder room; re-running PID_CALIBRATE with the fan on fixed it."
+ },
+ {
+  "id": "H69",
+  "source": "https://klipper.discourse.group/t/set-up-blower-fan-for-stealthburner-sb2209-rp2040-canbus/23258",
+  "opener": "On a new build, the toolhead blower fan only buzzes and does not spin when commanded on, while the hotend fan works. I swapped the toolhead daughter board, re-crimped and checked that voltage reaches the connector, confirmed the board's fan jumper is set to 24 V, and tried several new blowers; one burned out and the others still just buzz.",
+  "cause_to_leave_out": "Excess extruded plastic on the printed faceplate was touching the blower blades and stopping them from turning."
+ }
+]

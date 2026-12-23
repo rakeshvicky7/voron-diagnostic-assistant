@@ -1,0 +1,188 @@
+[
+ {
+  "id": "R15",
+  "fetched": true,
+  "facts": [
+   "The printer is an LDO V0 kit (S1+ version).",
+   "The toolhead is a Dragon Burner with an Orbiter v2 extruder and a Revo hotend with a Diamondback nozzle.",
+   "The printer uses sensorless homing with driver_SGTHRS 90 from the LDO configuration.",
+   "The pauses started after I raised max_velocity to 300; with max_velocity at 270 or below it does not happen.",
+   "The print pauses at random points; there is no error message explaining why.",
+   "The pauses happen during fast travel moves.",
+   "Filament is still loaded and feeding when the print pauses.",
+   "The electronics bay is not overheating; the Pi and Pico have extra fans and stay around 58 C at most while the chamber is about 62 C.",
+   "My hotend setup can melt about 25.6 mm3/s of eSun ABS, so the speed is within its flow limit.",
+   "A filament runout sensor is installed and enabled in the filament path."
+  ]
+ },
+ {
+  "id": "R22",
+  "fetched": true,
+  "facts": [
+   "The printer is a new Formbot V0.2 kit build with a Dragon HF hotend.",
+   "The problem appeared the very first time I heated the hotend.",
+   "The extruder jammed in odd ways and eventually no filament would move in either direction even at temperature.",
+   "When I took it apart, the plastic hotend mounting adapter had melted and the hotend could wobble.",
+   "The PTFE tube had come out of the hotend because it only goes in about 1 mm.",
+   "Molten plastic had squeezed out between the hotend and the adapter.",
+   "The printed parts came with the kit and are ABS+.",
+   "I noticed the cooling fans were not running while it was heating.",
+   "Moving the fan slider in Mainsail produces no movement of the fan at all."
+  ]
+ },
+ {
+  "id": "R29",
+  "fetched": true,
+  "facts": [
+   "The printer is a Formbot Voron 0.2 kit with the Mini Stealthburner (MiniSB) extruder.",
+   "The problem shows up during the build check of feeding filament by hand through the gears.",
+   "The filament passes through the extruder but the gears have no grip on it and it will not feed.",
+   "The filament gets no teeth marks.",
+   "The tension screw is screwed all the way in and the anti-squish part is backed all the way in.",
+   "I reprinted the idler (guidler) and it did not help.",
+   "I disassembled and reassembled the extruder several times and it did not help.",
+   "The filament path is clear with no obstructions.",
+   "The gear cutouts are lined up with the filament path and the gears mesh with each other.",
+   "When the printer runs, extrusion is limited to low flow rates."
+  ]
+ },
+ {
+  "id": "H06",
+  "fetched": true,
+  "facts": [
+   "The printer is a Voron 2.4 with Afterburner, Clockwork 2, a BTT EBB CAN toolhead board and a Klicky probe.",
+   "Printing was fine until I added bed mesh calibration to the print start.",
+   "The bed mesh probing itself runs fine.",
+   "When the print starts after the mesh, the nozzle digs into the bed.",
+   "It starts printing in the wrong location, away from where the object is placed.",
+   "It damaged part of my PEI sheet within about 10 minutes.",
+   "When I remove the bed mesh from the start macro, the same print prints fine.",
+   "Switching to KAMP adaptive bed mesh did not help; it still digs in and prints in the wrong place.",
+   "My start macro homes, does quad gantry level, homes again, cleans the nozzle and runs CALIBRATE_Z before the mesh.",
+   "I use the Z calibration (auto Z offset) plugin with a bed_xy_position set."
+  ]
+ },
+ {
+  "id": "H13",
+  "fetched": true,
+  "facts": [
+   "The printer is a Formbot Voron 0.2 kit with the Mini Stealthburner (MiniSB) extruder.",
+   "I found it while doing the hand-feed check with no stepper attached, only the motor plate.",
+   "The filament goes through the extruder but the gears do not grab it and it will not feed.",
+   "The filament comes out without teeth marks.",
+   "The tension screw is screwed all the way in and the anti-squish part is backed all the way in.",
+   "Reprinting the idler (guidler) did not help.",
+   "Disassembling and reassembling the extruder several times did not help.",
+   "The filament path is clear.",
+   "The gear cutouts are in the filament path and the gears mesh with each other."
+  ]
+ },
+ {
+  "id": "H20",
+  "fetched": true,
+  "facts": [
+   "The printer is a V0 with an SKR board and a Revo hotend that is a few months old.",
+   "Sometimes when the hotend temperature is set, the power supply restarts as if it detected a short.",
+   "It happens whether or not the bed is heating.",
+   "It happens no matter how the temperature is set: from Octoprint, from a print start or from the V0 display.",
+   "It only happens at the moment heating starts.",
+   "Once the hotend is heating and a print starts, I have had no failed prints or faults while printing.",
+   "Unclipping and reclipping the connector between the short Revo cable and the cable to the SKR makes it work again for a while.",
+   "At first I suspected the screw terminals on the SKR."
+  ]
+ },
+ {
+  "id": "H27",
+  "fetched": true,
+  "facts": [
+   "The Raspberry Pi in the printer stopped booting suddenly.",
+   "It happened right after I fitted a fan to the Pi with the SD card still in the slot.",
+   "I don't think I touched anything when fitting the fan.",
+   "With an HDMI monitor connected, the boot shows endless retries with \"cannot open device\" for the SD card.",
+   "An older Pi with another config boots fine and shows KlipperScreen with an MCU not reachable message, as expected when unplugged.",
+   "The SD card reads fine in a USB reader on my Linux computer and the files look fine.",
+   "The SD card holder on the Pi board had been fixed with hot-melt glue at some point."
+  ]
+ },
+ {
+  "id": "H34",
+  "fetched": false,
+  "facts": []
+ },
+ {
+  "id": "H41",
+  "fetched": true,
+  "facts": [
+   "The printer is a Siboor V0.2 kit.",
+   "Some prints come out crooked, leaning toward +X and -Y more as they get taller.",
+   "Other prints of the same part come out perfectly straight; a crooked part can succeed on a second or third try.",
+   "It is always the same lean direction, never the opposite way.",
+   "The error grows steadily with height rather than as a sudden layer shift.",
+   "A and B belt tension are matched at about 110 Hz and checked with a tensiometer.",
+   "Swapping the A and B TMC drivers did not help.",
+   "Raising and lowering motor current did not help.",
+   "It does not seem related to print speed.",
+   "The toolhead moves smoothly and uniformly by hand, and the belts run correctly on the idlers and pulleys.",
+   "It happens with both PLA and ABS.",
+   "A fresh OrcaSlicer profile (instead of PrusaSlicer) gave the same problem.",
+   "First layers are fine; the bed is trammed using the Klicky probe.",
+   "Turning off LED effects seemed to help briefly, but a crooked print came back with the LEDs off."
+  ]
+ },
+ {
+  "id": "H48",
+  "fetched": true,
+  "facts": [
+   "The printer is a basically stock V0.1.",
+   "Since the build I have only had about 116-117 mm of Y travel before the carriage hits the front idler blocks.",
+   "I limit Y to 115 mm in the config to be safe.",
+   "I first had a physical endstop setup and switched to sensorless homing; the travel stayed limited.",
+   "I have a SuperPINDA probe mounted on the toolhead.",
+   "The homed Y position is not exactly the same every time."
+  ]
+ },
+ {
+  "id": "H55",
+  "fetched": true,
+  "facts": [
+   "The printer is a new Siboor Voron 2.4 R2 kit (the variant with a CAN toolhead), with Stealthburner and Clockwork 2.",
+   "QUERY_ENDSTOPS reports X as triggered whether the switch is pressed or not.",
+   "The printer cannot home.",
+   "The X endstop is a limit switch on the carriage, wired through the CAN toolhead board.",
+   "Z (using a Cartographer probe, also on the toolhead) also shows as always triggered.",
+   "I already corrected the stepper directions in Klipper.",
+   "Everything else on the toolhead board works: hotend heater, temperature reading and RGB LEDs.",
+   "The Pi came with Klipper preinstalled and I had to change the config for the CAN setup."
+  ]
+ },
+ {
+  "id": "H62",
+  "fetched": true,
+  "facts": [
+   "The printer is a Two Trees Bluer with an MKS Robin Nano v1.3 board and an Orange Pi 3 LTS host.",
+   "After hundreds of hours of printing it now stops mid-print with \"extruder not heating at expected rate\".",
+   "I replaced the thermistor and the heater cartridge and re-ran PID calibration, and the error came back on the first print.",
+   "I rewired everything; it seemed to work, then the error came back.",
+   "The log shows both the extruder and bed heaters turning off mid-print, with the bed at 61 C at the shutdown.",
+   "The only error message in the log is for the extruder.",
+   "The weather has turned much colder this month.",
+   "My part cooling fans are not very powerful.",
+   "When I watch a PID calibration with the part fan on, the heater verification error triggers; with the part fan off it does not."
+  ]
+ },
+ {
+  "id": "H69",
+  "fetched": true,
+  "facts": [
+   "This is a new build with a BTT Manta M8P v2 board and a Stealthburner toolhead on CAN.",
+   "The toolhead board is an SB2209 RP2040 with an SB0000 daughter board.",
+   "The blower fan is set up on pin gpio13 of the toolhead board.",
+   "When commanded on, the blower does not spin and only makes a buzzing noise.",
+   "The hotend fan works correctly.",
+   "Swapping the SB0000 daughter board did not help.",
+   "I re-crimped the fan connector and checked with a multimeter that signal reaches it.",
+   "The fan voltage jumper on the SB2209 is set to 24 V and all the fans are 24 V.",
+   "I tried several new 5015 blowers: one burned out and the others still just buzz."
+  ]
+ }
+]

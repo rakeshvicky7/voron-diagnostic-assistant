@@ -1,0 +1,21 @@
+{"id": "H18", "set": "test_D", "primary": "hotend_fan", "ok": ["heatbreak_ptfe", "hotend_fan"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H31", "set": "test_F", "primary": "extruder_motor", "ok": ["extruder_motor", "umbilical_wiring"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H61", "set": "test_H", "primary": "hotend_heater", "ok": ["hotend_heater"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "C15", "set": "test_B", "primary": "extruder_motor", "ok": ["extruder_motor"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "R06", "set": "test_A", "primary": "hotend_thermistor", "ok": ["hotend_thermistor"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "C03", "set": "test_A", "primary": "hotend_heater", "ok": ["hotend_heater"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "C02", "set": "test_A", "primary": "hotend_thermistor", "ok": ["hotend_thermistor", "umbilical_wiring"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H20", "set": "test_E", "primary": "hotend_heater", "ok": ["hotend_heater", "umbilical_wiring"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "C05", "set": "test_A", "primary": "bed_heater", "ok": ["bed_heater", "controller_board"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "R17", "set": "test_B", "primary": "hotend_heater", "ok": ["hotend_heater", "umbilical_wiring"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H03", "set": "test_C", "primary": "hotend_thermistor", "ok": ["hotend_thermistor", "umbilical_wiring"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "P01", "set": "practice", "primary": "hotend_fan", "ok": ["hotend_fan"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "R22", "set": "test_B", "primary": "hotend_fan", "ok": ["heatbreak_ptfe", "hotend_fan", "umbilical_wiring"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "R15", "set": "test_B", "primary": "filament_runout_sensor", "ok": ["filament_runout_sensor", "firmware_config_macros"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "C01", "set": "test_A", "primary": "extruder_motor", "ok": ["extruder_gears_guidler", "extruder_motor"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "C27", "set": "test_B", "primary": "filament_runout_sensor", "ok": ["filament_runout_sensor"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "C12", "set": "test_A", "primary": "hotend_fan", "ok": ["heatbreak_ptfe", "hotend_fan"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H09", "set": "test_C", "primary": "hotend_thermistor", "ok": ["bed_thermistor", "hotend_thermistor"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "C07", "set": "test_A", "primary": "z_endstop", "ok": ["z_endstop"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "C06", "set": "test_A", "primary": "z_endstop", "ok": ["z_endstop"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H04", "set": "test_C", "primary": "bed_heater", "ok": ["bed_heater", "controller_board", "dc_power_wiring"], "modes": [], "parts": [], "person": "person3", "search": null}

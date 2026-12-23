@@ -1,0 +1,53 @@
+P01 {'graph': 1, 'R': 2, 'graph+R': 1, 'graph+G': '', 'R_top3': 'firmware_config_macros hotend_fan heatbreak_ptfe', 'secs': 111}
+P02 {'graph': 1, 'R': 2, 'graph+R': 1, 'graph+G': '', 'R_top3': 'firmware_config_macros umbilical_wiring hotend_thermistor', 'secs': 66}
+P03 {'graph': 2, 'R': None, 'graph+R': 2, 'graph+G': '', 'R_top3': 'xy_motors_drivers xy_belts x_linear_rail', 'secs': 75}
+P04 {'graph': 3, 'R': 1, 'graph+R': 1, 'graph+G': '', 'R_top3': 'firmware_config_macros slicer_settings filament_material', 'secs': 62}
+P05 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': '', 'R_top3': 'host_computer power_supply controller_board', 'secs': 72}
+P06 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': '', 'R_top3': 'umbilical_wiring hotend_heater hotend_thermistor', 'secs': 89}
+P07 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': '', 'R_top3': 'firmware_config_macros z_endstop z_rails', 'secs': 69}
+P08 {'graph': 4, 'R': 4, 'graph+R': None, 'graph+G': '', 'R_top3': 'firmware_config_macros heatbreak_ptfe slicer_settings', 'secs': 85}
+P09 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': '', 'R_top3': 'xy_belts xy_pulleys_idlers', 'secs': 58}
+P10 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': '', 'R_top3': 'xy_belts xy_pulleys_idlers', 'secs': 64}
+P11 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': '', 'R_top3': 'xy_belts xy_pulleys_idlers', 'secs': 64}
+P12 {'graph': 1, 'R': 2, 'graph+R': 1, 'graph+G': '', 'R_top3': 'power_supply firmware_config_macros hotend_thermistor', 'secs': 88}
+P13 {'graph': 4, 'R': None, 'graph+R': 4, 'graph+G': '', 'R_top3': 'z_motor_leadscrew z_rails firmware_config_macros', 'secs': 96}
+P14 {'graph': 1, 'R': 2, 'graph+R': 2, 'graph+G': '', 'R_top3': 'z_rails z_motor_leadscrew z_endstop', 'secs': 69}
+P15 {'graph': 1, 'R': 3, 'graph+R': 1, 'graph+G': '', 'R_top3': 'power_supply controller_board umbilical_wiring', 'secs': 70}
+R01 {'graph': 1, 'R': 2, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'xy_belts xy_motors_drivers xy_pulleys_idlers', 'secs': 89}
+R02 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'firmware_config_macros controller_board host_computer', 'secs': 90}
+R03 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'firmware_config_macros host_computer controller_board', 'secs': 84}
+R04 {'graph': 2, 'R': 4, 'graph+R': 4, 'graph+G': 2, 'R_top3': 'controller_board xy_motors_drivers umbilical_wiring', 'secs': 81}
+R05 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'bed_plate_carrier z_endstop y_linear_rails', 'secs': 87}
+R06 {'graph': 1, 'R': 2, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'hotend_heater hotend_thermistor', 'secs': 75}
+R07 {'graph': 3, 'R': None, 'graph+R': 3, 'graph+G': 3, 'R_top3': 'xy_belts xy_pulleys_idlers xy_motors_drivers', 'secs': 96}
+R08 {'graph': 1, 'R': 2, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'umbilical_wiring part_cooling_fan power_supply', 'secs': 77}
+R09 {'graph': 3, 'R': None, 'graph+R': 4, 'graph+G': 5, 'R_top3': 'firmware_config_macros controller_board z_endstop', 'secs': 64}
+R10 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'x_linear_rail bed_plate_carrier y_linear_rails', 'secs': 89}
+R11 {'graph': 1, 'R': 2, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'firmware_config_macros hotend_thermistor hotend_heater', 'secs': 80}
+R12 {'graph': 5, 'R': 1, 'graph+R': 1, 'graph+G': None, 'R_top3': 'slicer_settings part_cooling_fan firmware_config_macros', 'secs': 80}
+R13 {'graph': 2, 'R': 2, 'graph+R': 2, 'graph+G': 2, 'R_top3': 'controller_board power_supply dc_power_wiring', 'secs': 76}
+R14 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'umbilical_wiring firmware_config_macros part_cooling_fan', 'secs': 71}
+C01 {'graph': 2, 'R': None, 'graph+R': 4, 'graph+G': 2, 'R_top3': 'slicer_settings filament_material', 'secs': 68}
+C02 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'hotend_thermistor umbilical_wiring firmware_config_macros', 'secs': 93}
+C03 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'hotend_heater hotend_thermistor power_supply', 'secs': 115}
+C04 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'bed_thermistor bed_thermal_fuse bed_heater', 'secs': 76}
+C05 {'graph': 2, 'R': 1, 'graph+R': 2, 'graph+G': 1, 'R_top3': 'bed_heater bed_thermal_fuse bed_thermistor', 'secs': 98}
+C06 {'graph': 5, 'R': 3, 'graph+R': 3, 'graph+G': 5, 'R_top3': 'firmware_config_macros bed_plate_carrier z_endstop', 'secs': 93}
+C07 {'graph': 2, 'R': 3, 'graph+R': 1, 'graph+G': 4, 'R_top3': 'firmware_config_macros z_motor_leadscrew z_endstop', 'secs': 71}
+C08 {'graph': 3, 'R': 1, 'graph+R': 2, 'graph+G': 1, 'R_top3': 'xy_belts xy_pulleys_idlers firmware_config_macros', 'secs': 96}
+C09 {'graph': 2, 'R': 2, 'graph+R': 2, 'graph+G': 1, 'R_top3': 'xy_motors_drivers xy_pulleys_idlers xy_belts', 'secs': 94}
+C10 {'graph': 1, 'R': 2, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'firmware_config_macros xy_motors_drivers xy_belts', 'secs': 84}
+C11 {'graph': 1, 'R': 2, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'slicer_settings part_cooling_fan hotend_fan', 'secs': 95}
+C12 {'graph': 1, 'R': 6, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'extruder_motor firmware_config_macros umbilical_wiring', 'secs': 94}
+C13 {'graph': 1, 'R': None, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'slicer_settings firmware_config_macros hotend_fan', 'secs': 94}
+C14 {'graph': 1, 'R': None, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'hotend_fan heatbreak_ptfe', 'secs': 80}
+# Arm R: the model reasons with the whole printer knowledge (dev, 43 cases)
+
+Model: qwen2.5:32b-instruct; NO knowledge pack (answer vocabulary only: part and failure-mode names). The model answered 43/43 cases. Self-critique revised the ranking in 38 cases; it judged the message 'enough' in 0 cases. Total time 59 min.
+
+| Method | Right first | Within 2 checks | Top 3 |
+|---|---|---|---|
+| Symptom graph alone (thesis) | 28/43 (65 %) | 35/43 (81 %) | 39/43 (91 %) |
+| Arm R: model reasoning with full knowledge | 18/43 (42 %) | 30/43 (70 %) | 33/43 (77 %) |
+| Symptom graph + R boost | 30/43 (70 %) | 36/43 (84 %) | 38/43 (88 %) |
+| Symptom graph + arm G boost (n=28) | 20/28 (71 %) | 23/28 (82 %) | 24/28 (86 %) |

@@ -1,0 +1,17 @@
+[
+"Development history: 43 cases, 22 distinct parts; most common: [('umbilical_wiring', 6), ('firmware_config_macros', 4), ('xy_pulleys_idlers', 3), ('xy_motors_drivers', 3), ('hotend_thermistor', 3), ('hotend_fan', 2)]",
+"\n## Strength chosen on development (leave-one-out history), reliable answers, 3 checks",
+"beta=0.0: dev first 36/43, top3 40, accepted first 37",
+"beta=0.25: dev first 35/43, top3 40, accepted first 36",
+"beta=0.5: dev first 33/43, top3 40, accepted first 34",
+"beta=1.0: dev first 31/43, top3 37, accepted first 32",
+"chosen beta = 0.0 (ties -> smaller)",
+"\n## Held-out (101), run once, history from all 43 development cases",
+"| Scenario | No history: first / top 3 | With history: first / top 3 | accepted first (no / with) |",
+"|---|---|---|---|",
+"| Reliable answers, read once | 61.0 / 84.0 | 61.0 / 84.0 | 77.0 / 77.0 |",
+"| 10% reading error, read twice (+third) | 58.5 / 82.7 | 58.5 / 82.7 | 74.9 / 74.9 |",
+"| 20% reading error, read twice (+third) | 51.7 / 80.2 | 51.7 / 80.2 | 67.4 / 67.4 |",
+"\nPaired (reliable answers), history vs no history: gained 0, lost 0, exact McNemar p = 1",
+"changed cases: []"
+]

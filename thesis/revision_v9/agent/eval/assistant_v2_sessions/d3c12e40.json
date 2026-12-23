@@ -1,0 +1,97 @@
+{
+ "id": "d3c12e40",
+ "notes": [
+  "the printer suddenly stopped working in the middle of printing a design and and the printer completely turned off"
+ ],
+ "facts": {
+  "what_happens": "the printer suddenly stopped working in the middle of printing a design and and the printer completely turned off",
+  "stop_type": "Everything goes off: lights, fans, Raspberry Pi",
+  "when": "Randomly",
+  "onset": "Suddenly",
+  "problem_kind": "The printer stops, switches off or restarts",
+  "cord_wiggle": "No change"
+ },
+ "measurements": {},
+ "asked_ids": [
+  "cord_wiggle",
+  "mcu",
+  "other_load"
+ ],
+ "pending": [
+  "mcu",
+  "other_load"
+ ],
+ "dont_know": [],
+ "rounds": 2,
+ "status": "gathering",
+ "log": [
+  {
+   "time": "23:31:47",
+   "user": "hello",
+   "reply_type": "text"
+  },
+  {
+   "time": "23:33:39",
+   "user": "the printer suddenly stopped working in the middle of printing a design and and the printer completely turned off ",
+   "reply_type": "questions"
+  },
+  {
+   "time": "23:34:07",
+   "user": null,
+   "reply_type": "questions"
+  }
+ ],
+ "last_hypotheses": [
+  {
+   "id": "power_supply",
+   "name": "Power supply (24 V) and 5 V rail",
+   "p": 0.248,
+   "score": 0.248,
+   "why": [
+    "upstream in the failure graph of Host computer (Raspberry Pi) running Klipper, Umbilical / Picobilical wiring and connectors",
+    "your answer: The printer stops, switches off or restarts",
+    "your answer: Everything goes off: lights, fans, Raspberry Pi",
+    "your answer: No change"
+   ]
+  },
+  {
+   "id": "filament_runout_sensor",
+   "name": "Filament runout sensor",
+   "p": 0.184,
+   "score": 0.184,
+   "why": [
+    "matches the description",
+    "your answer: The printer stops, switches off or restarts"
+   ]
+  },
+  {
+   "id": "mains_power_input",
+   "name": "Mains power input (C13 power cord, IEC C14 inlet, AC wiring to the PSU)",
+   "p": 0.116,
+   "score": 0.116,
+   "why": [
+    "matches the description",
+    "your answer: The printer stops, switches off or restarts",
+    "your answer: Everything goes off: lights, fans, Raspberry Pi"
+   ]
+  },
+  {
+   "id": "host_computer",
+   "name": "Host computer (Raspberry Pi) running Klipper",
+   "p": 0.056,
+   "score": 0.056,
+   "why": [
+    "matches the description",
+    "your answer: The printer stops, switches off or restarts"
+   ]
+  },
+  {
+   "id": "z_rails",
+   "name": "Z linear rails",
+   "p": 0.038,
+   "score": 0.038,
+   "why": []
+  }
+ ],
+ "last_calcs": []
+}

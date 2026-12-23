@@ -1,0 +1,77 @@
+{
+ "id": "6fbcaad0",
+ "notes": [
+  "the nozzle is not working"
+ ],
+ "facts": {
+  "problem_kind": "Movement problem (layer shift, noise, crash)",
+  "what_happens": "the nozzle is not working"
+ },
+ "measurements": {},
+ "asked_ids": [
+  "shift"
+ ],
+ "pending": [
+  "shift"
+ ],
+ "dont_know": [],
+ "rounds": 1,
+ "status": "gathering",
+ "log": [
+  {
+   "time": "00:00:55",
+   "user": "the nozzle is not working",
+   "reply_type": "questions",
+   "secs": 124.1
+  }
+ ],
+ "last_hypotheses": [
+  {
+   "id": "nozzle",
+   "name": "Nozzle",
+   "p": 0.098,
+   "score": 0.098,
+   "why": [
+    "the part you mentioned",
+    "matches the description"
+   ]
+  },
+  {
+   "id": "xy_motors_drivers",
+   "name": "XY (A/B) motors and TMC2209 drivers",
+   "p": 0.087,
+   "score": 0.087,
+   "why": [
+    "your answer: Movement problem (layer shift, noise, crash)"
+   ]
+  },
+  {
+   "id": "xy_belts",
+   "name": "XY (A/B) belts",
+   "p": 0.087,
+   "score": 0.087,
+   "why": [
+    "your answer: Movement problem (layer shift, noise, crash)"
+   ]
+  },
+  {
+   "id": "xy_pulleys_idlers",
+   "name": "XY pulleys and idlers",
+   "p": 0.087,
+   "score": 0.087,
+   "why": [
+    "your answer: Movement problem (layer shift, noise, crash)"
+   ]
+  },
+  {
+   "id": "x_linear_rail",
+   "name": "X linear rail (MGN7)",
+   "p": 0.087,
+   "score": 0.087,
+   "why": [
+    "your answer: Movement problem (layer shift, noise, crash)"
+   ]
+  }
+ ],
+ "last_calcs": []
+}

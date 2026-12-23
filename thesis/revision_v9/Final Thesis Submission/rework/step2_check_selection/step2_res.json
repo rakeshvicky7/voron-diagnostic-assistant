@@ -1,0 +1,7222 @@
+{
+ "A: Nemotron top 3": [
+  {
+   "id": "H05",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler",
+    "extruder_motor"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "extruder_motor",
+    "extruder_gears_guidler"
+   ],
+   "incands": true,
+   "asked": [
+    "grinding_fil",
+    "temp_moves_head",
+    "fan_stutter"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do the extruder gears turn but the filament does not move (chewed, ground filament)?",
+     0.327
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.245
+    ],
+    [
+     "look",
+     "Does a toolhead fan stutter or stop and start?",
+     0.084
+    ]
+   ],
+   "firsts": [
+    "extruder_gears_guidler",
+    "extruder_gears_guidler",
+    "extruder_gears_guidler"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "H07",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "firmware_config_macros",
+    "xy_belts",
+    "xy_motors_drivers"
+   ],
+   "cands": [
+    "y_linear_rails",
+    "xy_pulleys_idlers",
+    "xy_motors_drivers"
+   ],
+   "incands": false,
+   "asked": [
+    "shift_y",
+    "rough_y",
+    "xy_grind"
+   ],
+   "questions": [
+    [
+     "look",
+     "Does the shift go only along Y (front-back)?",
+     0.316
+    ],
+    [
+     "feel",
+     "With motors off, does the gantry feel rough, tight or notchy in Y?",
+     0.351
+    ],
+    [
+     "listen",
+     "Is there a grinding or scraping noise when the head moves?",
+     0.216
+    ]
+   ],
+   "firsts": [
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers",
+    "xy_motors_drivers"
+   ],
+   "nem_first": "y_linear_rails"
+  },
+  {
+   "id": "H11",
+   "truth": "hotend_fan",
+   "ok": [
+    "hotend_fan",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "hotend_thermistor",
+    "hotend_heater"
+   ],
+   "incands": false,
+   "asked": [
+    "temp_moves_head",
+    "temp_off_room",
+    "hot_spikes"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.33
+    ],
+    [
+     "screen",
+     "When the printer is cold, does a reading show far from room temperature (or -14, 0, 400 C)?",
+     0.194
+    ],
+    [
+     "screen",
+     "Does the hotend reading jump suddenly (spikes or drops) and then come back?",
+     0.127
+    ]
+   ],
+   "firsts": [
+    "hotend_thermistor",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "H12",
+   "truth": "bed_thermal_fuse",
+   "ok": [
+    "bed_thermal_fuse"
+   ],
+   "cands": [
+    "bed_heater",
+    "bed_thermal_fuse",
+    "bed_thermistor"
+   ],
+   "incands": true,
+   "asked": [
+    "bed_temp_jumps",
+    "fuse_open",
+    "fl_high"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the bed temperature reading jump or show nonsense?",
+     0.312
+    ],
+    [
+     "measure",
+     "Measured across the bed's thermal fuse (power off), is it open (OL)?",
+     0.622
+    ],
+    [
+     "look",
+     "Is the first layer too high / not sticking everywhere?",
+     0.06
+    ]
+   ],
+   "firsts": [
+    "bed_heater",
+    "bed_thermal_fuse",
+    "bed_thermal_fuse"
+   ],
+   "nem_first": "bed_heater"
+  },
+  {
+   "id": "H14",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler",
+    "extruder_motor"
+   ],
+   "cands": [
+    "extruder_motor",
+    "extruder_gears_guidler",
+    "hotend_fan"
+   ],
+   "incands": true,
+   "asked": [
+    "grinding_fil",
+    "swollen_end",
+    "hotend_fan_stop"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do the extruder gears turn but the filament does not move (chewed, ground filament)?",
+     0.385
+    ],
+    [
+     "look",
+     "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+     0.128
+    ],
+    [
+     "look",
+     "Is the hotend (heatsink) fan not spinning, or spinning slowly, while the hotend is hot?",
+     0.05
+    ]
+   ],
+   "firsts": [
+    "extruder_gears_guidler",
+    "extruder_gears_guidler",
+    "extruder_gears_guidler"
+   ],
+   "nem_first": "extruder_motor"
+  },
+  {
+   "id": "H15",
+   "truth": "xy_belts",
+   "ok": [
+    "xy_belts",
+    "xy_pulleys_idlers"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "umbilical_wiring",
+    "xy_pulleys_idlers"
+   ],
+   "incands": false,
+   "asked": [
+    "temp_moves_head",
+    "fan_stutter",
+    "slower_fixes"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.335
+    ],
+    [
+     "look",
+     "Does a toolhead fan stutter or stop and start?",
+     0.121
+    ],
+    [
+     "test",
+     "If you lower the speed and acceleration, do the shifts or skips stop?",
+     0.103
+    ]
+   ],
+   "firsts": [
+    "xy_motors_drivers",
+    "xy_motors_drivers",
+    "xy_motors_drivers"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "H16",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "extruder_motor",
+    "firmware_config_macros"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "xy_pulleys_idlers",
+    "xy_belts"
+   ],
+   "incands": false,
+   "asked": [
+    "xy_clunk",
+    "ringing",
+    "slower_fixes"
+   ],
+   "questions": [
+    [
+     "listen",
+     "Is there a loud click, thump or bang from the motion system?",
+     0.276
+    ],
+    [
+     "look",
+     "Are there ripples/ghosting after corners?",
+     0.169
+    ],
+    [
+     "test",
+     "If you lower the speed and acceleration, do the shifts or skips stop?",
+     0.141
+    ]
+   ],
+   "firsts": [
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "H17",
+   "truth": "host_computer",
+   "ok": [
+    "host_computer"
+   ],
+   "cands": [
+    "controller_board",
+    "host_computer",
+    "dc_power_wiring"
+   ],
+   "incands": true,
+   "asked": [
+    "web_dead",
+    "tug_resets",
+    "board_hot"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the web interface (Mainsail/Fluidd) stop loading or freeze?",
+     0.377
+    ],
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.162
+    ],
+    [
+     "feel",
+     "Does the electronics bay fan not run, or the board/drivers get very hot?",
+     0.108
+    ]
+   ],
+   "firsts": [
+    "host_computer",
+    "host_computer",
+    "host_computer"
+   ],
+   "nem_first": "controller_board"
+  },
+  {
+   "id": "H19",
+   "truth": "z_rails",
+   "ok": [
+    "z_motor_leadscrew",
+    "z_rails"
+   ],
+   "cands": [
+    "z_endstop",
+    "z_motor_leadscrew",
+    "firmware_config_macros"
+   ],
+   "incands": false,
+   "asked": [
+    "z_crash",
+    "z_banding",
+    "z_bind"
+   ],
+   "questions": [
+    [
+     "look",
+     "When Z homes, does the bed crash or not stop?",
+     0.21
+    ],
+    [
+     "look",
+     "Are there regular wavy lines / bands in Z on the walls?",
+     0.075
+    ],
+    [
+     "feel",
+     "With the motor off, does the bed feel tight or uneven when moved by hand in Z?",
+     0.147
+    ]
+   ],
+   "firsts": [
+    "z_endstop",
+    "z_motor_leadscrew",
+    "z_motor_leadscrew"
+   ],
+   "nem_first": "z_endstop"
+  },
+  {
+   "id": "H20",
+   "truth": "hotend_heater",
+   "ok": [
+    "hotend_heater",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "hotend_heater",
+    "dc_power_wiring"
+   ],
+   "incands": true,
+   "asked": [
+    "temp_moves_head",
+    "lost_comm",
+    "tug_resets"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.389
+    ],
+    [
+     "screen",
+     "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+     0.357
+    ],
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.296
+    ]
+   ],
+   "firsts": [
+    "hotend_heater",
+    "hotend_heater",
+    "hotend_heater"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "H22",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "controller_board",
+    "firmware_config_macros"
+   ],
+   "cands": [
+    "z_motor_leadscrew",
+    "firmware_config_macros",
+    "controller_board"
+   ],
+   "incands": true,
+   "asked": [
+    "lost_comm",
+    "unable_connect",
+    "board_missing"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+     0.182
+    ],
+    [
+     "screen",
+     "Does Klipper say 'mcu: Unable to connect' at start?",
+     0.235
+    ],
+    [
+     "test",
+     "Is the controller board missing from /dev/serial/by-id (the Pi does not see it)?",
+     0.054
+    ]
+   ],
+   "firsts": [
+    "z_motor_leadscrew",
+    "z_motor_leadscrew",
+    "z_motor_leadscrew"
+   ],
+   "nem_first": "z_motor_leadscrew"
+  },
+  {
+   "id": "H23",
+   "truth": "x_linear_rail",
+   "ok": [
+    "x_linear_rail"
+   ],
+   "cands": [
+    "toolhead",
+    "x_linear_rail",
+    "y_linear_rails"
+   ],
+   "incands": true,
+   "asked": [
+    "ringing",
+    "shift_same_height",
+    "knock_direction"
+   ],
+   "questions": [
+    [
+     "look",
+     "Are there ripples/ghosting after corners?",
+     0.521
+    ],
+    [
+     "look",
+     "With the same model, does the shift happen at about the same height every time?",
+     0.224
+    ],
+    [
+     "listen",
+     "Is there a knock or clunk every time the toolhead changes direction?",
+     0.059
+    ]
+   ],
+   "firsts": [
+    "x_linear_rail",
+    "x_linear_rail",
+    "x_linear_rail"
+   ],
+   "nem_first": "toolhead"
+  },
+  {
+   "id": "H24",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "firmware_config_macros",
+    "z_motor_leadscrew",
+    "z_rails"
+   ],
+   "cands": [
+    "z_endstop",
+    "z_motor_leadscrew",
+    "z_rails"
+   ],
+   "incands": false,
+   "asked": [
+    "z_bind",
+    "fl_varies",
+    "z_crash"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With the motor off, does the bed feel tight or uneven when moved by hand in Z?",
+     0.368
+    ],
+    [
+     "look",
+     "Does the first layer height change from print to print?",
+     0.117
+    ],
+    [
+     "look",
+     "When Z homes, does the bed crash or not stop?",
+     0.096
+    ]
+   ],
+   "firsts": [
+    "z_endstop",
+    "z_endstop",
+    "z_motor_leadscrew"
+   ],
+   "nem_first": "z_endstop"
+  },
+  {
+   "id": "H25",
+   "truth": "heatbreak_ptfe",
+   "ok": [
+    "heatbreak_ptfe",
+    "hotend_fan"
+   ],
+   "cands": [
+    "hotend_fan",
+    "heatbreak_ptfe",
+    "slicer_settings"
+   ],
+   "incands": true,
+   "asked": [
+    "swollen_end",
+    "click_slow",
+    "leak_top"
+   ],
+   "questions": [
+    [
+     "look",
+     "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+     0.222
+    ],
+    [
+     "test",
+     "At printing temperature, does it still click or fail when you extrude slowly (about 2 mm/s)?",
+     0.177
+    ],
+    [
+     "look",
+     "Does plastic leak around the top of the nozzle / heater block?",
+     0.106
+    ]
+   ],
+   "firsts": [
+    "hotend_fan",
+    "heatbreak_ptfe",
+    "hotend_fan"
+   ],
+   "nem_first": "hotend_fan"
+  },
+  {
+   "id": "H28",
+   "truth": "nozzle",
+   "ok": [
+    "nozzle",
+    "slicer_settings"
+   ],
+   "cands": [
+    "slicer_settings",
+    "nozzle",
+    "heatbreak_ptfe"
+   ],
+   "incands": true,
+   "asked": [
+    "hard_push",
+    "curl_extrude",
+    "stops_midprint"
+   ],
+   "questions": [
+    [
+     "test",
+     "With the extruder idler opened and the hotend hot, is it hard to push filament through by hand?",
+     0.368
+    ],
+    [
+     "look",
+     "When you extrude in the air, does the filament curl to one side out of the nozzle?",
+     0.3
+    ],
+    [
+     "look",
+     "Does extrusion start fine and then stop after some minutes, while the head keeps moving?",
+     0.302
+    ]
+   ],
+   "firsts": [
+    "nozzle",
+    "heatbreak_ptfe",
+    "nozzle"
+   ],
+   "nem_first": "slicer_settings"
+  },
+  {
+   "id": "H29",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "firmware_config_macros",
+    "hotend_thermistor"
+   ],
+   "cands": [
+    "hotend_thermistor",
+    "firmware_config_macros",
+    "umbilical_wiring"
+   ],
+   "incands": true,
+   "asked": [
+    "lost_comm",
+    "drop_part_fan",
+    "temp_moves_head"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+     0.261
+    ],
+    [
+     "screen",
+     "Does the hotend temperature drop when the part cooling fan turns on?",
+     0.194
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.205
+    ]
+   ],
+   "firsts": [
+    "hotend_thermistor",
+    "hotend_thermistor",
+    "hotend_thermistor"
+   ],
+   "nem_first": "hotend_thermistor"
+  },
+  {
+   "id": "H32",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "bed_heater",
+    "firmware_config_macros"
+   ],
+   "cands": [
+    "bed_heater",
+    "bed_plate_carrier",
+    "bed_thermistor"
+   ],
+   "incands": false,
+   "asked": [
+    "bed_temp_jumps",
+    "fl_one_side",
+    "bed_cold_stuck"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the bed temperature reading jump or show nonsense?",
+     0.312
+    ],
+    [
+     "look",
+     "Is the first layer good on one side and bad on the other?",
+     0.239
+    ],
+    [
+     "screen",
+     "Does the bed reading stay at room temperature even though the heater is on full?",
+     0.153
+    ]
+   ],
+   "firsts": [
+    "bed_heater",
+    "bed_heater",
+    "bed_heater"
+   ],
+   "nem_first": "bed_heater"
+  },
+  {
+   "id": "H36",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler"
+   ],
+   "cands": [
+    "slicer_settings",
+    "extruder_gears_guidler",
+    "filament_material"
+   ],
+   "incands": true,
+   "asked": [
+    "spool_snag",
+    "popping",
+    "stops_midprint"
+   ],
+   "questions": [
+    [
+     "look",
+     "Is the spool tangled, hard to pull, or does the filament path snag?",
+     0.25
+    ],
+    [
+     "listen",
+     "Does the filament pop, crackle or steam while extruding?",
+     0.072
+    ],
+    [
+     "look",
+     "Does extrusion start fine and then stop after some minutes, while the head keeps moving?",
+     0.07
+    ]
+   ],
+   "firsts": [
+    "slicer_settings",
+    "slicer_settings",
+    "slicer_settings"
+   ],
+   "nem_first": "slicer_settings"
+  },
+  {
+   "id": "H37",
+   "truth": "filament_material",
+   "ok": [
+    "filament_material"
+   ],
+   "cands": [
+    "heatbreak_ptfe",
+    "nozzle",
+    "filament_material"
+   ],
+   "incands": true,
+   "asked": [
+    "no_extrusion",
+    "swollen_end",
+    "clicking"
+   ],
+   "questions": [
+    [
+     "look",
+     "Does no plastic come out at all?",
+     0.201
+    ],
+    [
+     "look",
+     "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+     0.189
+    ],
+    [
+     "listen",
+     "Does the extruder click, knock or jump back?",
+     0.221
+    ]
+   ],
+   "firsts": [
+    "heatbreak_ptfe",
+    "heatbreak_ptfe",
+    "filament_material"
+   ],
+   "nem_first": "heatbreak_ptfe"
+  },
+  {
+   "id": "H42",
+   "truth": "power_supply",
+   "ok": [
+    "dc_power_wiring",
+    "power_supply"
+   ],
+   "cands": [
+    "dc_power_wiring",
+    "controller_board",
+    "power_supply"
+   ],
+   "incands": true,
+   "asked": [
+    "tug_resets",
+    "all_power_off",
+    "board_hot"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.521
+    ],
+    [
+     "look",
+     "Does everything go off at once (lights, fans, Raspberry Pi)?",
+     0.385
+    ],
+    [
+     "feel",
+     "Does the electronics bay fan not run, or the board/drivers get very hot?",
+     0.087
+    ]
+   ],
+   "firsts": [
+    "controller_board",
+    "power_supply",
+    "power_supply"
+   ],
+   "nem_first": "dc_power_wiring"
+  },
+  {
+   "id": "H43",
+   "truth": "slicer_settings",
+   "ok": [
+    "slicer_settings"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "extruder_motor",
+    "slicer_settings"
+   ],
+   "incands": true,
+   "asked": [
+    "clicking",
+    "rotdist_wrong",
+    "z_offset_wrong"
+   ],
+   "questions": [
+    [
+     "listen",
+     "Does the extruder click, knock or jump back?",
+     0.385
+    ],
+    [
+     "test",
+     "Does an extrusion test (mark, extrude 100 mm) feed clearly more or less than commanded, every time the same?",
+     0.239
+    ],
+    [
+     "look",
+     "After homing, is the nozzle clearly too high or too low at the start of every print (same every time)?",
+     0.148
+    ]
+   ],
+   "firsts": [
+    "firmware_config_macros",
+    "firmware_config_macros",
+    "firmware_config_macros"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "H44",
+   "truth": "filament_material",
+   "ok": [
+    "filament_material",
+    "heatbreak_ptfe",
+    "hotend_fan"
+   ],
+   "cands": [
+    "hotend_fan",
+    "filament_material",
+    "heatbreak_ptfe"
+   ],
+   "incands": true,
+   "asked": [
+    "hotend_fan_stop",
+    "spool_snag",
+    "swollen_end"
+   ],
+   "questions": [
+    [
+     "look",
+     "Is the hotend (heatsink) fan not spinning, or spinning slowly, while the hotend is hot?",
+     0.314
+    ],
+    [
+     "look",
+     "Is the spool tangled, hard to pull, or does the filament path snag?",
+     0.325
+    ],
+    [
+     "look",
+     "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+     0.217
+    ]
+   ],
+   "firsts": [
+    "filament_material",
+    "filament_material",
+    "filament_material"
+   ],
+   "nem_first": "hotend_fan"
+  },
+  {
+   "id": "H46",
+   "truth": "dc_power_wiring",
+   "ok": [
+    "dc_power_wiring",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "controller_board",
+    "dc_power_wiring"
+   ],
+   "incands": true,
+   "asked": [
+    "unable_connect",
+    "tug_resets",
+    "temp_moves_head"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does Klipper say 'mcu: Unable to connect' at start?",
+     0.58
+    ],
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.443
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.292
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "dc_power_wiring",
+    "dc_power_wiring"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "H47",
+   "truth": "xy_pulleys_idlers",
+   "ok": [
+    "xy_belts",
+    "xy_pulleys_idlers"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "xy_belts",
+    "xy_pulleys_idlers"
+   ],
+   "incands": true,
+   "asked": [
+    "layer_shift",
+    "pulley_marks",
+    "belt_slack"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.346
+    ],
+    [
+     "test",
+     "Mark the A/B pulleys and motor shafts with a pen. After a print, have the marks moved apart?",
+     0.613
+    ],
+    [
+     "measure",
+     "Is a belt loose or clearly lower in pitch than the other when plucked?",
+     0.205
+    ]
+   ],
+   "firsts": [
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "H51",
+   "truth": "heatbreak_ptfe",
+   "ok": [
+    "heatbreak_ptfe",
+    "hotend_fan"
+   ],
+   "cands": [
+    "hotend_fan",
+    "umbilical_wiring",
+    "slicer_settings"
+   ],
+   "incands": false,
+   "asked": [
+    "stops_midprint",
+    "swollen_end",
+    "temp_moves_head"
+   ],
+   "questions": [
+    [
+     "look",
+     "Does extrusion start fine and then stop after some minutes, while the head keeps moving?",
+     0.328
+    ],
+    [
+     "look",
+     "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+     0.143
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.235
+    ]
+   ],
+   "firsts": [
+    "hotend_fan",
+    "hotend_fan",
+    "hotend_fan"
+   ],
+   "nem_first": "hotend_fan"
+  },
+  {
+   "id": "H52",
+   "truth": "xy_belts",
+   "ok": [
+    "xy_belts",
+    "xy_pulleys_idlers"
+   ],
+   "cands": [
+    "xy_pulleys_idlers",
+    "xy_belts",
+    "xy_motors_drivers"
+   ],
+   "incands": true,
+   "asked": [
+    "xy_grind",
+    "ringing",
+    "xy_clunk"
+   ],
+   "questions": [
+    [
+     "listen",
+     "Is there a grinding or scraping noise when the head moves?",
+     0.265
+    ],
+    [
+     "look",
+     "Are there ripples/ghosting after corners?",
+     0.122
+    ],
+    [
+     "listen",
+     "Is there a loud click, thump or bang from the motion system?",
+     0.134
+    ]
+   ],
+   "firsts": [
+    "xy_belts",
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers"
+   ],
+   "nem_first": "xy_pulleys_idlers"
+  },
+  {
+   "id": "H53",
+   "truth": "xy_pulleys_idlers",
+   "ok": [
+    "firmware_config_macros",
+    "xy_pulleys_idlers"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "xy_motors_drivers",
+    "xy_pulleys_idlers"
+   ],
+   "incands": true,
+   "asked": [
+    "layer_shift",
+    "xy_grind",
+    "xy_clunk"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.42
+    ],
+    [
+     "listen",
+     "Is there a grinding or scraping noise when the head moves?",
+     0.202
+    ],
+    [
+     "listen",
+     "Is there a loud click, thump or bang from the motion system?",
+     0.158
+    ]
+   ],
+   "firsts": [
+    "firmware_config_macros",
+    "firmware_config_macros",
+    "firmware_config_macros"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "H54",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler"
+   ],
+   "cands": [
+    "xy_pulleys_idlers",
+    "xy_belts",
+    "y_linear_rails"
+   ],
+   "incands": false,
+   "asked": [
+    "rough_y",
+    "pulley_marks",
+    "shift_same_height"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With motors off, does the gantry feel rough, tight or notchy in Y?",
+     0.294
+    ],
+    [
+     "test",
+     "Mark the A/B pulleys and motor shafts with a pen. After a print, have the marks moved apart?",
+     0.276
+    ],
+    [
+     "look",
+     "With the same model, does the shift happen at about the same height every time?",
+     0.132
+    ]
+   ],
+   "firsts": [
+    "xy_pulleys_idlers",
+    "xy_belts",
+    "xy_pulleys_idlers"
+   ],
+   "nem_first": "xy_pulleys_idlers"
+  },
+  {
+   "id": "H57",
+   "truth": "slicer_settings",
+   "ok": [
+    "part_cooling_fan",
+    "slicer_settings"
+   ],
+   "cands": [
+    "part_cooling_fan",
+    "umbilical_wiring",
+    "firmware_config_macros"
+   ],
+   "incands": false,
+   "asked": [
+    "temp_moves_head",
+    "overhang_droop",
+    "fan_stutter"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.33
+    ],
+    [
+     "look",
+     "Do overhangs and bridges droop or curl (poor cooling)?",
+     0.201
+    ],
+    [
+     "look",
+     "Does a toolhead fan stutter or stop and start?",
+     0.123
+    ]
+   ],
+   "firsts": [
+    "part_cooling_fan",
+    "part_cooling_fan",
+    "part_cooling_fan"
+   ],
+   "nem_first": "part_cooling_fan"
+  },
+  {
+   "id": "H59",
+   "truth": "slicer_settings",
+   "ok": [
+    "slicer_settings",
+    "xy_motors_drivers"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "x_linear_rail",
+    "y_linear_rails"
+   ],
+   "incands": false,
+   "asked": [
+    "rough_x",
+    "rough_y",
+    "xy_squeak"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With motors off, does the head feel rough, tight or notchy in X?",
+     0.476
+    ],
+    [
+     "feel",
+     "With motors off, does the gantry feel rough, tight or notchy in Y?",
+     0.437
+    ],
+    [
+     "listen",
+     "Is there squeaking when the head moves?",
+     0.211
+    ]
+   ],
+   "firsts": [
+    "xy_motors_drivers",
+    "xy_motors_drivers",
+    "xy_motors_drivers"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "H62",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "firmware_config_macros",
+    "part_cooling_fan"
+   ],
+   "cands": [
+    "hotend_heater",
+    "slicer_settings",
+    "umbilical_wiring"
+   ],
+   "incands": false,
+   "asked": [
+    "temp_moves_head",
+    "under_extrusion",
+    "stringing"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.27
+    ],
+    [
+     "look",
+     "Is there less plastic than normal: thin walls, gaps between lines, weak parts?",
+     0.117
+    ],
+    [
+     "look",
+     "Are there many strings, oozing or a rough, bubbly surface?",
+     0.092
+    ]
+   ],
+   "firsts": [
+    "hotend_heater",
+    "hotend_heater",
+    "hotend_heater"
+   ],
+   "nem_first": "hotend_heater"
+  },
+  {
+   "id": "H63",
+   "truth": "umbilical_wiring",
+   "ok": [
+    "hotend_thermistor",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "hotend_heater",
+    "hotend_thermistor",
+    "umbilical_wiring"
+   ],
+   "incands": true,
+   "asked": [
+    "temp_moves_head",
+    "temp_off_room",
+    "toolhead_all_dead"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.284
+    ],
+    [
+     "screen",
+     "When the printer is cold, does a reading show far from room temperature (or -14, 0, 400 C)?",
+     0.109
+    ],
+    [
+     "look",
+     "Do all toolhead functions (both fans, heater, LEDs) fail together?",
+     0.084
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "hotend_heater"
+  },
+  {
+   "id": "H64",
+   "truth": "host_computer",
+   "ok": [
+    "host_computer"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "hotend_heater",
+    "hotend_thermistor"
+   ],
+   "incands": false,
+   "asked": [
+    "drop_part_fan",
+    "under_extrusion"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the hotend temperature drop when the part cooling fan turns on?",
+     0.133
+    ],
+    [
+     "look",
+     "Is there less plastic than normal: thin walls, gaps between lines, weak parts?",
+     0.072
+    ]
+   ],
+   "firsts": [
+    "firmware_config_macros",
+    "firmware_config_macros"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "H65",
+   "truth": "umbilical_wiring",
+   "ok": [
+    "extruder_motor",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "extruder_motor",
+    "umbilical_wiring",
+    "firmware_config_macros"
+   ],
+   "incands": true,
+   "asked": [
+    "fan_stutter",
+    "temp_moves_head",
+    "part_fan_stop"
+   ],
+   "questions": [
+    [
+     "look",
+     "Does a toolhead fan stutter or stop and start?",
+     0.222
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.25
+    ],
+    [
+     "look",
+     "From layer 4 on, does the part cooling blower NOT spin?",
+     0.087
+    ]
+   ],
+   "firsts": [
+    "extruder_motor",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "extruder_motor"
+  },
+  {
+   "id": "H71",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler"
+   ],
+   "cands": [
+    "extruder_motor",
+    "extruder_gears_guidler",
+    "umbilical_wiring"
+   ],
+   "incands": true,
+   "asked": [
+    "grinding_fil",
+    "motor_hot",
+    "temp_moves_head"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do the extruder gears turn but the filament does not move (chewed, ground filament)?",
+     0.398
+    ],
+    [
+     "feel",
+     "Does the extruder motor get too hot to touch?",
+     0.102
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.11
+    ]
+   ],
+   "firsts": [
+    "extruder_gears_guidler",
+    "extruder_gears_guidler",
+    "extruder_gears_guidler"
+   ],
+   "nem_first": "extruder_motor"
+  },
+  {
+   "id": "R16",
+   "truth": "x_linear_rail",
+   "ok": [
+    "x_linear_rail",
+    "y_linear_rails"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "xy_belts",
+    "toolhead"
+   ],
+   "incands": false,
+   "asked": [
+    "temp_moves_head",
+    "layer_shift",
+    "knock_direction"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.413
+    ],
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.227
+    ],
+    [
+     "listen",
+     "Is there a knock or clunk every time the toolhead changes direction?",
+     0.105
+    ]
+   ],
+   "firsts": [
+    "xy_belts",
+    "xy_belts",
+    "xy_belts"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "R17",
+   "truth": "hotend_heater",
+   "ok": [
+    "hotend_heater",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "dc_power_wiring",
+    "hotend_heater"
+   ],
+   "incands": true,
+   "asked": [
+    "tug_resets",
+    "temp_moves_head",
+    "lost_comm"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.476
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.352
+    ],
+    [
+     "screen",
+     "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+     0.289
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring",
+    "hotend_heater"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "R19",
+   "truth": "slicer_settings",
+   "ok": [
+    "firmware_config_macros",
+    "slicer_settings",
+    "xy_motors_drivers"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "xy_belts",
+    "xy_pulleys_idlers"
+   ],
+   "incands": false,
+   "asked": [
+    "pulley_marks",
+    "ringing",
+    "board_hot"
+   ],
+   "questions": [
+    [
+     "test",
+     "Mark the A/B pulleys and motor shafts with a pen. After a print, have the marks moved apart?",
+     0.458
+    ],
+    [
+     "look",
+     "Are there ripples/ghosting after corners?",
+     0.214
+    ],
+    [
+     "feel",
+     "Does the electronics bay fan not run, or the board/drivers get very hot?",
+     0.23
+    ]
+   ],
+   "firsts": [
+    "xy_motors_drivers",
+    "xy_motors_drivers",
+    "xy_motors_drivers"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "R20",
+   "truth": "xy_motors_drivers",
+   "ok": [
+    "firmware_config_macros",
+    "xy_motors_drivers"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "xy_pulleys_idlers",
+    "xy_belts"
+   ],
+   "incands": false,
+   "asked": [
+    "layer_shift",
+    "fl_high"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.509
+    ],
+    [
+     "look",
+     "Is the first layer too high / not sticking everywhere?",
+     0.079
+    ]
+   ],
+   "firsts": [
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "R21",
+   "truth": "umbilical_wiring",
+   "ok": [
+    "toolhead",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "x_linear_rail",
+    "xy_belts"
+   ],
+   "incands": false,
+   "asked": [
+    "rough_x",
+    "board_hot",
+    "shift_x"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With motors off, does the head feel rough, tight or notchy in X?",
+     0.476
+    ],
+    [
+     "feel",
+     "Does the electronics bay fan not run, or the board/drivers get very hot?",
+     0.256
+    ],
+    [
+     "look",
+     "Does the shift go only along X (left-right)?",
+     0.231
+    ]
+   ],
+   "firsts": [
+    "xy_motors_drivers",
+    "xy_motors_drivers",
+    "xy_motors_drivers"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "R25",
+   "truth": "z_rails",
+   "ok": [
+    "z_endstop",
+    "z_motor_leadscrew",
+    "z_rails"
+   ],
+   "cands": [
+    "z_motor_leadscrew",
+    "z_endstop",
+    "z_rails"
+   ],
+   "incands": true,
+   "asked": [
+    "z_bind",
+    "z_crash",
+    "fl_varies"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With the motor off, does the bed feel tight or uneven when moved by hand in Z?",
+     0.283
+    ],
+    [
+     "look",
+     "When Z homes, does the bed crash or not stop?",
+     0.105
+    ],
+    [
+     "look",
+     "Does the first layer height change from print to print?",
+     0.071
+    ]
+   ],
+   "firsts": [
+    "z_rails",
+    "z_rails",
+    "z_rails"
+   ],
+   "nem_first": "z_motor_leadscrew"
+  },
+  {
+   "id": "R27",
+   "truth": "power_supply",
+   "ok": [
+    "controller_board",
+    "extruder_motor",
+    "power_supply"
+   ],
+   "cands": [
+    "controller_board",
+    "dc_power_wiring",
+    "power_supply"
+   ],
+   "incands": true,
+   "asked": [
+    "tug_resets",
+    "web_dead",
+    "unable_connect"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.476
+    ],
+    [
+     "screen",
+     "Does the web interface (Mainsail/Fluidd) stop loading or freeze?",
+     0.184
+    ],
+    [
+     "screen",
+     "Does Klipper say 'mcu: Unable to connect' at start?",
+     0.153
+    ]
+   ],
+   "firsts": [
+    "controller_board",
+    "controller_board",
+    "controller_board"
+   ],
+   "nem_first": "controller_board"
+  },
+  {
+   "id": "R30",
+   "truth": "host_computer",
+   "ok": [
+    "firmware_config_macros",
+    "host_computer",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "host_computer",
+    "firmware_config_macros"
+   ],
+   "incands": true,
+   "asked": [
+    "web_dead",
+    "temp_moves_head",
+    "lost_comm"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the web interface (Mainsail/Fluidd) stop loading or freeze?",
+     0.323
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.261
+    ],
+    [
+     "screen",
+     "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+     0.052
+    ]
+   ],
+   "firsts": [
+    "host_computer",
+    "host_computer",
+    "host_computer"
+   ],
+   "nem_first": "umbilical_wiring"
+  }
+ ],
+ "A: Nemotron top 3 (first answer flipped)": [
+  {
+   "id": "H05",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler",
+    "extruder_motor"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "extruder_motor",
+    "extruder_gears_guidler"
+   ],
+   "incands": true,
+   "asked": [
+    "grinding_fil",
+    "temp_moves_head",
+    "fan_stutter"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do the extruder gears turn but the filament does not move (chewed, ground filament)?",
+     0.327
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.311
+    ],
+    [
+     "look",
+     "Does a toolhead fan stutter or stop and start?",
+     0.165
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "extruder_motor",
+    "extruder_motor"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "H07",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "firmware_config_macros",
+    "xy_belts",
+    "xy_motors_drivers"
+   ],
+   "cands": [
+    "y_linear_rails",
+    "xy_pulleys_idlers",
+    "xy_motors_drivers"
+   ],
+   "incands": false,
+   "asked": [
+    "shift_y",
+    "rough_y",
+    "shift_same_height"
+   ],
+   "questions": [
+    [
+     "look",
+     "Does the shift go only along Y (front-back)?",
+     0.316
+    ],
+    [
+     "feel",
+     "With motors off, does the gantry feel rough, tight or notchy in Y?",
+     0.149
+    ],
+    [
+     "look",
+     "With the same model, does the shift happen at about the same height every time?",
+     0.17
+    ]
+   ],
+   "firsts": [
+    "y_linear_rails",
+    "y_linear_rails",
+    "y_linear_rails"
+   ],
+   "nem_first": "y_linear_rails"
+  },
+  {
+   "id": "H11",
+   "truth": "hotend_fan",
+   "ok": [
+    "hotend_fan",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "hotend_thermistor",
+    "hotend_heater"
+   ],
+   "incands": false,
+   "asked": [
+    "temp_moves_head",
+    "temp_off_room",
+    "heater_open"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.33
+    ],
+    [
+     "screen",
+     "When the printer is cold, does a reading show far from room temperature (or -14, 0, 400 C)?",
+     0.069
+    ],
+    [
+     "measure",
+     "Measured with a multimeter (power off), is a heater's resistance open (OL)?",
+     0.055
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "H12",
+   "truth": "bed_thermal_fuse",
+   "ok": [
+    "bed_thermal_fuse"
+   ],
+   "cands": [
+    "bed_heater",
+    "bed_thermal_fuse",
+    "bed_thermistor"
+   ],
+   "incands": true,
+   "asked": [
+    "bed_temp_jumps",
+    "adc_error",
+    "fuse_open"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the bed temperature reading jump or show nonsense?",
+     0.312
+    ],
+    [
+     "screen",
+     "Does Klipper stop with 'ADC out of range'?",
+     0.188
+    ],
+    [
+     "measure",
+     "Measured across the bed's thermal fuse (power off), is it open (OL)?",
+     0.419
+    ]
+   ],
+   "firsts": [
+    "bed_thermistor",
+    "bed_thermistor",
+    "bed_thermal_fuse"
+   ],
+   "nem_first": "bed_heater"
+  },
+  {
+   "id": "H14",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler",
+    "extruder_motor"
+   ],
+   "cands": [
+    "extruder_motor",
+    "extruder_gears_guidler",
+    "hotend_fan"
+   ],
+   "incands": true,
+   "asked": [
+    "grinding_fil",
+    "swollen_end",
+    "hotend_fan_stop"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do the extruder gears turn but the filament does not move (chewed, ground filament)?",
+     0.385
+    ],
+    [
+     "look",
+     "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+     0.341
+    ],
+    [
+     "look",
+     "Is the hotend (heatsink) fan not spinning, or spinning slowly, while the hotend is hot?",
+     0.177
+    ]
+   ],
+   "firsts": [
+    "extruder_motor",
+    "extruder_motor",
+    "extruder_motor"
+   ],
+   "nem_first": "extruder_motor"
+  },
+  {
+   "id": "H15",
+   "truth": "xy_belts",
+   "ok": [
+    "xy_belts",
+    "xy_pulleys_idlers"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "umbilical_wiring",
+    "xy_pulleys_idlers"
+   ],
+   "incands": false,
+   "asked": [
+    "temp_moves_head",
+    "slower_fixes",
+    "fan_stutter"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.335
+    ],
+    [
+     "test",
+     "If you lower the speed and acceleration, do the shifts or skips stop?",
+     0.176
+    ],
+    [
+     "look",
+     "Does a toolhead fan stutter or stop and start?",
+     0.077
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "H16",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "extruder_motor",
+    "firmware_config_macros"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "xy_pulleys_idlers",
+    "xy_belts"
+   ],
+   "incands": false,
+   "asked": [
+    "xy_clunk",
+    "ringing",
+    "slower_fixes"
+   ],
+   "questions": [
+    [
+     "listen",
+     "Is there a loud click, thump or bang from the motion system?",
+     0.276
+    ],
+    [
+     "look",
+     "Are there ripples/ghosting after corners?",
+     0.149
+    ],
+    [
+     "test",
+     "If you lower the speed and acceleration, do the shifts or skips stop?",
+     0.085
+    ]
+   ],
+   "firsts": [
+    "xy_motors_drivers",
+    "xy_motors_drivers",
+    "xy_motors_drivers"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "H17",
+   "truth": "host_computer",
+   "ok": [
+    "host_computer"
+   ],
+   "cands": [
+    "controller_board",
+    "host_computer",
+    "dc_power_wiring"
+   ],
+   "incands": true,
+   "asked": [
+    "web_dead",
+    "tug_resets",
+    "board_hot"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the web interface (Mainsail/Fluidd) stop loading or freeze?",
+     0.377
+    ],
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.43
+    ],
+    [
+     "feel",
+     "Does the electronics bay fan not run, or the board/drivers get very hot?",
+     0.119
+    ]
+   ],
+   "firsts": [
+    "controller_board",
+    "controller_board",
+    "controller_board"
+   ],
+   "nem_first": "controller_board"
+  },
+  {
+   "id": "H19",
+   "truth": "z_rails",
+   "ok": [
+    "z_motor_leadscrew",
+    "z_rails"
+   ],
+   "cands": [
+    "z_endstop",
+    "z_motor_leadscrew",
+    "firmware_config_macros"
+   ],
+   "incands": false,
+   "asked": [
+    "z_crash"
+   ],
+   "questions": [
+    [
+     "look",
+     "When Z homes, does the bed crash or not stop?",
+     0.21
+    ]
+   ],
+   "firsts": [
+    "z_endstop"
+   ],
+   "nem_first": "z_endstop"
+  },
+  {
+   "id": "H20",
+   "truth": "hotend_heater",
+   "ok": [
+    "hotend_heater",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "hotend_heater",
+    "dc_power_wiring"
+   ],
+   "incands": true,
+   "asked": [
+    "temp_moves_head",
+    "tug_resets",
+    "heater_open"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.389
+    ],
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.119
+    ],
+    [
+     "measure",
+     "Measured with a multimeter (power off), is a heater's resistance open (OL)?",
+     0.073
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "H22",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "controller_board",
+    "firmware_config_macros"
+   ],
+   "cands": [
+    "z_motor_leadscrew",
+    "firmware_config_macros",
+    "controller_board"
+   ],
+   "incands": true,
+   "asked": [
+    "lost_comm",
+    "board_hot"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+     0.182
+    ],
+    [
+     "feel",
+     "Does the electronics bay fan not run, or the board/drivers get very hot?",
+     0.136
+    ]
+   ],
+   "firsts": [
+    "controller_board",
+    "controller_board"
+   ],
+   "nem_first": "z_motor_leadscrew"
+  },
+  {
+   "id": "H23",
+   "truth": "x_linear_rail",
+   "ok": [
+    "x_linear_rail"
+   ],
+   "cands": [
+    "toolhead",
+    "x_linear_rail",
+    "y_linear_rails"
+   ],
+   "incands": true,
+   "asked": [
+    "ringing",
+    "shift_same_height",
+    "xy_squeak"
+   ],
+   "questions": [
+    [
+     "look",
+     "Are there ripples/ghosting after corners?",
+     0.521
+    ],
+    [
+     "look",
+     "With the same model, does the shift happen at about the same height every time?",
+     0.144
+    ],
+    [
+     "listen",
+     "Is there squeaking when the head moves?",
+     0.241
+    ]
+   ],
+   "firsts": [
+    "toolhead",
+    "toolhead",
+    "x_linear_rail"
+   ],
+   "nem_first": "toolhead"
+  },
+  {
+   "id": "H24",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "firmware_config_macros",
+    "z_motor_leadscrew",
+    "z_rails"
+   ],
+   "cands": [
+    "z_endstop",
+    "z_motor_leadscrew",
+    "z_rails"
+   ],
+   "incands": false,
+   "asked": [
+    "z_bind",
+    "z_banding",
+    "z_crash"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With the motor off, does the bed feel tight or uneven when moved by hand in Z?",
+     0.368
+    ],
+    [
+     "look",
+     "Are there regular wavy lines / bands in Z on the walls?",
+     0.133
+    ],
+    [
+     "look",
+     "When Z homes, does the bed crash or not stop?",
+     0.127
+    ]
+   ],
+   "firsts": [
+    "z_rails",
+    "z_rails",
+    "z_rails"
+   ],
+   "nem_first": "z_endstop"
+  },
+  {
+   "id": "H25",
+   "truth": "heatbreak_ptfe",
+   "ok": [
+    "heatbreak_ptfe",
+    "hotend_fan"
+   ],
+   "cands": [
+    "hotend_fan",
+    "heatbreak_ptfe",
+    "slicer_settings"
+   ],
+   "incands": true,
+   "asked": [
+    "swollen_end",
+    "leak_top"
+   ],
+   "questions": [
+    [
+     "look",
+     "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+     0.222
+    ],
+    [
+     "look",
+     "Does plastic leak around the top of the nozzle / heater block?",
+     0.086
+    ]
+   ],
+   "firsts": [
+    "hotend_fan",
+    "hotend_fan"
+   ],
+   "nem_first": "hotend_fan"
+  },
+  {
+   "id": "H28",
+   "truth": "nozzle",
+   "ok": [
+    "nozzle",
+    "slicer_settings"
+   ],
+   "cands": [
+    "slicer_settings",
+    "nozzle",
+    "heatbreak_ptfe"
+   ],
+   "incands": true,
+   "asked": [
+    "hard_push",
+    "stops_midprint",
+    "click_slow"
+   ],
+   "questions": [
+    [
+     "test",
+     "With the extruder idler opened and the hotend hot, is it hard to push filament through by hand?",
+     0.368
+    ],
+    [
+     "look",
+     "Does extrusion start fine and then stop after some minutes, while the head keeps moving?",
+     0.17
+    ],
+    [
+     "test",
+     "At printing temperature, does it still click or fail when you extrude slowly (about 2 mm/s)?",
+     0.188
+    ]
+   ],
+   "firsts": [
+    "slicer_settings",
+    "slicer_settings",
+    "nozzle"
+   ],
+   "nem_first": "slicer_settings"
+  },
+  {
+   "id": "H29",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "firmware_config_macros",
+    "hotend_thermistor"
+   ],
+   "cands": [
+    "hotend_thermistor",
+    "firmware_config_macros",
+    "umbilical_wiring"
+   ],
+   "incands": true,
+   "asked": [
+    "lost_comm",
+    "temp_moves_head",
+    "drop_part_fan"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+     0.261
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.277
+    ],
+    [
+     "screen",
+     "Does the hotend temperature drop when the part cooling fan turns on?",
+     0.149
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "hotend_thermistor"
+  },
+  {
+   "id": "H32",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "bed_heater",
+    "firmware_config_macros"
+   ],
+   "cands": [
+    "bed_heater",
+    "bed_plate_carrier",
+    "bed_thermistor"
+   ],
+   "incands": false,
+   "asked": [
+    "bed_temp_jumps",
+    "adc_error",
+    "fl_one_side"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the bed temperature reading jump or show nonsense?",
+     0.312
+    ],
+    [
+     "screen",
+     "Does Klipper stop with 'ADC out of range'?",
+     0.188
+    ],
+    [
+     "look",
+     "Is the first layer good on one side and bad on the other?",
+     0.167
+    ]
+   ],
+   "firsts": [
+    "bed_thermistor",
+    "bed_thermistor",
+    "bed_thermistor"
+   ],
+   "nem_first": "bed_heater"
+  },
+  {
+   "id": "H36",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler"
+   ],
+   "cands": [
+    "slicer_settings",
+    "extruder_gears_guidler",
+    "filament_material"
+   ],
+   "incands": true,
+   "asked": [
+    "spool_snag",
+    "stops_midprint",
+    "clicking"
+   ],
+   "questions": [
+    [
+     "look",
+     "Is the spool tangled, hard to pull, or does the filament path snag?",
+     0.25
+    ],
+    [
+     "look",
+     "Does extrusion start fine and then stop after some minutes, while the head keeps moving?",
+     0.253
+    ],
+    [
+     "listen",
+     "Does the extruder click, knock or jump back?",
+     0.099
+    ]
+   ],
+   "firsts": [
+    "filament_material",
+    "filament_material",
+    "filament_material"
+   ],
+   "nem_first": "slicer_settings"
+  },
+  {
+   "id": "H37",
+   "truth": "filament_material",
+   "ok": [
+    "filament_material"
+   ],
+   "cands": [
+    "heatbreak_ptfe",
+    "nozzle",
+    "filament_material"
+   ],
+   "incands": true,
+   "asked": [
+    "no_extrusion",
+    "stops_midprint",
+    "hard_push"
+   ],
+   "questions": [
+    [
+     "look",
+     "Does no plastic come out at all?",
+     0.201
+    ],
+    [
+     "look",
+     "Does extrusion start fine and then stop after some minutes, while the head keeps moving?",
+     0.205
+    ],
+    [
+     "test",
+     "With the extruder idler opened and the hotend hot, is it hard to push filament through by hand?",
+     0.16
+    ]
+   ],
+   "firsts": [
+    "nozzle",
+    "nozzle",
+    "nozzle"
+   ],
+   "nem_first": "heatbreak_ptfe"
+  },
+  {
+   "id": "H42",
+   "truth": "power_supply",
+   "ok": [
+    "dc_power_wiring",
+    "power_supply"
+   ],
+   "cands": [
+    "dc_power_wiring",
+    "controller_board",
+    "power_supply"
+   ],
+   "incands": true,
+   "asked": [
+    "tug_resets",
+    "all_power_off",
+    "bed_not_heat"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.521
+    ],
+    [
+     "look",
+     "Does everything go off at once (lights, fans, Raspberry Pi)?",
+     0.087
+    ],
+    [
+     "screen",
+     "Does the bed heat slowly, not reach its target, or stop heating ('heater_bed not heating at expected rate')?",
+     0.085
+    ]
+   ],
+   "firsts": [
+    "dc_power_wiring",
+    "dc_power_wiring",
+    "dc_power_wiring"
+   ],
+   "nem_first": "dc_power_wiring"
+  },
+  {
+   "id": "H43",
+   "truth": "slicer_settings",
+   "ok": [
+    "slicer_settings"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "extruder_motor",
+    "slicer_settings"
+   ],
+   "incands": true,
+   "asked": [
+    "clicking",
+    "motor_hot",
+    "rotdist_wrong"
+   ],
+   "questions": [
+    [
+     "listen",
+     "Does the extruder click, knock or jump back?",
+     0.385
+    ],
+    [
+     "feel",
+     "Does the extruder motor get too hot to touch?",
+     0.143
+    ],
+    [
+     "test",
+     "Does an extrusion test (mark, extrude 100 mm) feed clearly more or less than commanded, every time the same?",
+     0.179
+    ]
+   ],
+   "firsts": [
+    "extruder_motor",
+    "extruder_motor",
+    "extruder_motor"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "H44",
+   "truth": "filament_material",
+   "ok": [
+    "filament_material",
+    "heatbreak_ptfe",
+    "hotend_fan"
+   ],
+   "cands": [
+    "hotend_fan",
+    "filament_material",
+    "heatbreak_ptfe"
+   ],
+   "incands": true,
+   "asked": [
+    "hotend_fan_stop",
+    "spool_snag",
+    "swollen_end"
+   ],
+   "questions": [
+    [
+     "look",
+     "Is the hotend (heatsink) fan not spinning, or spinning slowly, while the hotend is hot?",
+     0.314
+    ],
+    [
+     "look",
+     "Is the spool tangled, hard to pull, or does the filament path snag?",
+     0.119
+    ],
+    [
+     "look",
+     "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+     0.356
+    ]
+   ],
+   "firsts": [
+    "hotend_fan",
+    "hotend_fan",
+    "filament_material"
+   ],
+   "nem_first": "hotend_fan"
+  },
+  {
+   "id": "H46",
+   "truth": "dc_power_wiring",
+   "ok": [
+    "dc_power_wiring",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "controller_board",
+    "dc_power_wiring"
+   ],
+   "incands": true,
+   "asked": [
+    "unable_connect",
+    "lost_comm",
+    "tug_resets"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does Klipper say 'mcu: Unable to connect' at start?",
+     0.58
+    ],
+    [
+     "screen",
+     "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+     0.178
+    ],
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.447
+    ]
+   ],
+   "firsts": [
+    "controller_board",
+    "controller_board",
+    "dc_power_wiring"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "H47",
+   "truth": "xy_pulleys_idlers",
+   "ok": [
+    "xy_belts",
+    "xy_pulleys_idlers"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "xy_belts",
+    "xy_pulleys_idlers"
+   ],
+   "incands": true,
+   "asked": [
+    "layer_shift",
+    "belt_slack",
+    "pulley_marks"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.346
+    ],
+    [
+     "measure",
+     "Is a belt loose or clearly lower in pitch than the other when plucked?",
+     0.38
+    ],
+    [
+     "test",
+     "Mark the A/B pulleys and motor shafts with a pen. After a print, have the marks moved apart?",
+     0.155
+    ]
+   ],
+   "firsts": [
+    "firmware_config_macros",
+    "firmware_config_macros",
+    "xy_pulleys_idlers"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "H51",
+   "truth": "heatbreak_ptfe",
+   "ok": [
+    "heatbreak_ptfe",
+    "hotend_fan"
+   ],
+   "cands": [
+    "hotend_fan",
+    "umbilical_wiring",
+    "slicer_settings"
+   ],
+   "incands": false,
+   "asked": [
+    "stops_midprint",
+    "temp_moves_head",
+    "fan_noise"
+   ],
+   "questions": [
+    [
+     "look",
+     "Does extrusion start fine and then stop after some minutes, while the head keeps moving?",
+     0.328
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.4
+    ],
+    [
+     "listen",
+     "Is there a rattling or buzzing fan noise?",
+     0.17
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "hotend_fan",
+    "slicer_settings"
+   ],
+   "nem_first": "hotend_fan"
+  },
+  {
+   "id": "H52",
+   "truth": "xy_belts",
+   "ok": [
+    "xy_belts",
+    "xy_pulleys_idlers"
+   ],
+   "cands": [
+    "xy_pulleys_idlers",
+    "xy_belts",
+    "xy_motors_drivers"
+   ],
+   "incands": true,
+   "asked": [
+    "xy_grind",
+    "layer_shift"
+   ],
+   "questions": [
+    [
+     "listen",
+     "Is there a grinding or scraping noise when the head moves?",
+     0.265
+    ],
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.13
+    ]
+   ],
+   "firsts": [
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers"
+   ],
+   "nem_first": "xy_pulleys_idlers"
+  },
+  {
+   "id": "H53",
+   "truth": "xy_pulleys_idlers",
+   "ok": [
+    "firmware_config_macros",
+    "xy_pulleys_idlers"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "xy_motors_drivers",
+    "xy_pulleys_idlers"
+   ],
+   "incands": true,
+   "asked": [
+    "layer_shift",
+    "pulley_marks",
+    "xy_clunk"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.42
+    ],
+    [
+     "test",
+     "Mark the A/B pulleys and motor shafts with a pen. After a print, have the marks moved apart?",
+     0.465
+    ],
+    [
+     "listen",
+     "Is there a loud click, thump or bang from the motion system?",
+     0.171
+    ]
+   ],
+   "firsts": [
+    "xy_motors_drivers",
+    "xy_motors_drivers",
+    "xy_motors_drivers"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "H54",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler"
+   ],
+   "cands": [
+    "xy_pulleys_idlers",
+    "xy_belts",
+    "y_linear_rails"
+   ],
+   "incands": false,
+   "asked": [
+    "rough_y",
+    "xy_grind",
+    "shift_same_height"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With motors off, does the gantry feel rough, tight or notchy in Y?",
+     0.294
+    ],
+    [
+     "listen",
+     "Is there a grinding or scraping noise when the head moves?",
+     0.263
+    ],
+    [
+     "look",
+     "With the same model, does the shift happen at about the same height every time?",
+     0.185
+    ]
+   ],
+   "firsts": [
+    "y_linear_rails",
+    "y_linear_rails",
+    "y_linear_rails"
+   ],
+   "nem_first": "xy_pulleys_idlers"
+  },
+  {
+   "id": "H57",
+   "truth": "slicer_settings",
+   "ok": [
+    "part_cooling_fan",
+    "slicer_settings"
+   ],
+   "cands": [
+    "part_cooling_fan",
+    "umbilical_wiring",
+    "firmware_config_macros"
+   ],
+   "incands": false,
+   "asked": [
+    "temp_moves_head",
+    "overhang_droop",
+    "pid_osc"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.33
+    ],
+    [
+     "look",
+     "Do overhangs and bridges droop or curl (poor cooling)?",
+     0.148
+    ],
+    [
+     "screen",
+     "Does the hotend temperature swing slowly up and down around the target?",
+     0.083
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "part_cooling_fan"
+  },
+  {
+   "id": "H59",
+   "truth": "slicer_settings",
+   "ok": [
+    "slicer_settings",
+    "xy_motors_drivers"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "x_linear_rail",
+    "y_linear_rails"
+   ],
+   "incands": false,
+   "asked": [
+    "rough_x",
+    "shift_x",
+    "rough_y"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With motors off, does the head feel rough, tight or notchy in X?",
+     0.476
+    ],
+    [
+     "look",
+     "Does the shift go only along X (left-right)?",
+     0.176
+    ],
+    [
+     "feel",
+     "With motors off, does the gantry feel rough, tight or notchy in Y?",
+     0.222
+    ]
+   ],
+   "firsts": [
+    "x_linear_rail",
+    "x_linear_rail",
+    "x_linear_rail"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "H62",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "firmware_config_macros",
+    "part_cooling_fan"
+   ],
+   "cands": [
+    "hotend_heater",
+    "slicer_settings",
+    "umbilical_wiring"
+   ],
+   "incands": false,
+   "asked": [
+    "temp_moves_head",
+    "fan_stutter",
+    "clicking"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.27
+    ],
+    [
+     "look",
+     "Does a toolhead fan stutter or stop and start?",
+     0.167
+    ],
+    [
+     "listen",
+     "Does the extruder click, knock or jump back?",
+     0.09
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "hotend_heater"
+  },
+  {
+   "id": "H63",
+   "truth": "umbilical_wiring",
+   "ok": [
+    "hotend_thermistor",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "hotend_heater",
+    "hotend_thermistor",
+    "umbilical_wiring"
+   ],
+   "incands": true,
+   "asked": [
+    "temp_moves_head",
+    "temp_off_room",
+    "hot_spikes"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.284
+    ],
+    [
+     "screen",
+     "When the printer is cold, does a reading show far from room temperature (or -14, 0, 400 C)?",
+     0.188
+    ],
+    [
+     "screen",
+     "Does the hotend reading jump suddenly (spikes or drops) and then come back?",
+     0.137
+    ]
+   ],
+   "firsts": [
+    "hotend_heater",
+    "hotend_heater",
+    "hotend_heater"
+   ],
+   "nem_first": "hotend_heater"
+  },
+  {
+   "id": "H64",
+   "truth": "host_computer",
+   "ok": [
+    "host_computer"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "hotend_heater",
+    "hotend_thermistor"
+   ],
+   "incands": false,
+   "asked": [
+    "drop_part_fan"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the hotend temperature drop when the part cooling fan turns on?",
+     0.133
+    ]
+   ],
+   "firsts": [
+    "firmware_config_macros"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "H65",
+   "truth": "umbilical_wiring",
+   "ok": [
+    "extruder_motor",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "extruder_motor",
+    "umbilical_wiring",
+    "firmware_config_macros"
+   ],
+   "incands": true,
+   "asked": [
+    "fan_stutter",
+    "temp_moves_head"
+   ],
+   "questions": [
+    [
+     "look",
+     "Does a toolhead fan stutter or stop and start?",
+     0.222
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.228
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "extruder_motor"
+  },
+  {
+   "id": "H71",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler"
+   ],
+   "cands": [
+    "extruder_motor",
+    "extruder_gears_guidler",
+    "umbilical_wiring"
+   ],
+   "incands": true,
+   "asked": [
+    "grinding_fil",
+    "temp_moves_head",
+    "fan_stutter"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do the extruder gears turn but the filament does not move (chewed, ground filament)?",
+     0.398
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.285
+    ],
+    [
+     "look",
+     "Does a toolhead fan stutter or stop and start?",
+     0.135
+    ]
+   ],
+   "firsts": [
+    "extruder_motor",
+    "extruder_motor",
+    "extruder_motor"
+   ],
+   "nem_first": "extruder_motor"
+  },
+  {
+   "id": "R16",
+   "truth": "x_linear_rail",
+   "ok": [
+    "x_linear_rail",
+    "y_linear_rails"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "xy_belts",
+    "toolhead"
+   ],
+   "incands": false,
+   "asked": [
+    "temp_moves_head",
+    "layer_shift",
+    "hot_spikes"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.413
+    ],
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.074
+    ],
+    [
+     "screen",
+     "Does the hotend reading jump suddenly (spikes or drops) and then come back?",
+     0.179
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "R17",
+   "truth": "hotend_heater",
+   "ok": [
+    "hotend_heater",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "dc_power_wiring",
+    "hotend_heater"
+   ],
+   "incands": true,
+   "asked": [
+    "tug_resets",
+    "temp_moves_head",
+    "lost_comm"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.476
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.233
+    ],
+    [
+     "screen",
+     "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+     0.143
+    ]
+   ],
+   "firsts": [
+    "dc_power_wiring",
+    "dc_power_wiring",
+    "dc_power_wiring"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "R19",
+   "truth": "slicer_settings",
+   "ok": [
+    "firmware_config_macros",
+    "slicer_settings",
+    "xy_motors_drivers"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "xy_belts",
+    "xy_pulleys_idlers"
+   ],
+   "incands": false,
+   "asked": [
+    "pulley_marks",
+    "xy_clunk",
+    "board_hot"
+   ],
+   "questions": [
+    [
+     "test",
+     "Mark the A/B pulleys and motor shafts with a pen. After a print, have the marks moved apart?",
+     0.458
+    ],
+    [
+     "listen",
+     "Is there a loud click, thump or bang from the motion system?",
+     0.197
+    ],
+    [
+     "feel",
+     "Does the electronics bay fan not run, or the board/drivers get very hot?",
+     0.147
+    ]
+   ],
+   "firsts": [
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "R20",
+   "truth": "xy_motors_drivers",
+   "ok": [
+    "firmware_config_macros",
+    "xy_motors_drivers"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "xy_pulleys_idlers",
+    "xy_belts"
+   ],
+   "incands": false,
+   "asked": [
+    "layer_shift",
+    "fl_high",
+    "fl_squish"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.509
+    ],
+    [
+     "look",
+     "Is the first layer too high / not sticking everywhere?",
+     0.122
+    ],
+    [
+     "look",
+     "Is the first layer squished everywhere (nozzle too close)?",
+     0.067
+    ]
+   ],
+   "firsts": [
+    "firmware_config_macros",
+    "firmware_config_macros",
+    "firmware_config_macros"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "R21",
+   "truth": "umbilical_wiring",
+   "ok": [
+    "toolhead",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "x_linear_rail",
+    "xy_belts"
+   ],
+   "incands": false,
+   "asked": [
+    "rough_x",
+    "shift_x",
+    "xy_squeak"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With motors off, does the head feel rough, tight or notchy in X?",
+     0.476
+    ],
+    [
+     "look",
+     "Does the shift go only along X (left-right)?",
+     0.176
+    ],
+    [
+     "listen",
+     "Is there squeaking when the head moves?",
+     0.188
+    ]
+   ],
+   "firsts": [
+    "x_linear_rail",
+    "x_linear_rail",
+    "x_linear_rail"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "R25",
+   "truth": "z_rails",
+   "ok": [
+    "z_endstop",
+    "z_motor_leadscrew",
+    "z_rails"
+   ],
+   "cands": [
+    "z_motor_leadscrew",
+    "z_endstop",
+    "z_rails"
+   ],
+   "incands": true,
+   "asked": [
+    "z_bind",
+    "z_crash",
+    "z_banding"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With the motor off, does the bed feel tight or uneven when moved by hand in Z?",
+     0.283
+    ],
+    [
+     "look",
+     "When Z homes, does the bed crash or not stop?",
+     0.145
+    ],
+    [
+     "look",
+     "Are there regular wavy lines / bands in Z on the walls?",
+     0.084
+    ]
+   ],
+   "firsts": [
+    "z_motor_leadscrew",
+    "z_motor_leadscrew",
+    "z_motor_leadscrew"
+   ],
+   "nem_first": "z_motor_leadscrew"
+  },
+  {
+   "id": "R27",
+   "truth": "power_supply",
+   "ok": [
+    "controller_board",
+    "extruder_motor",
+    "power_supply"
+   ],
+   "cands": [
+    "controller_board",
+    "dc_power_wiring",
+    "power_supply"
+   ],
+   "incands": true,
+   "asked": [
+    "tug_resets",
+    "unable_connect",
+    "web_dead"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.476
+    ],
+    [
+     "screen",
+     "Does Klipper say 'mcu: Unable to connect' at start?",
+     0.117
+    ],
+    [
+     "screen",
+     "Does the web interface (Mainsail/Fluidd) stop loading or freeze?",
+     0.066
+    ]
+   ],
+   "firsts": [
+    "dc_power_wiring",
+    "dc_power_wiring",
+    "dc_power_wiring"
+   ],
+   "nem_first": "controller_board"
+  },
+  {
+   "id": "R30",
+   "truth": "host_computer",
+   "ok": [
+    "firmware_config_macros",
+    "host_computer",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "host_computer",
+    "firmware_config_macros"
+   ],
+   "incands": true,
+   "asked": [
+    "web_dead",
+    "temp_moves_head",
+    "lost_comm"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the web interface (Mainsail/Fluidd) stop loading or freeze?",
+     0.323
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.365
+    ],
+    [
+     "screen",
+     "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+     0.154
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring",
+    "firmware_config_macros"
+   ],
+   "nem_first": "umbilical_wiring"
+  }
+ ],
+ "B: Nemotron top 3 + M5 top 3": [
+  {
+   "id": "H05",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler",
+    "extruder_motor"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "extruder_motor",
+    "extruder_gears_guidler",
+    "nozzle",
+    "slicer_settings"
+   ],
+   "incands": true,
+   "asked": [
+    "grinding_fil",
+    "temp_moves_head",
+    "fan_stutter"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do the extruder gears turn but the filament does not move (chewed, ground filament)?",
+     0.293
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.235
+    ],
+    [
+     "look",
+     "Does a toolhead fan stutter or stop and start?",
+     0.079
+    ]
+   ],
+   "firsts": [
+    "extruder_gears_guidler",
+    "extruder_gears_guidler",
+    "extruder_gears_guidler"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "H07",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "firmware_config_macros",
+    "xy_belts",
+    "xy_motors_drivers"
+   ],
+   "cands": [
+    "y_linear_rails",
+    "xy_pulleys_idlers",
+    "xy_motors_drivers",
+    "x_linear_rail",
+    "xy_belts",
+    "toolhead"
+   ],
+   "incands": false,
+   "asked": [
+    "rough_y",
+    "shift_y",
+    "ringing"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With motors off, does the gantry feel rough, tight or notchy in Y?",
+     0.422
+    ],
+    [
+     "look",
+     "Does the shift go only along Y (front-back)?",
+     0.237
+    ],
+    [
+     "look",
+     "Are there ripples/ghosting after corners?",
+     0.239
+    ]
+   ],
+   "firsts": [
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers"
+   ],
+   "nem_first": "y_linear_rails"
+  },
+  {
+   "id": "H11",
+   "truth": "hotend_fan",
+   "ok": [
+    "hotend_fan",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "hotend_thermistor",
+    "hotend_heater",
+    "power_supply",
+    "host_computer"
+   ],
+   "incands": false,
+   "asked": [
+    "temp_moves_head",
+    "temp_off_room",
+    "web_dead"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.334
+    ],
+    [
+     "screen",
+     "When the printer is cold, does a reading show far from room temperature (or -14, 0, 400 C)?",
+     0.184
+    ],
+    [
+     "screen",
+     "Does the web interface (Mainsail/Fluidd) stop loading or freeze?",
+     0.185
+    ]
+   ],
+   "firsts": [
+    "hotend_thermistor",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "H12",
+   "truth": "bed_thermal_fuse",
+   "ok": [
+    "bed_thermal_fuse"
+   ],
+   "cands": [
+    "bed_heater",
+    "bed_thermal_fuse",
+    "bed_thermistor"
+   ],
+   "incands": true,
+   "asked": [
+    "bed_temp_jumps",
+    "fuse_open",
+    "fl_high"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the bed temperature reading jump or show nonsense?",
+     0.312
+    ],
+    [
+     "measure",
+     "Measured across the bed's thermal fuse (power off), is it open (OL)?",
+     0.622
+    ],
+    [
+     "look",
+     "Is the first layer too high / not sticking everywhere?",
+     0.06
+    ]
+   ],
+   "firsts": [
+    "bed_heater",
+    "bed_thermal_fuse",
+    "bed_thermal_fuse"
+   ],
+   "nem_first": "bed_heater"
+  },
+  {
+   "id": "H14",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler",
+    "extruder_motor"
+   ],
+   "cands": [
+    "extruder_motor",
+    "extruder_gears_guidler",
+    "hotend_fan",
+    "heatbreak_ptfe"
+   ],
+   "incands": true,
+   "asked": [
+    "grinding_fil",
+    "swollen_end"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do the extruder gears turn but the filament does not move (chewed, ground filament)?",
+     0.37
+    ],
+    [
+     "look",
+     "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+     0.147
+    ]
+   ],
+   "firsts": [
+    "extruder_gears_guidler",
+    "extruder_gears_guidler"
+   ],
+   "nem_first": "extruder_motor"
+  },
+  {
+   "id": "H15",
+   "truth": "xy_belts",
+   "ok": [
+    "xy_belts",
+    "xy_pulleys_idlers"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "umbilical_wiring",
+    "xy_pulleys_idlers",
+    "x_linear_rail"
+   ],
+   "incands": false,
+   "asked": [
+    "temp_moves_head",
+    "xy_squeak",
+    "fan_stutter"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.322
+    ],
+    [
+     "listen",
+     "Is there squeaking when the head moves?",
+     0.122
+    ],
+    [
+     "look",
+     "Does a toolhead fan stutter or stop and start?",
+     0.115
+    ]
+   ],
+   "firsts": [
+    "xy_motors_drivers",
+    "xy_motors_drivers",
+    "xy_motors_drivers"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "H16",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "extruder_motor",
+    "firmware_config_macros"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "xy_pulleys_idlers",
+    "xy_belts",
+    "x_linear_rail",
+    "y_linear_rails"
+   ],
+   "incands": false,
+   "asked": [
+    "xy_clunk",
+    "xy_squeak",
+    "ringing"
+   ],
+   "questions": [
+    [
+     "listen",
+     "Is there a loud click, thump or bang from the motion system?",
+     0.23
+    ],
+    [
+     "listen",
+     "Is there squeaking when the head moves?",
+     0.166
+    ],
+    [
+     "look",
+     "Are there ripples/ghosting after corners?",
+     0.159
+    ]
+   ],
+   "firsts": [
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "H17",
+   "truth": "host_computer",
+   "ok": [
+    "host_computer"
+   ],
+   "cands": [
+    "controller_board",
+    "host_computer",
+    "dc_power_wiring",
+    "power_supply"
+   ],
+   "incands": true,
+   "asked": [
+    "web_dead",
+    "tug_resets",
+    "board_hot"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the web interface (Mainsail/Fluidd) stop loading or freeze?",
+     0.346
+    ],
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.146
+    ],
+    [
+     "feel",
+     "Does the electronics bay fan not run, or the board/drivers get very hot?",
+     0.098
+    ]
+   ],
+   "firsts": [
+    "host_computer",
+    "host_computer",
+    "host_computer"
+   ],
+   "nem_first": "controller_board"
+  },
+  {
+   "id": "H19",
+   "truth": "z_rails",
+   "ok": [
+    "z_motor_leadscrew",
+    "z_rails"
+   ],
+   "cands": [
+    "z_endstop",
+    "z_motor_leadscrew",
+    "firmware_config_macros",
+    "z_rails"
+   ],
+   "incands": true,
+   "asked": [
+    "z_crash",
+    "z_bind",
+    "fl_varies"
+   ],
+   "questions": [
+    [
+     "look",
+     "When Z homes, does the bed crash or not stop?",
+     0.227
+    ],
+    [
+     "feel",
+     "With the motor off, does the bed feel tight or uneven when moved by hand in Z?",
+     0.245
+    ],
+    [
+     "look",
+     "Does the first layer height change from print to print?",
+     0.145
+    ]
+   ],
+   "firsts": [
+    "z_endstop",
+    "z_rails",
+    "z_rails"
+   ],
+   "nem_first": "z_endstop"
+  },
+  {
+   "id": "H20",
+   "truth": "hotend_heater",
+   "ok": [
+    "hotend_heater",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "hotend_heater",
+    "dc_power_wiring",
+    "bed_thermal_fuse",
+    "bed_heater",
+    "power_supply"
+   ],
+   "incands": true,
+   "asked": [
+    "temp_moves_head",
+    "lost_comm",
+    "all_power_off"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.388
+    ],
+    [
+     "screen",
+     "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+     0.328
+    ],
+    [
+     "look",
+     "Does everything go off at once (lights, fans, Raspberry Pi)?",
+     0.194
+    ]
+   ],
+   "firsts": [
+    "hotend_heater",
+    "hotend_heater",
+    "hotend_heater"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "H22",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "controller_board",
+    "firmware_config_macros"
+   ],
+   "cands": [
+    "z_motor_leadscrew",
+    "firmware_config_macros",
+    "controller_board",
+    "xy_motors_drivers"
+   ],
+   "incands": true,
+   "asked": [
+    "lost_comm",
+    "unable_connect"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+     0.172
+    ],
+    [
+     "screen",
+     "Does Klipper say 'mcu: Unable to connect' at start?",
+     0.219
+    ]
+   ],
+   "firsts": [
+    "z_motor_leadscrew",
+    "z_motor_leadscrew"
+   ],
+   "nem_first": "z_motor_leadscrew"
+  },
+  {
+   "id": "H23",
+   "truth": "x_linear_rail",
+   "ok": [
+    "x_linear_rail"
+   ],
+   "cands": [
+    "toolhead",
+    "x_linear_rail",
+    "y_linear_rails",
+    "bed_plate_carrier"
+   ],
+   "incands": true,
+   "asked": [
+    "ringing",
+    "shift_same_height",
+    "knock_direction"
+   ],
+   "questions": [
+    [
+     "look",
+     "Are there ripples/ghosting after corners?",
+     0.524
+    ],
+    [
+     "look",
+     "With the same model, does the shift happen at about the same height every time?",
+     0.274
+    ],
+    [
+     "listen",
+     "Is there a knock or clunk every time the toolhead changes direction?",
+     0.058
+    ]
+   ],
+   "firsts": [
+    "x_linear_rail",
+    "x_linear_rail",
+    "x_linear_rail"
+   ],
+   "nem_first": "toolhead"
+  },
+  {
+   "id": "H24",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "firmware_config_macros",
+    "z_motor_leadscrew",
+    "z_rails"
+   ],
+   "cands": [
+    "z_endstop",
+    "z_motor_leadscrew",
+    "z_rails",
+    "firmware_config_macros"
+   ],
+   "incands": true,
+   "asked": [
+    "z_bind",
+    "fl_varies",
+    "z_crash"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With the motor off, does the bed feel tight or uneven when moved by hand in Z?",
+     0.35
+    ],
+    [
+     "look",
+     "Does the first layer height change from print to print?",
+     0.13
+    ],
+    [
+     "look",
+     "When Z homes, does the bed crash or not stop?",
+     0.136
+    ]
+   ],
+   "firsts": [
+    "z_endstop",
+    "z_endstop",
+    "z_motor_leadscrew"
+   ],
+   "nem_first": "z_endstop"
+  },
+  {
+   "id": "H25",
+   "truth": "heatbreak_ptfe",
+   "ok": [
+    "heatbreak_ptfe",
+    "hotend_fan"
+   ],
+   "cands": [
+    "hotend_fan",
+    "heatbreak_ptfe",
+    "slicer_settings",
+    "nozzle"
+   ],
+   "incands": true,
+   "asked": [
+    "swollen_end",
+    "curl_extrude",
+    "click_slow"
+   ],
+   "questions": [
+    [
+     "look",
+     "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+     0.268
+    ],
+    [
+     "look",
+     "When you extrude in the air, does the filament curl to one side out of the nozzle?",
+     0.196
+    ],
+    [
+     "test",
+     "At printing temperature, does it still click or fail when you extrude slowly (about 2 mm/s)?",
+     0.211
+    ]
+   ],
+   "firsts": [
+    "hotend_fan",
+    "hotend_fan",
+    "heatbreak_ptfe"
+   ],
+   "nem_first": "hotend_fan"
+  },
+  {
+   "id": "H28",
+   "truth": "nozzle",
+   "ok": [
+    "nozzle",
+    "slicer_settings"
+   ],
+   "cands": [
+    "slicer_settings",
+    "nozzle",
+    "heatbreak_ptfe",
+    "extruder_gears_guidler"
+   ],
+   "incands": true,
+   "asked": [
+    "hard_push",
+    "curl_extrude",
+    "stops_midprint"
+   ],
+   "questions": [
+    [
+     "test",
+     "With the extruder idler opened and the hotend hot, is it hard to push filament through by hand?",
+     0.371
+    ],
+    [
+     "look",
+     "When you extrude in the air, does the filament curl to one side out of the nozzle?",
+     0.302
+    ],
+    [
+     "look",
+     "Does extrusion start fine and then stop after some minutes, while the head keeps moving?",
+     0.303
+    ]
+   ],
+   "firsts": [
+    "nozzle",
+    "heatbreak_ptfe",
+    "nozzle"
+   ],
+   "nem_first": "slicer_settings"
+  },
+  {
+   "id": "H29",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "firmware_config_macros",
+    "hotend_thermistor"
+   ],
+   "cands": [
+    "hotend_thermistor",
+    "firmware_config_macros",
+    "umbilical_wiring",
+    "hotend_heater"
+   ],
+   "incands": true,
+   "asked": [
+    "lost_comm",
+    "drop_part_fan",
+    "temp_moves_head"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+     0.247
+    ],
+    [
+     "screen",
+     "Does the hotend temperature drop when the part cooling fan turns on?",
+     0.214
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.195
+    ]
+   ],
+   "firsts": [
+    "hotend_thermistor",
+    "hotend_thermistor",
+    "hotend_thermistor"
+   ],
+   "nem_first": "hotend_thermistor"
+  },
+  {
+   "id": "H32",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "bed_heater",
+    "firmware_config_macros"
+   ],
+   "cands": [
+    "bed_heater",
+    "bed_plate_carrier",
+    "bed_thermistor",
+    "bed_thermal_fuse"
+   ],
+   "incands": false,
+   "asked": [
+    "bed_temp_jumps",
+    "bed_cold_stuck",
+    "fl_one_side"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the bed temperature reading jump or show nonsense?",
+     0.295
+    ],
+    [
+     "screen",
+     "Does the bed reading stay at room temperature even though the heater is on full?",
+     0.278
+    ],
+    [
+     "look",
+     "Is the first layer good on one side and bad on the other?",
+     0.246
+    ]
+   ],
+   "firsts": [
+    "bed_heater",
+    "bed_heater",
+    "bed_heater"
+   ],
+   "nem_first": "bed_heater"
+  },
+  {
+   "id": "H36",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler"
+   ],
+   "cands": [
+    "slicer_settings",
+    "extruder_gears_guidler",
+    "filament_material",
+    "mains_power_input",
+    "power_supply",
+    "hotend_heater"
+   ],
+   "incands": true,
+   "asked": [
+    "psu_led_off",
+    "spool_snag",
+    "under_extrusion"
+   ],
+   "questions": [
+    [
+     "look",
+     "Is the green LED on the power supply off?",
+     0.366
+    ],
+    [
+     "look",
+     "Is the spool tangled, hard to pull, or does the filament path snag?",
+     0.229
+    ],
+    [
+     "look",
+     "Is there less plastic than normal: thin walls, gaps between lines, weak parts?",
+     0.103
+    ]
+   ],
+   "firsts": [
+    "slicer_settings",
+    "slicer_settings",
+    "slicer_settings"
+   ],
+   "nem_first": "slicer_settings"
+  },
+  {
+   "id": "H37",
+   "truth": "filament_material",
+   "ok": [
+    "filament_material"
+   ],
+   "cands": [
+    "heatbreak_ptfe",
+    "nozzle",
+    "filament_material"
+   ],
+   "incands": true,
+   "asked": [
+    "no_extrusion",
+    "swollen_end",
+    "clicking"
+   ],
+   "questions": [
+    [
+     "look",
+     "Does no plastic come out at all?",
+     0.201
+    ],
+    [
+     "look",
+     "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+     0.189
+    ],
+    [
+     "listen",
+     "Does the extruder click, knock or jump back?",
+     0.221
+    ]
+   ],
+   "firsts": [
+    "heatbreak_ptfe",
+    "heatbreak_ptfe",
+    "filament_material"
+   ],
+   "nem_first": "heatbreak_ptfe"
+  },
+  {
+   "id": "H42",
+   "truth": "power_supply",
+   "ok": [
+    "dc_power_wiring",
+    "power_supply"
+   ],
+   "cands": [
+    "dc_power_wiring",
+    "controller_board",
+    "power_supply",
+    "hotend_fan"
+   ],
+   "incands": true,
+   "asked": [
+    "tug_resets",
+    "all_power_off",
+    "swollen_end"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.524
+    ],
+    [
+     "look",
+     "Does everything go off at once (lights, fans, Raspberry Pi)?",
+     0.363
+    ],
+    [
+     "look",
+     "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+     0.097
+    ]
+   ],
+   "firsts": [
+    "controller_board",
+    "power_supply",
+    "power_supply"
+   ],
+   "nem_first": "dc_power_wiring"
+  },
+  {
+   "id": "H43",
+   "truth": "slicer_settings",
+   "ok": [
+    "slicer_settings"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "extruder_motor",
+    "slicer_settings",
+    "umbilical_wiring",
+    "extruder_gears_guidler"
+   ],
+   "incands": true,
+   "asked": [
+    "clicking",
+    "rotdist_wrong",
+    "grinding_fil"
+   ],
+   "questions": [
+    [
+     "listen",
+     "Does the extruder click, knock or jump back?",
+     0.324
+    ],
+    [
+     "test",
+     "Does an extrusion test (mark, extrude 100 mm) feed clearly more or less than commanded, every time the same?",
+     0.276
+    ],
+    [
+     "look",
+     "Do the extruder gears turn but the filament does not move (chewed, ground filament)?",
+     0.228
+    ]
+   ],
+   "firsts": [
+    "firmware_config_macros",
+    "firmware_config_macros",
+    "firmware_config_macros"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "H44",
+   "truth": "filament_material",
+   "ok": [
+    "filament_material",
+    "heatbreak_ptfe",
+    "hotend_fan"
+   ],
+   "cands": [
+    "hotend_fan",
+    "filament_material",
+    "heatbreak_ptfe",
+    "extruder_gears_guidler"
+   ],
+   "incands": true,
+   "asked": [
+    "swollen_end",
+    "spool_snag",
+    "clicking"
+   ],
+   "questions": [
+    [
+     "look",
+     "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+     0.32
+    ],
+    [
+     "look",
+     "Is the spool tangled, hard to pull, or does the filament path snag?",
+     0.325
+    ],
+    [
+     "listen",
+     "Does the extruder click, knock or jump back?",
+     0.177
+    ]
+   ],
+   "firsts": [
+    "filament_material",
+    "filament_material",
+    "filament_material"
+   ],
+   "nem_first": "hotend_fan"
+  },
+  {
+   "id": "H46",
+   "truth": "dc_power_wiring",
+   "ok": [
+    "dc_power_wiring",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "controller_board",
+    "dc_power_wiring",
+    "host_computer",
+    "power_supply"
+   ],
+   "incands": true,
+   "asked": [
+    "unable_connect",
+    "tug_resets",
+    "temp_moves_head"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does Klipper say 'mcu: Unable to connect' at start?",
+     0.532
+    ],
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.393
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.28
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "dc_power_wiring",
+    "dc_power_wiring"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "H47",
+   "truth": "xy_pulleys_idlers",
+   "ok": [
+    "xy_belts",
+    "xy_pulleys_idlers"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "xy_belts",
+    "xy_pulleys_idlers",
+    "toolhead"
+   ],
+   "incands": true,
+   "asked": [
+    "layer_shift",
+    "pulley_marks",
+    "belt_slack"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.347
+    ],
+    [
+     "test",
+     "Mark the A/B pulleys and motor shafts with a pen. After a print, have the marks moved apart?",
+     0.613
+    ],
+    [
+     "measure",
+     "Is a belt loose or clearly lower in pitch than the other when plucked?",
+     0.205
+    ]
+   ],
+   "firsts": [
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "H51",
+   "truth": "heatbreak_ptfe",
+   "ok": [
+    "heatbreak_ptfe",
+    "hotend_fan"
+   ],
+   "cands": [
+    "hotend_fan",
+    "umbilical_wiring",
+    "slicer_settings",
+    "hotend_heater",
+    "xy_motors_drivers"
+   ],
+   "incands": false,
+   "asked": [
+    "stops_midprint",
+    "swollen_end",
+    "temp_moves_head"
+   ],
+   "questions": [
+    [
+     "look",
+     "Does extrusion start fine and then stop after some minutes, while the head keeps moving?",
+     0.331
+    ],
+    [
+     "look",
+     "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+     0.184
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.222
+    ]
+   ],
+   "firsts": [
+    "hotend_fan",
+    "hotend_fan",
+    "hotend_fan"
+   ],
+   "nem_first": "hotend_fan"
+  },
+  {
+   "id": "H52",
+   "truth": "xy_belts",
+   "ok": [
+    "xy_belts",
+    "xy_pulleys_idlers"
+   ],
+   "cands": [
+    "xy_pulleys_idlers",
+    "xy_belts",
+    "xy_motors_drivers",
+    "z_rails",
+    "z_motor_leadscrew"
+   ],
+   "incands": true,
+   "asked": [
+    "xy_grind",
+    "z_noise",
+    "fl_varies"
+   ],
+   "questions": [
+    [
+     "listen",
+     "Is there a grinding or scraping noise when the head moves?",
+     0.28
+    ],
+    [
+     "listen",
+     "Is there a groaning, squeaking or clicking noise when the bed moves in Z?",
+     0.215
+    ],
+    [
+     "look",
+     "Does the first layer height change from print to print?",
+     0.148
+    ]
+   ],
+   "firsts": [
+    "xy_belts",
+    "xy_belts",
+    "xy_belts"
+   ],
+   "nem_first": "xy_pulleys_idlers"
+  },
+  {
+   "id": "H53",
+   "truth": "xy_pulleys_idlers",
+   "ok": [
+    "firmware_config_macros",
+    "xy_pulleys_idlers"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "xy_motors_drivers",
+    "xy_pulleys_idlers",
+    "x_linear_rail",
+    "y_linear_rails"
+   ],
+   "incands": true,
+   "asked": [
+    "layer_shift",
+    "xy_grind",
+    "xy_clunk"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.376
+    ],
+    [
+     "listen",
+     "Is there a grinding or scraping noise when the head moves?",
+     0.186
+    ],
+    [
+     "listen",
+     "Is there a loud click, thump or bang from the motion system?",
+     0.184
+    ]
+   ],
+   "firsts": [
+    "firmware_config_macros",
+    "firmware_config_macros",
+    "firmware_config_macros"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "H54",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler"
+   ],
+   "cands": [
+    "xy_pulleys_idlers",
+    "xy_belts",
+    "y_linear_rails",
+    "bed_plate_carrier",
+    "umbilical_wiring",
+    "extruder_gears_guidler"
+   ],
+   "incands": true,
+   "asked": [
+    "rough_y",
+    "pulley_marks",
+    "xy_grind"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With motors off, does the gantry feel rough, tight or notchy in Y?",
+     0.276
+    ],
+    [
+     "test",
+     "Mark the A/B pulleys and motor shafts with a pen. After a print, have the marks moved apart?",
+     0.289
+    ],
+    [
+     "listen",
+     "Is there a grinding or scraping noise when the head moves?",
+     0.203
+    ]
+   ],
+   "firsts": [
+    "xy_pulleys_idlers",
+    "xy_belts",
+    "xy_belts"
+   ],
+   "nem_first": "xy_pulleys_idlers"
+  },
+  {
+   "id": "H57",
+   "truth": "slicer_settings",
+   "ok": [
+    "part_cooling_fan",
+    "slicer_settings"
+   ],
+   "cands": [
+    "part_cooling_fan",
+    "umbilical_wiring",
+    "firmware_config_macros",
+    "mains_power_input",
+    "power_supply"
+   ],
+   "incands": false,
+   "asked": [
+    "overhang_droop",
+    "temp_moves_head",
+    "comes_back_on"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do overhangs and bridges droop or curl (poor cooling)?",
+     0.221
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.329
+    ],
+    [
+     "look",
+     "After it goes off, does it come back on by itself?",
+     0.202
+    ]
+   ],
+   "firsts": [
+    "part_cooling_fan",
+    "part_cooling_fan",
+    "part_cooling_fan"
+   ],
+   "nem_first": "part_cooling_fan"
+  },
+  {
+   "id": "H59",
+   "truth": "slicer_settings",
+   "ok": [
+    "slicer_settings",
+    "xy_motors_drivers"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "x_linear_rail",
+    "y_linear_rails",
+    "xy_pulleys_idlers",
+    "xy_belts"
+   ],
+   "incands": false,
+   "asked": [
+    "rough_x",
+    "rough_y",
+    "xy_squeak"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With motors off, does the head feel rough, tight or notchy in X?",
+     0.438
+    ],
+    [
+     "feel",
+     "With motors off, does the gantry feel rough, tight or notchy in Y?",
+     0.387
+    ],
+    [
+     "listen",
+     "Is there squeaking when the head moves?",
+     0.185
+    ]
+   ],
+   "firsts": [
+    "xy_motors_drivers",
+    "xy_motors_drivers",
+    "xy_motors_drivers"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "H62",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "firmware_config_macros",
+    "part_cooling_fan"
+   ],
+   "cands": [
+    "hotend_heater",
+    "slicer_settings",
+    "umbilical_wiring",
+    "part_cooling_fan",
+    "bed_heater"
+   ],
+   "incands": false,
+   "asked": [
+    "temp_moves_head",
+    "under_extrusion",
+    "bed_cold_stuck"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.243
+    ],
+    [
+     "look",
+     "Is there less plastic than normal: thin walls, gaps between lines, weak parts?",
+     0.141
+    ],
+    [
+     "screen",
+     "Does the bed reading stay at room temperature even though the heater is on full?",
+     0.145
+    ]
+   ],
+   "firsts": [
+    "hotend_heater",
+    "hotend_heater",
+    "hotend_heater"
+   ],
+   "nem_first": "hotend_heater"
+  },
+  {
+   "id": "H63",
+   "truth": "umbilical_wiring",
+   "ok": [
+    "hotend_thermistor",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "hotend_heater",
+    "hotend_thermistor",
+    "umbilical_wiring",
+    "part_cooling_fan",
+    "bed_thermal_fuse"
+   ],
+   "incands": true,
+   "asked": [
+    "bed_cold_stuck",
+    "temp_moves_head",
+    "temp_off_room"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the bed reading stay at room temperature even though the heater is on full?",
+     0.26
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.265
+    ],
+    [
+     "screen",
+     "When the printer is cold, does a reading show far from room temperature (or -14, 0, 400 C)?",
+     0.105
+    ]
+   ],
+   "firsts": [
+    "hotend_heater",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "hotend_heater"
+  },
+  {
+   "id": "H64",
+   "truth": "host_computer",
+   "ok": [
+    "host_computer"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "hotend_heater",
+    "hotend_thermistor",
+    "part_cooling_fan"
+   ],
+   "incands": false,
+   "asked": [
+    "drop_part_fan",
+    "under_extrusion"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the hotend temperature drop when the part cooling fan turns on?",
+     0.183
+    ],
+    [
+     "look",
+     "Is there less plastic than normal: thin walls, gaps between lines, weak parts?",
+     0.072
+    ]
+   ],
+   "firsts": [
+    "firmware_config_macros",
+    "firmware_config_macros"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "H65",
+   "truth": "umbilical_wiring",
+   "ok": [
+    "extruder_motor",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "extruder_motor",
+    "umbilical_wiring",
+    "firmware_config_macros",
+    "y_linear_rails"
+   ],
+   "incands": true,
+   "asked": [
+    "fan_stutter",
+    "under_extrusion",
+    "layer_shift"
+   ],
+   "questions": [
+    [
+     "look",
+     "Does a toolhead fan stutter or stop and start?",
+     0.214
+    ],
+    [
+     "look",
+     "Is there less plastic than normal: thin walls, gaps between lines, weak parts?",
+     0.199
+    ],
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.206
+    ]
+   ],
+   "firsts": [
+    "extruder_motor",
+    "extruder_motor",
+    "extruder_motor"
+   ],
+   "nem_first": "extruder_motor"
+  },
+  {
+   "id": "H71",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler"
+   ],
+   "cands": [
+    "extruder_motor",
+    "extruder_gears_guidler",
+    "umbilical_wiring",
+    "nozzle",
+    "slicer_settings",
+    "hotend_heater"
+   ],
+   "incands": true,
+   "asked": [
+    "grinding_fil",
+    "clicking",
+    "temp_moves_head"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do the extruder gears turn but the filament does not move (chewed, ground filament)?",
+     0.354
+    ],
+    [
+     "listen",
+     "Does the extruder click, knock or jump back?",
+     0.087
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.096
+    ]
+   ],
+   "firsts": [
+    "extruder_gears_guidler",
+    "extruder_gears_guidler",
+    "extruder_gears_guidler"
+   ],
+   "nem_first": "extruder_motor"
+  },
+  {
+   "id": "R16",
+   "truth": "x_linear_rail",
+   "ok": [
+    "x_linear_rail",
+    "y_linear_rails"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "xy_belts",
+    "toolhead",
+    "x_linear_rail",
+    "y_linear_rails"
+   ],
+   "incands": true,
+   "asked": [
+    "temp_moves_head",
+    "layer_shift",
+    "shift_same_height"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.415
+    ],
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.257
+    ],
+    [
+     "look",
+     "With the same model, does the shift happen at about the same height every time?",
+     0.315
+    ]
+   ],
+   "firsts": [
+    "xy_belts",
+    "xy_belts",
+    "x_linear_rail"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "R17",
+   "truth": "hotend_heater",
+   "ok": [
+    "hotend_heater",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "dc_power_wiring",
+    "hotend_heater",
+    "power_supply",
+    "mains_power_input",
+    "bed_thermal_fuse"
+   ],
+   "incands": true,
+   "asked": [
+    "tug_resets",
+    "temp_moves_head",
+    "bed_cold_stuck"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.421
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.393
+    ],
+    [
+     "screen",
+     "Does the bed reading stay at room temperature even though the heater is on full?",
+     0.343
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "R19",
+   "truth": "slicer_settings",
+   "ok": [
+    "firmware_config_macros",
+    "slicer_settings",
+    "xy_motors_drivers"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "xy_belts",
+    "xy_pulleys_idlers",
+    "x_linear_rail",
+    "y_linear_rails"
+   ],
+   "incands": false,
+   "asked": [
+    "pulley_marks",
+    "board_hot",
+    "rough_x"
+   ],
+   "questions": [
+    [
+     "test",
+     "Mark the A/B pulleys and motor shafts with a pen. After a print, have the marks moved apart?",
+     0.412
+    ],
+    [
+     "feel",
+     "Does the electronics bay fan not run, or the board/drivers get very hot?",
+     0.283
+    ],
+    [
+     "feel",
+     "With motors off, does the head feel rough, tight or notchy in X?",
+     0.28
+    ]
+   ],
+   "firsts": [
+    "xy_motors_drivers",
+    "xy_belts",
+    "xy_belts"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "R20",
+   "truth": "xy_motors_drivers",
+   "ok": [
+    "firmware_config_macros",
+    "xy_motors_drivers"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "xy_pulleys_idlers",
+    "xy_belts"
+   ],
+   "incands": false,
+   "asked": [
+    "layer_shift",
+    "fl_high"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.509
+    ],
+    [
+     "look",
+     "Is the first layer too high / not sticking everywhere?",
+     0.079
+    ]
+   ],
+   "firsts": [
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "R21",
+   "truth": "umbilical_wiring",
+   "ok": [
+    "toolhead",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "x_linear_rail",
+    "xy_belts",
+    "toolhead"
+   ],
+   "incands": false,
+   "asked": [
+    "rough_x",
+    "board_hot",
+    "layer_shift"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With motors off, does the head feel rough, tight or notchy in X?",
+     0.457
+    ],
+    [
+     "feel",
+     "Does the electronics bay fan not run, or the board/drivers get very hot?",
+     0.276
+    ],
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.226
+    ]
+   ],
+   "firsts": [
+    "xy_motors_drivers",
+    "xy_motors_drivers",
+    "xy_belts"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "R25",
+   "truth": "z_rails",
+   "ok": [
+    "z_endstop",
+    "z_motor_leadscrew",
+    "z_rails"
+   ],
+   "cands": [
+    "z_motor_leadscrew",
+    "z_endstop",
+    "z_rails",
+    "firmware_config_macros"
+   ],
+   "incands": true,
+   "asked": [
+    "z_bind",
+    "fl_varies"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With the motor off, does the bed feel tight or uneven when moved by hand in Z?",
+     0.281
+    ],
+    [
+     "look",
+     "Does the first layer height change from print to print?",
+     0.109
+    ]
+   ],
+   "firsts": [
+    "z_rails",
+    "z_rails"
+   ],
+   "nem_first": "z_motor_leadscrew"
+  },
+  {
+   "id": "R27",
+   "truth": "power_supply",
+   "ok": [
+    "controller_board",
+    "extruder_motor",
+    "power_supply"
+   ],
+   "cands": [
+    "controller_board",
+    "dc_power_wiring",
+    "power_supply",
+    "xy_motors_drivers",
+    "host_computer"
+   ],
+   "incands": true,
+   "asked": [
+    "tug_resets",
+    "web_dead",
+    "unable_connect"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.438
+    ],
+    [
+     "screen",
+     "Does the web interface (Mainsail/Fluidd) stop loading or freeze?",
+     0.236
+    ],
+    [
+     "screen",
+     "Does Klipper say 'mcu: Unable to connect' at start?",
+     0.183
+    ]
+   ],
+   "firsts": [
+    "controller_board",
+    "controller_board",
+    "controller_board"
+   ],
+   "nem_first": "controller_board"
+  },
+  {
+   "id": "R30",
+   "truth": "host_computer",
+   "ok": [
+    "firmware_config_macros",
+    "host_computer",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "host_computer",
+    "firmware_config_macros",
+    "controller_board",
+    "toolhead"
+   ],
+   "incands": true,
+   "asked": [
+    "web_dead",
+    "temp_moves_head",
+    "unable_connect"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the web interface (Mainsail/Fluidd) stop loading or freeze?",
+     0.299
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.251
+    ],
+    [
+     "screen",
+     "Does Klipper say 'mcu: Unable to connect' at start?",
+     0.095
+    ]
+   ],
+   "firsts": [
+    "host_computer",
+    "host_computer",
+    "host_computer"
+   ],
+   "nem_first": "umbilical_wiring"
+  }
+ ],
+ "B: Nemotron top 3 + M5 top 3 (first answer flipped)": [
+  {
+   "id": "H05",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler",
+    "extruder_motor"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "extruder_motor",
+    "extruder_gears_guidler",
+    "nozzle",
+    "slicer_settings"
+   ],
+   "incands": true,
+   "asked": [
+    "grinding_fil",
+    "temp_moves_head",
+    "fan_stutter"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do the extruder gears turn but the filament does not move (chewed, ground filament)?",
+     0.293
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.329
+    ],
+    [
+     "look",
+     "Does a toolhead fan stutter or stop and start?",
+     0.155
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "extruder_motor",
+    "extruder_motor"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "H07",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "firmware_config_macros",
+    "xy_belts",
+    "xy_motors_drivers"
+   ],
+   "cands": [
+    "y_linear_rails",
+    "xy_pulleys_idlers",
+    "xy_motors_drivers",
+    "x_linear_rail",
+    "xy_belts",
+    "toolhead"
+   ],
+   "incands": false,
+   "asked": [
+    "rough_y",
+    "xy_grind",
+    "shift_y"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With motors off, does the gantry feel rough, tight or notchy in Y?",
+     0.422
+    ],
+    [
+     "listen",
+     "Is there a grinding or scraping noise when the head moves?",
+     0.226
+    ],
+    [
+     "look",
+     "Does the shift go only along Y (front-back)?",
+     0.154
+    ]
+   ],
+   "firsts": [
+    "y_linear_rails",
+    "y_linear_rails",
+    "y_linear_rails"
+   ],
+   "nem_first": "y_linear_rails"
+  },
+  {
+   "id": "H11",
+   "truth": "hotend_fan",
+   "ok": [
+    "hotend_fan",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "hotend_thermistor",
+    "hotend_heater",
+    "power_supply",
+    "host_computer"
+   ],
+   "incands": false,
+   "asked": [
+    "temp_moves_head",
+    "temp_off_room",
+    "web_dead"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.334
+    ],
+    [
+     "screen",
+     "When the printer is cold, does a reading show far from room temperature (or -14, 0, 400 C)?",
+     0.067
+    ],
+    [
+     "screen",
+     "Does the web interface (Mainsail/Fluidd) stop loading or freeze?",
+     0.051
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "H12",
+   "truth": "bed_thermal_fuse",
+   "ok": [
+    "bed_thermal_fuse"
+   ],
+   "cands": [
+    "bed_heater",
+    "bed_thermal_fuse",
+    "bed_thermistor"
+   ],
+   "incands": true,
+   "asked": [
+    "bed_temp_jumps",
+    "adc_error",
+    "fuse_open"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the bed temperature reading jump or show nonsense?",
+     0.312
+    ],
+    [
+     "screen",
+     "Does Klipper stop with 'ADC out of range'?",
+     0.188
+    ],
+    [
+     "measure",
+     "Measured across the bed's thermal fuse (power off), is it open (OL)?",
+     0.419
+    ]
+   ],
+   "firsts": [
+    "bed_thermistor",
+    "bed_thermistor",
+    "bed_thermal_fuse"
+   ],
+   "nem_first": "bed_heater"
+  },
+  {
+   "id": "H14",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler",
+    "extruder_motor"
+   ],
+   "cands": [
+    "extruder_motor",
+    "extruder_gears_guidler",
+    "hotend_fan",
+    "heatbreak_ptfe"
+   ],
+   "incands": true,
+   "asked": [
+    "grinding_fil",
+    "swollen_end",
+    "hotend_fan_stop"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do the extruder gears turn but the filament does not move (chewed, ground filament)?",
+     0.37
+    ],
+    [
+     "look",
+     "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+     0.328
+    ],
+    [
+     "look",
+     "Is the hotend (heatsink) fan not spinning, or spinning slowly, while the hotend is hot?",
+     0.166
+    ]
+   ],
+   "firsts": [
+    "extruder_motor",
+    "extruder_motor",
+    "extruder_motor"
+   ],
+   "nem_first": "extruder_motor"
+  },
+  {
+   "id": "H15",
+   "truth": "xy_belts",
+   "ok": [
+    "xy_belts",
+    "xy_pulleys_idlers"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "umbilical_wiring",
+    "xy_pulleys_idlers",
+    "x_linear_rail"
+   ],
+   "incands": false,
+   "asked": [
+    "temp_moves_head",
+    "slower_fixes",
+    "fan_stutter"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.322
+    ],
+    [
+     "test",
+     "If you lower the speed and acceleration, do the shifts or skips stop?",
+     0.181
+    ],
+    [
+     "look",
+     "Does a toolhead fan stutter or stop and start?",
+     0.085
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "H16",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "extruder_motor",
+    "firmware_config_macros"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "xy_pulleys_idlers",
+    "xy_belts",
+    "x_linear_rail",
+    "y_linear_rails"
+   ],
+   "incands": false,
+   "asked": [
+    "xy_clunk",
+    "xy_squeak",
+    "ringing"
+   ],
+   "questions": [
+    [
+     "listen",
+     "Is there a loud click, thump or bang from the motion system?",
+     0.23
+    ],
+    [
+     "listen",
+     "Is there squeaking when the head moves?",
+     0.167
+    ],
+    [
+     "look",
+     "Are there ripples/ghosting after corners?",
+     0.138
+    ]
+   ],
+   "firsts": [
+    "xy_motors_drivers",
+    "xy_motors_drivers",
+    "xy_motors_drivers"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "H17",
+   "truth": "host_computer",
+   "ok": [
+    "host_computer"
+   ],
+   "cands": [
+    "controller_board",
+    "host_computer",
+    "dc_power_wiring",
+    "power_supply"
+   ],
+   "incands": true,
+   "asked": [
+    "web_dead",
+    "tug_resets",
+    "board_hot"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the web interface (Mainsail/Fluidd) stop loading or freeze?",
+     0.346
+    ],
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.411
+    ],
+    [
+     "feel",
+     "Does the electronics bay fan not run, or the board/drivers get very hot?",
+     0.137
+    ]
+   ],
+   "firsts": [
+    "controller_board",
+    "controller_board",
+    "controller_board"
+   ],
+   "nem_first": "controller_board"
+  },
+  {
+   "id": "H19",
+   "truth": "z_rails",
+   "ok": [
+    "z_motor_leadscrew",
+    "z_rails"
+   ],
+   "cands": [
+    "z_endstop",
+    "z_motor_leadscrew",
+    "firmware_config_macros",
+    "z_rails"
+   ],
+   "incands": true,
+   "asked": [
+    "z_crash",
+    "z_bind",
+    "fl_varies"
+   ],
+   "questions": [
+    [
+     "look",
+     "When Z homes, does the bed crash or not stop?",
+     0.227
+    ],
+    [
+     "feel",
+     "With the motor off, does the bed feel tight or uneven when moved by hand in Z?",
+     0.068
+    ],
+    [
+     "look",
+     "Does the first layer height change from print to print?",
+     0.194
+    ]
+   ],
+   "firsts": [
+    "z_endstop",
+    "z_endstop",
+    "z_rails"
+   ],
+   "nem_first": "z_endstop"
+  },
+  {
+   "id": "H20",
+   "truth": "hotend_heater",
+   "ok": [
+    "hotend_heater",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "hotend_heater",
+    "dc_power_wiring",
+    "bed_thermal_fuse",
+    "bed_heater",
+    "power_supply"
+   ],
+   "incands": true,
+   "asked": [
+    "temp_moves_head",
+    "tug_resets",
+    "hot_spikes"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.388
+    ],
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.113
+    ],
+    [
+     "screen",
+     "Does the hotend reading jump suddenly (spikes or drops) and then come back?",
+     0.065
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "H22",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "controller_board",
+    "firmware_config_macros"
+   ],
+   "cands": [
+    "z_motor_leadscrew",
+    "firmware_config_macros",
+    "controller_board",
+    "xy_motors_drivers"
+   ],
+   "incands": true,
+   "asked": [
+    "lost_comm",
+    "board_hot"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+     0.172
+    ],
+    [
+     "feel",
+     "Does the electronics bay fan not run, or the board/drivers get very hot?",
+     0.138
+    ]
+   ],
+   "firsts": [
+    "controller_board",
+    "controller_board"
+   ],
+   "nem_first": "z_motor_leadscrew"
+  },
+  {
+   "id": "H23",
+   "truth": "x_linear_rail",
+   "ok": [
+    "x_linear_rail"
+   ],
+   "cands": [
+    "toolhead",
+    "x_linear_rail",
+    "y_linear_rails",
+    "bed_plate_carrier"
+   ],
+   "incands": true,
+   "asked": [
+    "ringing",
+    "shift_same_height",
+    "xy_squeak"
+   ],
+   "questions": [
+    [
+     "look",
+     "Are there ripples/ghosting after corners?",
+     0.524
+    ],
+    [
+     "look",
+     "With the same model, does the shift happen at about the same height every time?",
+     0.142
+    ],
+    [
+     "listen",
+     "Is there squeaking when the head moves?",
+     0.241
+    ]
+   ],
+   "firsts": [
+    "toolhead",
+    "toolhead",
+    "x_linear_rail"
+   ],
+   "nem_first": "toolhead"
+  },
+  {
+   "id": "H24",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "firmware_config_macros",
+    "z_motor_leadscrew",
+    "z_rails"
+   ],
+   "cands": [
+    "z_endstop",
+    "z_motor_leadscrew",
+    "z_rails",
+    "firmware_config_macros"
+   ],
+   "incands": true,
+   "asked": [
+    "z_bind",
+    "z_banding",
+    "fl_varies"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With the motor off, does the bed feel tight or uneven when moved by hand in Z?",
+     0.35
+    ],
+    [
+     "look",
+     "Are there regular wavy lines / bands in Z on the walls?",
+     0.145
+    ],
+    [
+     "look",
+     "Does the first layer height change from print to print?",
+     0.148
+    ]
+   ],
+   "firsts": [
+    "z_rails",
+    "z_rails",
+    "z_rails"
+   ],
+   "nem_first": "z_endstop"
+  },
+  {
+   "id": "H25",
+   "truth": "heatbreak_ptfe",
+   "ok": [
+    "heatbreak_ptfe",
+    "hotend_fan"
+   ],
+   "cands": [
+    "hotend_fan",
+    "heatbreak_ptfe",
+    "slicer_settings",
+    "nozzle"
+   ],
+   "incands": true,
+   "asked": [
+    "swollen_end",
+    "leak_top"
+   ],
+   "questions": [
+    [
+     "look",
+     "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+     0.268
+    ],
+    [
+     "look",
+     "Does plastic leak around the top of the nozzle / heater block?",
+     0.085
+    ]
+   ],
+   "firsts": [
+    "hotend_fan",
+    "hotend_fan"
+   ],
+   "nem_first": "hotend_fan"
+  },
+  {
+   "id": "H28",
+   "truth": "nozzle",
+   "ok": [
+    "nozzle",
+    "slicer_settings"
+   ],
+   "cands": [
+    "slicer_settings",
+    "nozzle",
+    "heatbreak_ptfe",
+    "extruder_gears_guidler"
+   ],
+   "incands": true,
+   "asked": [
+    "hard_push",
+    "grinding_fil",
+    "stops_midprint"
+   ],
+   "questions": [
+    [
+     "test",
+     "With the extruder idler opened and the hotend hot, is it hard to push filament through by hand?",
+     0.371
+    ],
+    [
+     "look",
+     "Do the extruder gears turn but the filament does not move (chewed, ground filament)?",
+     0.234
+    ],
+    [
+     "look",
+     "Does extrusion start fine and then stop after some minutes, while the head keeps moving?",
+     0.164
+    ]
+   ],
+   "firsts": [
+    "slicer_settings",
+    "slicer_settings",
+    "slicer_settings"
+   ],
+   "nem_first": "slicer_settings"
+  },
+  {
+   "id": "H29",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "firmware_config_macros",
+    "hotend_thermistor"
+   ],
+   "cands": [
+    "hotend_thermistor",
+    "firmware_config_macros",
+    "umbilical_wiring",
+    "hotend_heater"
+   ],
+   "incands": true,
+   "asked": [
+    "lost_comm",
+    "temp_moves_head",
+    "drop_part_fan"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+     0.247
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.29
+    ],
+    [
+     "screen",
+     "Does the hotend temperature drop when the part cooling fan turns on?",
+     0.179
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "hotend_thermistor"
+  },
+  {
+   "id": "H32",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "bed_heater",
+    "firmware_config_macros"
+   ],
+   "cands": [
+    "bed_heater",
+    "bed_plate_carrier",
+    "bed_thermistor",
+    "bed_thermal_fuse"
+   ],
+   "incands": false,
+   "asked": [
+    "bed_temp_jumps",
+    "bed_cold_stuck",
+    "adc_error"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the bed temperature reading jump or show nonsense?",
+     0.295
+    ],
+    [
+     "screen",
+     "Does the bed reading stay at room temperature even though the heater is on full?",
+     0.22
+    ],
+    [
+     "screen",
+     "Does Klipper stop with 'ADC out of range'?",
+     0.172
+    ]
+   ],
+   "firsts": [
+    "bed_thermistor",
+    "bed_thermistor",
+    "bed_thermistor"
+   ],
+   "nem_first": "bed_heater"
+  },
+  {
+   "id": "H36",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler"
+   ],
+   "cands": [
+    "slicer_settings",
+    "extruder_gears_guidler",
+    "filament_material",
+    "mains_power_input",
+    "power_supply",
+    "hotend_heater"
+   ],
+   "incands": true,
+   "asked": [
+    "psu_led_off",
+    "board_led_off",
+    "under_extrusion"
+   ],
+   "questions": [
+    [
+     "look",
+     "Is the green LED on the power supply off?",
+     0.366
+    ],
+    [
+     "look",
+     "Is the power LED on the controller board (SKR Pico) off?",
+     0.478
+    ],
+    [
+     "look",
+     "Is there less plastic than normal: thin walls, gaps between lines, weak parts?",
+     0.257
+    ]
+   ],
+   "firsts": [
+    "mains_power_input",
+    "mains_power_input",
+    "slicer_settings"
+   ],
+   "nem_first": "slicer_settings"
+  },
+  {
+   "id": "H37",
+   "truth": "filament_material",
+   "ok": [
+    "filament_material"
+   ],
+   "cands": [
+    "heatbreak_ptfe",
+    "nozzle",
+    "filament_material"
+   ],
+   "incands": true,
+   "asked": [
+    "no_extrusion",
+    "stops_midprint",
+    "hard_push"
+   ],
+   "questions": [
+    [
+     "look",
+     "Does no plastic come out at all?",
+     0.201
+    ],
+    [
+     "look",
+     "Does extrusion start fine and then stop after some minutes, while the head keeps moving?",
+     0.205
+    ],
+    [
+     "test",
+     "With the extruder idler opened and the hotend hot, is it hard to push filament through by hand?",
+     0.16
+    ]
+   ],
+   "firsts": [
+    "nozzle",
+    "nozzle",
+    "nozzle"
+   ],
+   "nem_first": "heatbreak_ptfe"
+  },
+  {
+   "id": "H42",
+   "truth": "power_supply",
+   "ok": [
+    "dc_power_wiring",
+    "power_supply"
+   ],
+   "cands": [
+    "dc_power_wiring",
+    "controller_board",
+    "power_supply",
+    "hotend_fan"
+   ],
+   "incands": true,
+   "asked": [
+    "tug_resets",
+    "all_power_off",
+    "bed_not_heat"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.524
+    ],
+    [
+     "look",
+     "Does everything go off at once (lights, fans, Raspberry Pi)?",
+     0.085
+    ],
+    [
+     "screen",
+     "Does the bed heat slowly, not reach its target, or stop heating ('heater_bed not heating at expected rate')?",
+     0.085
+    ]
+   ],
+   "firsts": [
+    "dc_power_wiring",
+    "dc_power_wiring",
+    "dc_power_wiring"
+   ],
+   "nem_first": "dc_power_wiring"
+  },
+  {
+   "id": "H43",
+   "truth": "slicer_settings",
+   "ok": [
+    "slicer_settings"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "extruder_motor",
+    "slicer_settings",
+    "umbilical_wiring",
+    "extruder_gears_guidler"
+   ],
+   "incands": true,
+   "asked": [
+    "clicking",
+    "grinding_fil",
+    "motor_hot"
+   ],
+   "questions": [
+    [
+     "listen",
+     "Does the extruder click, knock or jump back?",
+     0.324
+    ],
+    [
+     "look",
+     "Do the extruder gears turn but the filament does not move (chewed, ground filament)?",
+     0.17
+    ],
+    [
+     "feel",
+     "Does the extruder motor get too hot to touch?",
+     0.161
+    ]
+   ],
+   "firsts": [
+    "extruder_motor",
+    "extruder_motor",
+    "extruder_motor"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "H44",
+   "truth": "filament_material",
+   "ok": [
+    "filament_material",
+    "heatbreak_ptfe",
+    "hotend_fan"
+   ],
+   "cands": [
+    "hotend_fan",
+    "filament_material",
+    "heatbreak_ptfe",
+    "extruder_gears_guidler"
+   ],
+   "incands": true,
+   "asked": [
+    "swollen_end",
+    "hotend_fan_stop",
+    "spool_snag"
+   ],
+   "questions": [
+    [
+     "look",
+     "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+     0.32
+    ],
+    [
+     "look",
+     "Is the hotend (heatsink) fan not spinning, or spinning slowly, while the hotend is hot?",
+     0.227
+    ],
+    [
+     "look",
+     "Is the spool tangled, hard to pull, or does the filament path snag?",
+     0.13
+    ]
+   ],
+   "firsts": [
+    "hotend_fan",
+    "hotend_fan",
+    "filament_material"
+   ],
+   "nem_first": "hotend_fan"
+  },
+  {
+   "id": "H46",
+   "truth": "dc_power_wiring",
+   "ok": [
+    "dc_power_wiring",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "controller_board",
+    "dc_power_wiring",
+    "host_computer",
+    "power_supply"
+   ],
+   "incands": true,
+   "asked": [
+    "unable_connect",
+    "lost_comm",
+    "tug_resets"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does Klipper say 'mcu: Unable to connect' at start?",
+     0.532
+    ],
+    [
+     "screen",
+     "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+     0.187
+    ],
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.421
+    ]
+   ],
+   "firsts": [
+    "controller_board",
+    "controller_board",
+    "dc_power_wiring"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "H47",
+   "truth": "xy_pulleys_idlers",
+   "ok": [
+    "xy_belts",
+    "xy_pulleys_idlers"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "xy_belts",
+    "xy_pulleys_idlers",
+    "toolhead"
+   ],
+   "incands": true,
+   "asked": [
+    "layer_shift",
+    "belt_slack",
+    "knock_direction"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.347
+    ],
+    [
+     "measure",
+     "Is a belt loose or clearly lower in pitch than the other when plucked?",
+     0.357
+    ],
+    [
+     "listen",
+     "Is there a knock or clunk every time the toolhead changes direction?",
+     0.144
+    ]
+   ],
+   "firsts": [
+    "firmware_config_macros",
+    "firmware_config_macros",
+    "firmware_config_macros"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "H51",
+   "truth": "heatbreak_ptfe",
+   "ok": [
+    "heatbreak_ptfe",
+    "hotend_fan"
+   ],
+   "cands": [
+    "hotend_fan",
+    "umbilical_wiring",
+    "slicer_settings",
+    "hotend_heater",
+    "xy_motors_drivers"
+   ],
+   "incands": false,
+   "asked": [
+    "stops_midprint",
+    "temp_moves_head",
+    "layer_shift"
+   ],
+   "questions": [
+    [
+     "look",
+     "Does extrusion start fine and then stop after some minutes, while the head keeps moving?",
+     0.331
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.377
+    ],
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.297
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "hotend_fan",
+    "hotend_fan"
+   ],
+   "nem_first": "hotend_fan"
+  },
+  {
+   "id": "H52",
+   "truth": "xy_belts",
+   "ok": [
+    "xy_belts",
+    "xy_pulleys_idlers"
+   ],
+   "cands": [
+    "xy_pulleys_idlers",
+    "xy_belts",
+    "xy_motors_drivers",
+    "z_rails",
+    "z_motor_leadscrew"
+   ],
+   "incands": true,
+   "asked": [
+    "xy_grind",
+    "layer_shift",
+    "z_noise"
+   ],
+   "questions": [
+    [
+     "listen",
+     "Is there a grinding or scraping noise when the head moves?",
+     0.28
+    ],
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.127
+    ],
+    [
+     "listen",
+     "Is there a groaning, squeaking or clicking noise when the bed moves in Z?",
+     0.07
+    ]
+   ],
+   "firsts": [
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers"
+   ],
+   "nem_first": "xy_pulleys_idlers"
+  },
+  {
+   "id": "H53",
+   "truth": "xy_pulleys_idlers",
+   "ok": [
+    "firmware_config_macros",
+    "xy_pulleys_idlers"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "xy_motors_drivers",
+    "xy_pulleys_idlers",
+    "x_linear_rail",
+    "y_linear_rails"
+   ],
+   "incands": true,
+   "asked": [
+    "layer_shift",
+    "pulley_marks",
+    "xy_squeak"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.376
+    ],
+    [
+     "test",
+     "Mark the A/B pulleys and motor shafts with a pen. After a print, have the marks moved apart?",
+     0.401
+    ],
+    [
+     "listen",
+     "Is there squeaking when the head moves?",
+     0.219
+    ]
+   ],
+   "firsts": [
+    "xy_motors_drivers",
+    "xy_motors_drivers",
+    "xy_motors_drivers"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "H54",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler"
+   ],
+   "cands": [
+    "xy_pulleys_idlers",
+    "xy_belts",
+    "y_linear_rails",
+    "bed_plate_carrier",
+    "umbilical_wiring",
+    "extruder_gears_guidler"
+   ],
+   "incands": true,
+   "asked": [
+    "rough_y",
+    "xy_grind",
+    "shift_same_height"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With motors off, does the gantry feel rough, tight or notchy in Y?",
+     0.276
+    ],
+    [
+     "listen",
+     "Is there a grinding or scraping noise when the head moves?",
+     0.261
+    ],
+    [
+     "look",
+     "With the same model, does the shift happen at about the same height every time?",
+     0.227
+    ]
+   ],
+   "firsts": [
+    "y_linear_rails",
+    "y_linear_rails",
+    "y_linear_rails"
+   ],
+   "nem_first": "xy_pulleys_idlers"
+  },
+  {
+   "id": "H57",
+   "truth": "slicer_settings",
+   "ok": [
+    "part_cooling_fan",
+    "slicer_settings"
+   ],
+   "cands": [
+    "part_cooling_fan",
+    "umbilical_wiring",
+    "firmware_config_macros",
+    "mains_power_input",
+    "power_supply"
+   ],
+   "incands": false,
+   "asked": [
+    "overhang_droop",
+    "temp_moves_head",
+    "comes_back_on"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do overhangs and bridges droop or curl (poor cooling)?",
+     0.221
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.143
+    ],
+    [
+     "look",
+     "After it goes off, does it come back on by itself?",
+     0.073
+    ]
+   ],
+   "firsts": [
+    "part_cooling_fan",
+    "part_cooling_fan",
+    "part_cooling_fan"
+   ],
+   "nem_first": "part_cooling_fan"
+  },
+  {
+   "id": "H59",
+   "truth": "slicer_settings",
+   "ok": [
+    "slicer_settings",
+    "xy_motors_drivers"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "x_linear_rail",
+    "y_linear_rails",
+    "xy_pulleys_idlers",
+    "xy_belts"
+   ],
+   "incands": false,
+   "asked": [
+    "rough_x",
+    "shift_x",
+    "xy_squeak"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With motors off, does the head feel rough, tight or notchy in X?",
+     0.438
+    ],
+    [
+     "look",
+     "Does the shift go only along X (left-right)?",
+     0.206
+    ],
+    [
+     "listen",
+     "Is there squeaking when the head moves?",
+     0.177
+    ]
+   ],
+   "firsts": [
+    "x_linear_rail",
+    "x_linear_rail",
+    "x_linear_rail"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "H62",
+   "truth": "firmware_config_macros",
+   "ok": [
+    "firmware_config_macros",
+    "part_cooling_fan"
+   ],
+   "cands": [
+    "hotend_heater",
+    "slicer_settings",
+    "umbilical_wiring",
+    "part_cooling_fan",
+    "bed_heater"
+   ],
+   "incands": false,
+   "asked": [
+    "temp_moves_head",
+    "fan_stutter",
+    "clicking"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.243
+    ],
+    [
+     "look",
+     "Does a toolhead fan stutter or stop and start?",
+     0.182
+    ],
+    [
+     "listen",
+     "Does the extruder click, knock or jump back?",
+     0.104
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "hotend_heater"
+  },
+  {
+   "id": "H63",
+   "truth": "umbilical_wiring",
+   "ok": [
+    "hotend_thermistor",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "hotend_heater",
+    "hotend_thermistor",
+    "umbilical_wiring",
+    "part_cooling_fan",
+    "bed_thermal_fuse"
+   ],
+   "incands": true,
+   "asked": [
+    "bed_cold_stuck",
+    "fuse_open",
+    "temp_moves_head"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the bed reading stay at room temperature even though the heater is on full?",
+     0.26
+    ],
+    [
+     "measure",
+     "Measured across the bed's thermal fuse (power off), is it open (OL)?",
+     0.664
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.231
+    ]
+   ],
+   "firsts": [
+    "bed_thermal_fuse",
+    "hotend_heater",
+    "umbilical_wiring"
+   ],
+   "nem_first": "hotend_heater"
+  },
+  {
+   "id": "H64",
+   "truth": "host_computer",
+   "ok": [
+    "host_computer"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "hotend_heater",
+    "hotend_thermistor",
+    "part_cooling_fan"
+   ],
+   "incands": false,
+   "asked": [
+    "drop_part_fan"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the hotend temperature drop when the part cooling fan turns on?",
+     0.183
+    ]
+   ],
+   "firsts": [
+    "firmware_config_macros"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "H65",
+   "truth": "umbilical_wiring",
+   "ok": [
+    "extruder_motor",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "extruder_motor",
+    "umbilical_wiring",
+    "firmware_config_macros",
+    "y_linear_rails"
+   ],
+   "incands": true,
+   "asked": [
+    "fan_stutter",
+    "temp_moves_head"
+   ],
+   "questions": [
+    [
+     "look",
+     "Does a toolhead fan stutter or stop and start?",
+     0.214
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.244
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "extruder_motor"
+  },
+  {
+   "id": "H71",
+   "truth": "extruder_gears_guidler",
+   "ok": [
+    "extruder_gears_guidler"
+   ],
+   "cands": [
+    "extruder_motor",
+    "extruder_gears_guidler",
+    "umbilical_wiring",
+    "nozzle",
+    "slicer_settings",
+    "hotend_heater"
+   ],
+   "incands": true,
+   "asked": [
+    "grinding_fil",
+    "clicking",
+    "temp_moves_head"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do the extruder gears turn but the filament does not move (chewed, ground filament)?",
+     0.354
+    ],
+    [
+     "listen",
+     "Does the extruder click, knock or jump back?",
+     0.178
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.27
+    ]
+   ],
+   "firsts": [
+    "extruder_motor",
+    "extruder_motor",
+    "extruder_motor"
+   ],
+   "nem_first": "extruder_motor"
+  },
+  {
+   "id": "R16",
+   "truth": "x_linear_rail",
+   "ok": [
+    "x_linear_rail",
+    "y_linear_rails"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "xy_belts",
+    "toolhead",
+    "x_linear_rail",
+    "y_linear_rails"
+   ],
+   "incands": true,
+   "asked": [
+    "temp_moves_head",
+    "layer_shift",
+    "shift_same_height"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.415
+    ],
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.125
+    ],
+    [
+     "look",
+     "With the same model, does the shift happen at about the same height every time?",
+     0.237
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring",
+    "x_linear_rail"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "R17",
+   "truth": "hotend_heater",
+   "ok": [
+    "hotend_heater",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "dc_power_wiring",
+    "hotend_heater",
+    "power_supply",
+    "mains_power_input",
+    "bed_thermal_fuse"
+   ],
+   "incands": true,
+   "asked": [
+    "tug_resets",
+    "lost_comm",
+    "temp_moves_head"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.421
+    ],
+    [
+     "screen",
+     "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+     0.228
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.296
+    ]
+   ],
+   "firsts": [
+    "dc_power_wiring",
+    "dc_power_wiring",
+    "dc_power_wiring"
+   ],
+   "nem_first": "umbilical_wiring"
+  },
+  {
+   "id": "R19",
+   "truth": "slicer_settings",
+   "ok": [
+    "firmware_config_macros",
+    "slicer_settings",
+    "xy_motors_drivers"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "xy_belts",
+    "xy_pulleys_idlers",
+    "x_linear_rail",
+    "y_linear_rails"
+   ],
+   "incands": false,
+   "asked": [
+    "pulley_marks",
+    "xy_clunk",
+    "board_hot"
+   ],
+   "questions": [
+    [
+     "test",
+     "Mark the A/B pulleys and motor shafts with a pen. After a print, have the marks moved apart?",
+     0.412
+    ],
+    [
+     "listen",
+     "Is there a loud click, thump or bang from the motion system?",
+     0.2
+    ],
+    [
+     "feel",
+     "Does the electronics bay fan not run, or the board/drivers get very hot?",
+     0.142
+    ]
+   ],
+   "firsts": [
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers",
+    "xy_pulleys_idlers"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "R20",
+   "truth": "xy_motors_drivers",
+   "ok": [
+    "firmware_config_macros",
+    "xy_motors_drivers"
+   ],
+   "cands": [
+    "firmware_config_macros",
+    "xy_pulleys_idlers",
+    "xy_belts"
+   ],
+   "incands": false,
+   "asked": [
+    "layer_shift",
+    "fl_high",
+    "fl_squish"
+   ],
+   "questions": [
+    [
+     "look",
+     "Do layers shift sideways partway up the print?",
+     0.509
+    ],
+    [
+     "look",
+     "Is the first layer too high / not sticking everywhere?",
+     0.122
+    ],
+    [
+     "look",
+     "Is the first layer squished everywhere (nozzle too close)?",
+     0.067
+    ]
+   ],
+   "firsts": [
+    "firmware_config_macros",
+    "firmware_config_macros",
+    "firmware_config_macros"
+   ],
+   "nem_first": "firmware_config_macros"
+  },
+  {
+   "id": "R21",
+   "truth": "umbilical_wiring",
+   "ok": [
+    "toolhead",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "xy_motors_drivers",
+    "x_linear_rail",
+    "xy_belts",
+    "toolhead"
+   ],
+   "incands": false,
+   "asked": [
+    "rough_x",
+    "shift_x",
+    "shift_same_height"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With motors off, does the head feel rough, tight or notchy in X?",
+     0.457
+    ],
+    [
+     "look",
+     "Does the shift go only along X (left-right)?",
+     0.191
+    ],
+    [
+     "look",
+     "With the same model, does the shift happen at about the same height every time?",
+     0.207
+    ]
+   ],
+   "firsts": [
+    "x_linear_rail",
+    "x_linear_rail",
+    "x_linear_rail"
+   ],
+   "nem_first": "xy_motors_drivers"
+  },
+  {
+   "id": "R25",
+   "truth": "z_rails",
+   "ok": [
+    "z_endstop",
+    "z_motor_leadscrew",
+    "z_rails"
+   ],
+   "cands": [
+    "z_motor_leadscrew",
+    "z_endstop",
+    "z_rails",
+    "firmware_config_macros"
+   ],
+   "incands": true,
+   "asked": [
+    "z_bind",
+    "z_crash",
+    "fl_varies"
+   ],
+   "questions": [
+    [
+     "feel",
+     "With the motor off, does the bed feel tight or uneven when moved by hand in Z?",
+     0.281
+    ],
+    [
+     "look",
+     "When Z homes, does the bed crash or not stop?",
+     0.164
+    ],
+    [
+     "look",
+     "Does the first layer height change from print to print?",
+     0.092
+    ]
+   ],
+   "firsts": [
+    "z_motor_leadscrew",
+    "z_motor_leadscrew",
+    "z_motor_leadscrew"
+   ],
+   "nem_first": "z_motor_leadscrew"
+  },
+  {
+   "id": "R27",
+   "truth": "power_supply",
+   "ok": [
+    "controller_board",
+    "extruder_motor",
+    "power_supply"
+   ],
+   "cands": [
+    "controller_board",
+    "dc_power_wiring",
+    "power_supply",
+    "xy_motors_drivers",
+    "host_computer"
+   ],
+   "incands": true,
+   "asked": [
+    "tug_resets",
+    "unable_connect",
+    "web_dead"
+   ],
+   "questions": [
+    [
+     "test",
+     "Does the board reset when you gently tug the 24 V wires at the board?",
+     0.438
+    ],
+    [
+     "screen",
+     "Does Klipper say 'mcu: Unable to connect' at start?",
+     0.113
+    ],
+    [
+     "screen",
+     "Does the web interface (Mainsail/Fluidd) stop loading or freeze?",
+     0.103
+    ]
+   ],
+   "firsts": [
+    "dc_power_wiring",
+    "dc_power_wiring",
+    "dc_power_wiring"
+   ],
+   "nem_first": "controller_board"
+  },
+  {
+   "id": "R30",
+   "truth": "host_computer",
+   "ok": [
+    "firmware_config_macros",
+    "host_computer",
+    "umbilical_wiring"
+   ],
+   "cands": [
+    "umbilical_wiring",
+    "host_computer",
+    "firmware_config_macros",
+    "controller_board",
+    "toolhead"
+   ],
+   "incands": true,
+   "asked": [
+    "web_dead",
+    "temp_moves_head",
+    "unable_connect"
+   ],
+   "questions": [
+    [
+     "screen",
+     "Does the web interface (Mainsail/Fluidd) stop loading or freeze?",
+     0.299
+    ],
+    [
+     "test",
+     "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+     0.392
+    ],
+    [
+     "screen",
+     "Does Klipper say 'mcu: Unable to connect' at start?",
+     0.245
+    ]
+   ],
+   "firsts": [
+    "umbilical_wiring",
+    "umbilical_wiring",
+    "umbilical_wiring"
+   ],
+   "nem_first": "umbilical_wiring"
+  }
+ ]
+}

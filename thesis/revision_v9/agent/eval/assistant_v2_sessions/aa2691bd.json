@@ -1,0 +1,126 @@
+{
+ "id": "aa2691bd",
+ "notes": [
+  "The extruder clicks and almost nothing comes out"
+ ],
+ "facts": {
+  "what_happens": "The extruder clicks and almost nothing comes out",
+  "filament": "Less than normal / gaps in lines",
+  "flow_state": "Less than normal / gaps in lines",
+  "problem_kind": "Plastic problem (none, too little, blobs, leaks)",
+  "motor_behaviour": "Hums but does not turn",
+  "when": "Only while heating"
+ },
+ "measurements": {
+  "extrude_cmd_mm": 4.0,
+  "extrude_act_mm": 5.0
+ },
+ "asked_ids": [
+  "motor",
+  "when",
+  "e_test"
+ ],
+ "pending": [],
+ "dont_know": [],
+ "rounds": 3,
+ "status": "diagnosed",
+ "log": [
+  {
+   "time": "17:02:20",
+   "user": "The extruder clicks and almost nothing comes out",
+   "reply_type": "questions"
+  },
+  {
+   "time": "17:53:29",
+   "user": null,
+   "reply_type": "questions"
+  },
+  {
+   "time": "17:53:45",
+   "user": null,
+   "reply_type": "questions"
+  },
+  {
+   "time": "17:57:23",
+   "user": null,
+   "reply_type": "diagnosis"
+  }
+ ],
+ "last_hypotheses": [
+  {
+   "id": "extruder_gears_guidler",
+   "name": "Extruder gears and guidler (idler arm)",
+   "p": 0.581,
+   "score": 0.581,
+   "why": [
+    "the part you mentioned",
+    "upstream in the failure graph of Nozzle, Heatbreak and PTFE/bowden tube",
+    "your answer: Less than normal / gaps in lines",
+    "your answer: Plastic problem (none, too little, blobs, leaks)",
+    "calculation: Extruded length vs. commanded = +25.0 % (5 of 4 mm)"
+   ]
+  },
+  {
+   "id": "extruder_motor",
+   "name": "Extruder motor and driver",
+   "p": 0.185,
+   "score": 0.185,
+   "why": [
+    "the part you mentioned",
+    "connected upstream of Extruder gears and guidler (idler arm) (extruder_motor --drives--> extruder_gears_guidler)",
+    "matches the description",
+    "your answer: Hums but does not turn",
+    "your answer: Plastic problem (none, too little, blobs, leaks)"
+   ]
+  },
+  {
+   "id": "nozzle",
+   "name": "Nozzle",
+   "p": 0.062,
+   "score": 0.062,
+   "why": [
+    "matches the description",
+    "your answer: Less than normal / gaps in lines",
+    "your answer: Plastic problem (none, too little, blobs, leaks)"
+   ]
+  },
+  {
+   "id": "filament_material",
+   "name": "Filament (material condition)",
+   "p": 0.034,
+   "score": 0.034,
+   "why": [
+    "connected upstream of Extruder gears and guidler (idler arm) (filament_material --feeds--> extruder_gears_guidler)",
+    "matches the description",
+    "your answer: Less than normal / gaps in lines",
+    "your answer: Plastic problem (none, too little, blobs, leaks)"
+   ]
+  },
+  {
+   "id": "hotend_heater",
+   "name": "Hotend heater cartridge",
+   "p": 0.02,
+   "score": 0.02,
+   "why": [
+    "matches the description",
+    "your answer: Only while heating"
+   ]
+  }
+ ],
+ "last_calcs": [
+  {
+   "id": "e_len",
+   "title": "Extruded length vs. commanded",
+   "formula": "error = (actual - commanded) / commanded",
+   "result": "+25.0 % (5 of 4 mm)",
+   "expected": "within +/-3 %",
+   "verdict": "fault",
+   "meaning": "Feeds 25 % too much. Calibration would need rotation_distance = 22.23 x 5/4 = 27.79.",
+   "points_to": [
+    "firmware_config_macros",
+    "extruder_gears_guidler"
+   ],
+   "source": "bigtreetech-skr-pico-v1.0.cfg:147 [extruder] rotation_distance (gear_ratio 50:10, line 148)"
+  }
+ ]
+}

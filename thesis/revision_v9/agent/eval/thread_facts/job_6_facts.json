@@ -1,0 +1,181 @@
+[
+ {
+  "id": "R21",
+  "facts": [
+   "The printer is a Voron V0.2 that I built recently; the build went without problems.",
+   "After tuning, normal prints come out well.",
+   "The resonance test recommends more than double the acceleration for Y compared with X.",
+   "Y comes out around 15k acceleration while X is only around 7k.",
+   "Above about 8k acceleration I get bad ringing on X moves.",
+   "I checked belt tension, gantry, rails and the complete toolhead with no improvement.",
+   "I checked the frame fixing points, skirts and feet, and the kirigami bed and bed plate.",
+   "Testing with the top hat, front door, side panels, rear panel and DIN rail on and off made no difference.",
+   "Mounting the accelerometer on the back of the strain relief or on the toolhead gives almost identical results.",
+   "The same accelerometer mount on another V0.1 gave good results (about 18k X and 12k Y).",
+   "The A/B motor run current was set a little on the high side."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "R28",
+  "facts": [
+   "Prints were failing with hotend temperature out of range errors.",
+   "I recrimped all the wires and the problem stayed.",
+   "Continuity checks on the thermistor and heater cartridge were fine.",
+   "Replacing both the heater and the thermistor and re-running PID did not really help.",
+   "After raising max_error in verify_heater to 480 the prints no longer fail.",
+   "The temperature graph still shows sharp dips and spikes during printing.",
+   "The dips are faster than the hotend could physically change temperature.",
+   "The printed parts look good despite the unstable reading.",
+   "My other printer does not show this temperature behaviour."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H05",
+  "facts": [
+   "The printer is a new IDEX (Tridex) build from a kit.",
+   "I switched to community printer configs instead of the ones supplied with the kit.",
+   "I recently replaced the PZ probes with TAP and the toolhead was reworked for it.",
+   "Before the swap to TAP, extrusion was fine.",
+   "Extrusion is inconsistent: fine, then under-extruding for a while, then fine again.",
+   "Solid infill on bottom and top layers shows a regular repeating pattern of under-extrusion.",
+   "The TAP magnets do not seem to give any resistance when I lift the toolhead."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H12",
+  "facts": [
+   "The printer is a Voron 2.4 with a Clockwork 2 extruder and Stealthburner.",
+   "The bed did not heat when I started warming up for a print.",
+   "The bed heater worked fine on previous prints.",
+   "I found nothing suggesting a thermal runaway had happened.",
+   "The rest of the printer powers up and works normally."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H19",
+  "facts": [
+   "The printer is a newly built LDO V0.2 kit in the setup phase.",
+   "When homing Z I get 'Endstop z still triggered after retract'.",
+   "The Z switch clicks clearly and the bed stops immediately when it hits it.",
+   "The motor makes a noise as if trying to retract but the bed does not move.",
+   "The first Z motor and leadscrew bound up at the bottom; LDO sent a replacement with an uncoated screw.",
+   "Increasing the retract distance to 10 did not help.",
+   "Changing microsteps to 16 did not help.",
+   "Gently pushing the bed up from underneath during the retract did not help.",
+   "With the motor disabled, turning it by hand moves the bed smoothly over the travel.",
+   "Querying endstops shows the Z switch change from open to triggered when I press it manually.",
+   "I use the LDO-provided config with only the MCU IDs changed.",
+   "After the failed home I cannot move the bed because everything requires homing first."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H26",
+  "facts": [
+   "The printer is a Voron 2.4 with Clockwork 2, Stealthburner and a Rapido hotend.",
+   "The toolhead wiring runs through cable chains.",
+   "The extruder clicks and stops feeding only when the toolhead is in the front part of the bed.",
+   "Manual extrusion works at Y=70 but 10 mm further forward at Y=60 the extruder changes sound and pushes nothing.",
+   "The higher the gantry is, the further back the problem zone reaches.",
+   "Tall prints get a worse broken front as the gantry rises.",
+   "Feeding a short loose piece of filament with no spool or tube shows the same behaviour.",
+   "Filament pushed by hand melts through the hotend fine.",
+   "I swapped the extruder gears and motor and rebuilt the extruder with no change.",
+   "Replacing the bowden tube, removing the runout sensor and trying many filaments did not help.",
+   "Resetting pressure advance and input shaper to stock did not help.",
+   "Crimps and mainboard connectors were checked, belts tensioned and rails lubed, nozzle replaced, with no change.",
+   "During testing I got 'TMC extruder reports error: GSTAT: 00000002 drv_err=1' and 'DRV_STATUS: 40100060'.",
+   "Swapping the extruder stepper driver did not help."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H33",
+  "facts": [
+   "The printer has been printing well for some time.",
+   "There is a low spot on the bed that seems to move around.",
+   "The bed meshes look terrible and change from one run to the next.",
+   "The bed uses a removable spring steel sheet held by a magnet.",
+   "I print on the textured side of the sheet and adhesion there is fine.",
+   "I have been popping the sheet off and back on between prints."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H40",
+  "facts": [
+   "The printer is a Formbot V0.2r1 kit with a Meanwell LRS-150-24 PSU.",
+   "Everything was working until I moved the printer and plugged it back in.",
+   "I measure 0 V DC at the +V terminal of the PSU.",
+   "The PSU green LED is not lit.",
+   "There was no visible smoke at any time.",
+   "There is a smell like cooked epoxy.",
+   "A brand-new PSU wired in the same way behaves exactly the same."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H47",
+  "facts": [
+   "The printer is a Voron V0.1 that I am bringing up for the first time.",
+   "The only movement the toolhead makes is diagonal.",
+   "STEPPER_BUZZ on stepper_x works properly.",
+   "STEPPER_BUZZ on stepper_y works properly."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H54",
+  "facts": [
+   "The printer is about a year old and I rebuilt the toolhead with CANbus and a new Clockwork 2 with helical gears.",
+   "My old main extruder gear had been ground down on one side.",
+   "I calibrated e-steps, first layer, pressure advance, extrusion multiplier and input shaper after the rebuild.",
+   "The old wood-grain pattern is gone after the rebuild.",
+   "On a wedge test the front-facing wall is clean but the back-facing wall shows a diagonal wavy pattern.",
+   "The artefact is tied to the Y direction.",
+   "A vase-mode cylinder is nice on the front and bad on the back.",
+   "I print PLA at 210 C with a 60 C bed, 0.4 nozzle, outer wall 120 mm/s and 3000 mm/s2 acceleration in an open printer.",
+   "De-racking the gantry released some tension but did not fix it."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H61",
+  "facts": [
+   "Prints fail with 'Heater extruder not heating at expected rate'.",
+   "It always fails at the same point in a given file.",
+   "Anything longer than an hour or two cannot be printed.",
+   "PID calibration did not help.",
+   "Reslicing in PrusaSlicer and Cura moved the failure point but it still repeats at the same place for each file.",
+   "Changing layer height, print speed and turning off pressure advance did not help.",
+   "With the hotend at 245 C, turning the part fan to 100% only drops it a few tenths of a degree.",
+   "The error happened on the third layer after the part fan had already been on through the second layer.",
+   "The heater block has a silicone sock.",
+   "The log shows the temperature falling from 215 to 207.8 C while heater power is at 100% just before shutdown.",
+   "The log shows the heater running close to full power just to hold 215 C."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H68",
+  "facts": [
+   "The printer is an Ender 3 Pro with an atmega1284p board, recently switched to Klipper.",
+   "Two 5015 part cooling fans in a Hero Me Gen5 duct run off the standard fan pin.",
+   "The fans always worked with the stock firmware.",
+   "Only about one time in ten do I have control of the part cooling fans.",
+   "M106 S255 is accepted but nothing spins.",
+   "A firmware restart or unplugging and replugging USB sometimes brings them back.",
+   "One print worked fine and the next print without any change had the fans off.",
+   "It happens with PrusaSlicer and Cura prints and also from the dashboard.",
+   "It happened with both TPU and PLA.",
+   "Pinching, bending and wiggling the fan wires while running does not make them start.",
+   "I spliced the fan wires myself during the install.",
+   "fan max_power is set to 0.8 because the hotend struggles at full fan."
+  ],
+  "fetched": true
+ }
+]

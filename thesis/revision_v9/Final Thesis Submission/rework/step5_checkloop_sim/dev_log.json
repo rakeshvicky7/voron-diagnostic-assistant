@@ -1,0 +1,19 @@
+[
+"Baseline M7 (Qwen3.5 27B, 3 steps, no checks): dev first 22/43 top3 32; held first 36/101 top3 69",
+"\n## A. Design choices on DEVELOPMENT only (det answers, no error, 3 checks)",
+"prior=m5   checks=0: first 20/43  top3 35  accepted-first 28",
+"prior=m5   checks=1: first 28/43  top3 39  accepted-first 31",
+"prior=m5   checks=2: first 32/43  top3 39  accepted-first 35",
+"prior=m5   checks=3: first 35/43  top3 40  accepted-first 37",
+"prior=rank checks=0: first 24/43  top3 33  accepted-first 27",
+"prior=rank checks=1: first 30/43  top3 35  accepted-first 34",
+"prior=rank checks=2: first 32/43  top3 38  accepted-first 33",
+"prior=rank checks=3: first 34/43  top3 38  accepted-first 35",
+"prior=mix  checks=0: first 25/43  top3 34  accepted-first 28",
+"prior=mix  checks=1: first 29/43  top3 35  accepted-first 33",
+"prior=mix  checks=2: first 31/43  top3 39  accepted-first 32",
+"prior=mix  checks=3: first 36/43  top3 40  accepted-first 37",
+"stop at leader>= None: first 35/43  checks/case 2.60",
+"stop at leader>= 0.8: first 34/43  checks/case 2.21",
+"stop at leader>= 0.9: first 34/43  checks/case 2.44"
+]

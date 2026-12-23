@@ -1,0 +1,197 @@
+{
+ "PR001": [
+  "extruder_idler",
+  "extruder_motor",
+  "extruder_gearbox"
+ ],
+ "PR004": [
+  "slicer_profile",
+  "firmware_configuration",
+  "xy_pulleys_idlers"
+ ],
+ "PR005": [
+  "nozzle",
+  "loadcell",
+  "print_sheet"
+ ],
+ "PR008": [
+  "filament_sensor",
+  "loveboard_toolhead_cable",
+  "firmware_configuration"
+ ],
+ "PR009": [
+  "xbuddy_board",
+  "heatbed"
+ ],
+ "PR021": [
+  "network_module",
+  "firmware_configuration"
+ ],
+ "PR024": [
+  "loveboard_toolhead_cable",
+  "xbuddy_board",
+  "print_fan"
+ ],
+ "PR025": [
+  "xy_pulleys_idlers",
+  "xy_belts",
+  "xy_motors"
+ ],
+ "PR029": [
+  "psu",
+  "wiring_connectors",
+  "xbuddy_board"
+ ],
+ "PN001": [
+  "firmware_configuration",
+  "hotend_heater",
+  "heater_block"
+ ],
+ "PN002": [
+  "xy_belts",
+  "xy_pulleys_idlers",
+  "xbuddy_board"
+ ],
+ "PN003": [
+  "xy_belts",
+  "xy_pulleys_idlers",
+  "xy_motors"
+ ],
+ "PN004": [
+  "hotend_fan",
+  "heatbreak_heatsink",
+  "nozzle"
+ ],
+ "PN005": [
+  "hotend_thermistor",
+  "loveboard_toolhead_cable",
+  "heater_block"
+ ],
+ "PN006": [
+  "firmware_configuration",
+  "slicer_profile"
+ ],
+ "PN007": [
+  "firmware_configuration",
+  "slicer_profile"
+ ],
+ "PN008": [
+  "firmware_configuration",
+  "loadcell",
+  "loveboard_toolhead_cable"
+ ],
+ "PN009": [
+  "z_motors_leadscrews",
+  "loadcell",
+  "loveboard_toolhead_cable"
+ ],
+ "PN010": [
+  "xbuddy_board",
+  "display_knob",
+  "network_module"
+ ],
+ "PN011": [
+  "firmware_configuration",
+  "display_knob",
+  "xbuddy_board"
+ ],
+ "PN012": [
+  "extruder_gearbox",
+  "extruder_idler",
+  "heatbreak_heatsink"
+ ],
+ "PN013": [
+  "xy_pulleys_idlers",
+  "xy_belts",
+  "xy_motors"
+ ],
+ "PN014": [
+  "xy_pulleys_idlers",
+  "xy_belts",
+  "xy_motors"
+ ],
+ "PN015": [
+  "hotend_fan",
+  "print_fan",
+  "loveboard_toolhead_cable"
+ ],
+ "PN016": [
+  "network_module",
+  "firmware_configuration"
+ ],
+ "PN017": [
+  "heatbreak_heatsink",
+  "nozzle",
+  "hotend_fan"
+ ],
+ "PN018": [
+  "heatbed",
+  "wiring_connectors"
+ ],
+ "PN019": [
+  "wiring_connectors",
+  "xbuddy_board"
+ ],
+ "PN020": [
+  "ptfe_filament_path",
+  "filament_sensor",
+  "firmware_configuration"
+ ],
+ "PN021": [
+  "firmware_configuration",
+  "filament_sensor",
+  "loveboard_toolhead_cable"
+ ],
+ "PN022": [
+  "z_motors_leadscrews",
+  "xbuddy_board",
+  "xy_pulleys_idlers"
+ ],
+ "PN023": [
+  "firmware_configuration",
+  "nozzle",
+  "print_sheet"
+ ],
+ "PN024": [
+  "nozzle",
+  "hotend_heater"
+ ],
+ "PN025": [
+  "xy_belts",
+  "firmware_configuration",
+  "xy_motors"
+ ],
+ "PN026": [
+  "loveboard_toolhead_cable",
+  "firmware_configuration",
+  "enclosure_chamber"
+ ],
+ "PN027": [
+  "extruder_gearbox",
+  "extruder_motor",
+  "extruder_idler"
+ ],
+ "PN028": [
+  "extruder_gearbox",
+  "extruder_idler",
+  "extruder_motor"
+ ],
+ "PN029": [
+  "z_motors_leadscrews",
+  "z_frame_rods"
+ ],
+ "PN030": [
+  "hotend_fan",
+  "loveboard_toolhead_cable"
+ ],
+ "PN031": [
+  "hotend_thermistor",
+  "hotend_heater",
+  "nozzle"
+ ],
+ "PN032": [
+  "heater_block",
+  "slicer_profile",
+  "firmware_configuration"
+ ]
+}

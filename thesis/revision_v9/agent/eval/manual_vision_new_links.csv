@@ -1,0 +1,11 @@
+﻿component_a,component_b,relations,pages,evidence,confidence,correct? (yes/no)
+bed_heater,bed_thermal_fuse,connects_to; fastened_to,149,text specifies RTV attachment to heater pad | wiring diagram places fuse in series with heater wire,high,yes
+bed_thermal_fuse,controller_board,connects_to,149,series heater lead continues to labelled controller,high,yes (in series in the heater circuit)
+controller_board,dc_power_wiring,carries_power_to,206,PSU-to-controller cable route highlighted,high,yes
+controller_board,filament_runout_sensor,connects_to,209; 210,Filament Sensor wiring labelled | Filament Sensor wiring labelled,high,yes
+extruder_gears_guidler,toolhead,mounted_on,162; 163,guidler installed into toolhead body | text identifies lower screw as guidler hinge pin,high,yes
+extruder_motor,toolhead,fastened_to; mounted_on,174; 208,motor fitted to rear plate with mounting screw | E motor labelled on toolhead,high,yes
+hotend_fan,toolhead,mounted_on,156; 172,front axial fan visible in toolhead | 3010 fan inserted into front opening,high; medium,yes
+mains_power_input,power_supply,powers,202; 205,text states line voltage powers DC power supply | live neutral and protective earth routed to PSU terminals,high,yes
+part_cooling_fan,toolhead,mounted_on,171; 173,first blower inserted into side pocket | second blower inserted into opposite pocket,high,yes
+toolhead,umbilical_wiring,mounted_on,188,highlighted routes converge at top strain relief,high,yes

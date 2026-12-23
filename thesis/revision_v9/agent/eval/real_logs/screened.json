@@ -1,0 +1,182 @@
+[
+ {
+  "thread": "26278",
+  "skip": "log only as zip"
+ },
+ {
+  "thread": "22741",
+  "skip": "no confirmed cause (format test)"
+ },
+ {
+  "thread": "26218",
+  "skip": "probe/homing config, not one of the 31 parts"
+ },
+ {
+  "thread": "26221",
+  "skip": "not a fault (rig question)"
+ },
+ {
+  "thread": "26209",
+  "skip": "checked by title: config of probe/orientation; screened below if needed"
+ },
+ {
+  "thread": "26208",
+  "skip": "software (save_variables file)"
+ },
+ {
+  "thread": "25871",
+  "skip": "probe (Eddy) timing, not one of the 31 parts"
+ },
+ {
+  "thread": "26171",
+  "skip": "Eddy probe, not one of the 31 parts"
+ },
+ {
+  "thread": "26165",
+  "skip": "config question"
+ },
+ {
+  "thread": "26156",
+  "skip": "CAN setup"
+ },
+ {
+  "thread": "26129",
+  "skip": "load cell probe, not one of the 31 parts"
+ },
+ {
+  "thread": "26145",
+  "skip": "Eddy probe"
+ },
+ {
+  "thread": "26103",
+  "skip": "flashing question"
+ },
+ {
+  "thread": "26031",
+  "skip": "CAN toolheads (3 toolheads), not Voron 0.2 parts"
+ },
+ {
+  "thread": "26076",
+  "skip": "not a fault"
+ },
+ {
+  "thread": "26072",
+  "skip": "Eddy probe"
+ },
+ {
+  "thread": "26035",
+  "skip": "Klipper software bug"
+ },
+ {
+  "thread": "26033",
+  "skip": "Eddy probe"
+ },
+ {
+  "thread": "26030",
+  "skip": "question"
+ },
+ {
+  "thread": "25997",
+  "skip": "software install"
+ },
+ {
+  "thread": "26002",
+  "skip": "Cartographer probe"
+ },
+ {
+  "thread": "26001",
+  "skip": "driver question"
+ },
+ {
+  "thread": "25998",
+  "skip": "hybrid corexy config"
+ },
+ {
+  "thread": "25974",
+  "skip": "question"
+ },
+ {
+  "thread": "25989",
+  "skip": "probe tap"
+ },
+ {
+  "thread": "25987",
+  "skip": "no log attached (title)"
+ },
+ {
+  "thread": "25927",
+  "skip": "not a fault"
+ },
+ {
+  "thread": "25978",
+  "skip": "cause not confirmed (lack of power suspected, no final fix)"
+ },
+ {
+  "thread": "25912",
+  "skip": "no klippy.log attached; no confirmed cause"
+ },
+ {
+  "thread": "25594",
+  "skip": "already used in an earlier test set (excluded)"
+ },
+ {
+  "thread": "13264",
+  "skip": "already used in an earlier test set (excluded)"
+ },
+ {
+  "thread": "17748",
+  "skip": "already used in an earlier test set (excluded)"
+ },
+ {
+  "thread": "4117",
+  "skip": "cause not confirmed (many changes at once, poster unsure)"
+ },
+ {
+  "thread": "10894",
+  "skip": "cause not confirmed"
+ },
+ {
+  "thread": "2139",
+  "skip": "cause not confirmed (board suspected, fix not reported)"
+ },
+ {
+  "thread": "17674",
+  "skip": "cause not confirmed"
+ },
+ {
+  "thread": "18085",
+  "skip": "cause not stated (poster says solved, not how)"
+ },
+ {
+  "thread": "12538",
+  "skip": "chamber sensor (not one of the 31 parts); log only on Dropbox"
+ },
+ {
+  "thread": "11796",
+  "skip": "log only as zip"
+ },
+ {
+  "thread": "21458",
+  "skip": "cause not confirmed"
+ },
+ {
+  "thread": "19014",
+  "skip": "log only as zip (cause: fake PSU)"
+ },
+ {
+  "thread": "13251",
+  "skip": "cause not confirmed"
+ },
+ {
+  "thread": "22776",
+  "skip": "log only as zip (cause: config max_power)"
+ },
+ {
+  "thread": "21738",
+  "skip": "cause not found (only error check relaxed)"
+ },
+ {
+  "thread": "18952",
+  "skip": "log only as zip; cause uncertain"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {"id": "R17", "fetched": true, "facts": [
+  "The hotend is an E3D Revo that is only a few months old, mounted on a V0 with an SKR board.",
+  "Sometimes when the hotend starts heating the power supply goes into a failsafe restart and the printer reboots.",
+  "It does not happen every time the hotend is heated.",
+  "It happens whether or not the bed is heating at the same time.",
+  "It happens no matter how the temperature is set: from OctoPrint, by starting a print, or from the V0 USB display.",
+  "It behaves as if the power supply detects a short.",
+  "Once the hotend has heated up and the print is running, I have not had any failed prints or faults.",
+  "I first suspected the screw terminals on the SKR board.",
+  "Unclipping and reclipping a connector in the hotend wiring seemed to make things return to normal for a while."
+ ]},
+ {"id": "R24", "fetched": true, "facts": [
+  "The printer is an LDO V0.1 upgraded to V0.2 with an SKR Pico board, built about three months ago.",
+  "It printed fine for about two months.",
+  "The printer stopped in the middle of an ABS print.",
+  "After rebooting, the log showed 'mcu 'mcu': Serial connection closed', 'Timeout on connect' and 'Wait for identify_response'.",
+  "Since then the extruder makes a really loud rattle when it should extrude.",
+  "When I command an extrude or retract the gears only twitch back and forth instead of turning.",
+  "Re-tightening all the screws did not help.",
+  "I took the extruder apart and checked the gears; nothing was stuck and they turn freely and smoothly by hand.",
+  "The motor still makes the noise when it runs detached from the toolhead.",
+  "Measured at the cable going to the toolhead, coil pins 1-2 read 2.3 ohms and pins 3-4 read 2.4 ohms.",
+  "When I plug the extruder motor directly into the SKR Pico it works correctly.",
+  "I do not have an oscilloscope to check the driver signals."
+ ]},
+ {"id": "H01", "fetched": true, "facts": [
+  "The printer is an Elegoo Neptune 4 Max running Klipper; it is my first printer.",
+  "I have had this problem for months.",
+  "The printer gets partway through bed levelling or printing and stops.",
+  "The error is 'Heater extruder not heating at expected rate'.",
+  "At the moment of the error the log shows target 210, temperature 184.9 and heater power at 100%.",
+  "The temperature graph shows lots of very fast temperature jumps before the heater temperature drops away.",
+  "I replaced the entire extruder/print head unit and the error still happens.",
+  "It does not happen at one fixed point; it happens partway through levelling or printing."
+ ]},
+ {"id": "H08", "fetched": true, "facts": [
+  "The printer is an LDO Voron Trident 300 kit with a Galileo extruder and Stealthburner toolhead.",
+  "I fully disassembled the printer, reprinted all parts in ASA and reassembled it up to the X gantry stage.",
+  "During the rebuild I installed the Trident pins mod and BFI idlers.",
+  "With the X joint fasteners left slightly loose, the gantry runs smoothly front to back.",
+  "When I tighten those fasteners lightly to moderately, the movement feels like the bearings are catching and not rolling along the Y rails.",
+  "The frame is square to within about 0.5 mm.",
+  "I have watched the usual YouTube de-racking videos.",
+  "The printer had an unresolved extrusion or bed-level problem before and sat unused for six months or more."
+ ]},
+ {"id": "H15", "fetched": true, "facts": [
+  "The printer is a fairly new Formbot Voron 2.4 350 with Clockwork 2 extruder, Stealthburner, Moons steppers and TMC2209 drivers.",
+  "The layer shift is in the +X and +Y direction and keeps drifting once it starts.",
+  "It can start on the 2nd layer or the 15th layer; there is no fixed layer.",
+  "I can hear skipping on at least one of the motors.",
+  "It worked fine for about 60 hours of printing and then started suddenly, and it happens every print since.",
+  "Raising run current from 1.0 A to 1.1 A and 1.2 A did not help.",
+  "With the bed at 100 C the motors run quite hot; heatsinks are installed on the drivers.",
+  "Belt tension checked with a spectrum analyzer and a frequency app seems OK.",
+  "I cleaned and re-lubed the X rail and the Y rails; the X carriage runs freely but does not fall under gravity.",
+  "Bending the cable chains and wires while moving X/Y did not provoke any fault.",
+  "Marking belt and motor positions showed the right (A) motor seems to be the one losing position.",
+  "The pulley grub screws were checked and re-Loctited, which did not fix it."
+ ]},
+ {"id": "H22", "fetched": true, "facts": [
+  "The printer is a Voron 0.1.",
+  "At first I loaded a printer.cfg for a Voron 0.2, which has the Z endstop at the bottom.",
+  "The problem appeared after I switched to the correct V0.1 printer.cfg.",
+  "During homing X and Y work fine.",
+  "The Z lead screw does not move during homing and there is no trigger on Z.",
+  "The Z motor only locks into hold at the end of homing.",
+  "STEPPER_BUZZ STEPPER=stepper_z produces no movement or buzz.",
+  "QUERY_ENDSTOPS reports x, y and z all open and the endstops respond correctly."
+ ]},
+ {"id": "H29", "fetched": true, "facts": [
+  "The printer is a new-build LDO Voron 0.2 with a Clockwork 2 extruder.",
+  "The hotend is a stock Revo Voron 40 W with the usual 104NT-4-R025H42G thermistor.",
+  "The toolhead board is an EBB36 connected by USB to the Raspberry Pi.",
+  "It runs up-to-date Danger Klipper.",
+  "On a just-powered-up cold machine Mainsail shows the extruder about 15 degrees above ambient.",
+  "The hotend reaches its target temperature and holds it stable.",
+  "After heating is switched off it cools back to about 15 degrees above ambient.",
+  "There is no PT1000 jumper installed on the toolhead board."
+ ]},
+ {"id": "H36", "fetched": true, "facts": [
+  "The extruder is a Galileo 2.",
+  "Everything was fine with ABS; the problem started when I switched to Polymaker PolyTerra PLA.",
+  "Extrusion is inconsistent and I hear clicking.",
+  "Replacing the complete hotend and nozzle did not help.",
+  "When I opened the extruder some of the gear teeth were filled with ground filament.",
+  "After cleaning the gears the first layer printed perfectly, then the problem came back with the teeth filled again.",
+  "I print at around 10k acceleration and 500 mm/s.",
+  "Filament runs from the spool through a PTFE tube to the extruder.",
+  "Turning the tension thumbscrew looser, or as tight as it would go, did not improve it.",
+  "PolyTerra PLA feels softer than other PLA brands or ABS."
+ ]},
+ {"id": "H43", "fetched": true, "facts": [
+  "I slice with OrcaSlicer using 2 walls and 15% cubic infill.",
+  "The slicer preview shows the part printing properly: walls then infill.",
+  "On the printer it prints the bottom layer first and then the walls.",
+  "Higher up the model it prints only one wall.",
+  "There is a gap between the walls and the infill.",
+  "Near the top of the model (a Cali dragon, at its head) the walls are missing completely and only infill prints.",
+  "The printer is a Voron V0 that was recently built.",
+  "I suspect my printer config because the slicer preview looks correct."
+ ]},
+ {"id": "H50", "fetched": true, "facts": [
+  "The printer is a Formbot Voron 0.1 kit printing Sunlu ABS.",
+  "It printed parts fine all day, then shifted on a two-part print.",
+  "The day before was similar: a few good prints, then repeated layer shifts on a three-part print.",
+  "It happens more with several parts on the bed than with a single part.",
+  "Reprinting the same two-part job the next morning printed fine.",
+  "Print quality is good apart from the shifts.",
+  "Print speeds are 240 mm/s or lower, travel 300 mm/s, acceleration 3000 mm/s^2 or lower.",
+  "Stepper run current is 0.75 A, calculated from the 1.5 A motor phase current rating.",
+  "I completed all setup and Ellis checks and the rails run smoothly.",
+  "The enclosure gets very hot when printing ABS.",
+  "With the back panel off, the motors are warm to the touch and get warmer over long printing sessions."
+ ]},
+ {"id": "H57", "fetched": true, "facts": [
+  "The part cooling fan randomly goes to 100% during a print even though I selected 0% cooling in the slicer.",
+  "The slicer is Ultimaker Cura 5.2.1.",
+  "I searched the G-code file and found no fan commands.",
+  "It does not happen on every print.",
+  "Recent prints under 2 hours have been fine.",
+  "It seems to happen on longer runs of 8 hours or more."
+ ]},
+ {"id": "H64", "fetched": true, "facts": [
+  "The printer is an Ender 3 V2 with a Creality 4.2.7 board running Klipper.",
+  "A few minutes into every print Klipper stops with 'Heater extruder not heating at expected rate'.",
+  "I replaced the thermistor and it did not help.",
+  "I replaced the heating element and it did not help.",
+  "The recorded temperatures look stable and close to target before the error.",
+  "The klippy log shows the MCU timing out right after the heater fault.",
+  "I have been searching for a fix for days without success."
+ ]},
+ {"id": "H71", "fetched": true, "facts": [
+  "The printer is an Ender 3 with an SKR Mini E3 V2.0 board, a Raspberry Pi 3B, a metal extruder and the stock hotend.",
+  "Under-extrusion is severe and uneven, not consistent, on both PLA and PETG.",
+  "Extruder calibration (100 mm test) gives roughly 100 mm.",
+  "Fitting new nozzles did not help.",
+  "Replacing the whole hotend assembly with fresh parts did not help.",
+  "The bowden tube is not clogged.",
+  "The bed is levelled, a new bed mesh was made and Z-offset was checked.",
+  "The problem appeared after switching from Marlin to Klipper, but going back to Marlin did not make it go away.",
+  "My test cube was PLA at 200 C nozzle, 50 C bed, 50 mm/s, 0.2 mm layers, sliced in Cura 5.3.",
+  "Printing PLA hotter (220 C) and slower (40 mm/s) made it even worse.",
+  "The slicer is set to 1.75 mm filament."
+ ]}
+]

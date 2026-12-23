@@ -1,0 +1,110 @@
+{
+ "id": "de38c65c",
+ "notes": [
+  "my nozzle is not working"
+ ],
+ "facts": {
+  "what_happens": "my nozzle is not working",
+  "fan_state": "No",
+  "noise": "No",
+  "flow_state": "Nothing at all",
+  "motor_behaviour": "Clicks / jumps back"
+ },
+ "measurements": {
+  "hotend_target_c": 210.0,
+  "hotend_actual_c": 209.0
+ },
+ "asked_ids": [
+  "what",
+  "flow",
+  "hot_behaviour",
+  "wiggle"
+ ],
+ "pending": [],
+ "dont_know": [],
+ "rounds": 1,
+ "status": "diagnosed",
+ "log": [
+  {
+   "time": "15:28:23",
+   "user": "my nozzle is not working",
+   "reply_type": "questions"
+  },
+  {
+   "time": "15:28:23",
+   "user": null,
+   "reply_type": "diagnosis"
+  }
+ ],
+ "last_hypotheses": [
+  {
+   "id": "nozzle",
+   "name": "Nozzle",
+   "score": 4.2,
+   "why": [
+    "the part you mentioned",
+    "matches the description",
+    "answer: Nothing at all",
+    "answer: Clicks / jumps back"
+   ]
+  },
+  {
+   "id": "heatbreak_ptfe",
+   "name": "Heatbreak and PTFE/bowden tube",
+   "score": 2.63,
+   "why": [
+    "connected upstream of Nozzle (heatbreak_ptfe --feeds_filament_to--> nozzle)",
+    "matches the description",
+    "answer: Nothing at all",
+    "answer: Clicks / jumps back"
+   ]
+  },
+  {
+   "id": "extruder_gears_guidler",
+   "name": "Extruder gears and guidler (idler arm)",
+   "score": 2.2,
+   "why": [
+    "upstream in the failure graph of Nozzle, Heatbreak and PTFE/bowden tube",
+    "answer: Nothing at all",
+    "answer: Clicks / jumps back"
+   ]
+  },
+  {
+   "id": "filament_material",
+   "name": "Filament (material condition)",
+   "score": 1.38,
+   "why": [
+    "connected upstream of Nozzle (filament_material --flows_through--> nozzle)",
+    "upstream in the failure graph of Nozzle, Heatbreak and PTFE/bowden tube"
+   ]
+  },
+  {
+   "id": "hotend_fan",
+   "name": "Hotend (heatsink) fan",
+   "score": 1.2,
+   "why": [
+    "matches the description",
+    "answer: No"
+   ]
+  }
+ ],
+ "last_calcs": [
+  {
+   "id": "hotend_gap",
+   "title": "Hotend temperature reached",
+   "formula": "gap = target - actual",
+   "result": "+1 C",
+   "expected": "within +/-5 C (Klipper hysteresis default 5 C, general engineering value, not in the project documents)",
+   "verdict": "ok",
+   "meaning": "Reaches the target.",
+   "points_to": [],
+   "source": "Klipper verify_heater defaults (general engineering value, not in the project documents)"
+  }
+ ],
+ "feedback": [
+  {
+   "time": "2026-11-06 15:28:23",
+   "verdict": "right"
+  }
+ ]
+}

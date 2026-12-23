@@ -1,0 +1,16 @@
+[
+"Study 1 cases: 58; parts to choose from: 28; real 30, constructed 28",
+"\nChance (3 random parts of 28): expected exact top-3 = 6.2 of 58 (10.7%); expected exact first = 2.1",
+"Most common parts in the labels: [('umbilical_wiring', 7), ('hotend_thermistor', 4), ('xy_motors_drivers', 4), ('firmware_config_macros', 4), ('extruder_motor', 3), ('hotend_heater', 3)]",
+"Frequency baseline, always the 3 most common parts (leave-one-out, fair): 7 of 58",
+"Frequency baseline, same 3 parts chosen with all labels known (optimistic upper bound): 15 of 58 (umbilical_wiring, hotend_thermistor, xy_motors_drivers)",
+"\n| Configuration | Exact top 3 | 95% CI (%) | p vs chance (one-sided binomial) | Exact first |",
+"|---|---|---|---|---|",
+"| M1 Qwen2.5 7B | 20/58 | 24\u201347 | 1.3e-06 | 13/58 |",
+"| M1 Llama 3.1 8B | 24/58 | 30\u201354 | 1.7e-09 | 13/58 |",
+"| M1 Mistral 7B | 30/58 | 39\u201364 | 1.1e-14 | 12/58 |",
+"| M3 cards, Qwen2.5 7B (reference) | 33/58 | 44\u201369 | 1.1e-17 | 19/58 |",
+"M1 Qwen2.5 7B, Real: exact top 3 9/30 (chance 3.2)",
+"M1 Qwen2.5 7B, Constructed: exact top 3 11/28 (chance 3.0)",
+"M1 Qwen gave fewer than 3 candidates in 17 of 58 cases"
+]

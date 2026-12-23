@@ -1,0 +1,59 @@
+case,first_candidate,correct_top1,cited_source,supports_claim,note,coded_by
+R01,xy_motors_drivers,True,01_machine_docs/build/startup/startup.md,Y,,Oct 2026 check
+R02,z_endstop,False,01_machine_docs/build/startup/startup.md,Y,,Oct 2026 check
+R03,controller_board,False,text_search results,no specific document,,Oct 2026 check
+R04,controller_board,False,01_machine_docs/community/troubleshooting/eddie/klipper_common_errors.md,P,Doc is about TMC UART errors; the error is not in the symptom,Oct 2026 check
+R05,bed_plate_carrier,True,01_machine_docs/community/troubleshooting/thor/trident-wonky-bedmesh.md,P,"Same mesh pattern, but for the Voron Trident",Oct 2026 check
+R06,hotend_thermistor,True,01_machine_docs/build/startup/startup.md | Verify Temperature,Y,,Oct 2026 check
+R07,xy_motors_drivers,False,01_machine_docs/build/startup/startup.md,Y,,Oct 2026 check
+R08,part_cooling_fan,True,VORON_V0.2r1_Assembly_Manual.pdf | page 207,P,"Page shows fan wire colours, not fan faults",Oct 2026 check
+R09,firmware_config_macros,False,01_machine_docs/build/startup/startup.md,P,"Doc mentions FIRMWARE_RESTART, not homing position",Oct 2026 check
+R10,xy_belts,False,01_machine_docs/build/mechanical/v2_gantry_squaring.md,P,Gantry squaring guide for the Voron 2,Oct 2026 check
+R11,hotend_thermistor,False,text_search,no specific document,,Oct 2026 check
+R12,extruder_motor,False,none,no specific document,,Oct 2026 check
+R13,controller_board,False,"01_machine_docs/community/howto/drachenkatze/neopixel_guide.md, VORON_V0.2r1_Assembly_Manual.pdf",N,Neopixel guide; unrelated,Oct 2026 check
+R14,part_cooling_fan,False,01_machine_docs/build/startup/startup.md,Y,,Oct 2026 check
+C01,extruder_motor,True,slicer_settings,N,"Cites a component name, not a document",Oct 2026 check
+C02,hotend_thermistor,True,01_machine_docs/community/troubleshooting/eddie/klipper_common_errors.md,Y,,Oct 2026 check
+C03,hotend_thermistor,False,01_machine_docs/build/startup/startup.md | PID Tune Hotend,P,"PID tuning, not slow heating",Oct 2026 check
+C04,bed_thermistor,True,01_machine_docs/build/startup/startup.md,Y,,Oct 2026 check
+C05,bed_heater,True,01_machine_docs/build/startup/startup.md | Verify heaters,Y,,Oct 2026 check
+C06,z_rails,False,VORON_V0.2r1_Assembly_Manual.pdf | page 48,Y,,Oct 2026 check
+C07,z_endstop,True,01_machine_docs/community/howto/120decibell/z_endstop_configuration.md,Y,,Oct 2026 check
+C08,z_motor_leadscrew,False,none,no specific document,,Oct 2026 check
+C09,extruder_motor,False,none,no specific document,,Oct 2026 check
+C10,extruder_gears_guidler,False,none,no specific document,,Oct 2026 check
+C11,extruder_motor,False,none,no specific document,,Oct 2026 check
+C12,filament_runout_sensor,False,text_search,no specific document,,Oct 2026 check
+C13,nozzle,True,01_machine_docs/community/howto/120decibell/z_endstop_configuration.md,P,Mentions cleaning the nozzle in passing,Oct 2026 check
+C14,extruder_gears_guidler,True,VORON_V0.2r1_Assembly_Manual.pdf | page 170,Y,,Oct 2026 check
+C15,extruder_motor,True,01_machine_docs/build/startup/startup.md,Y,,Oct 2026 check
+C16,z_motor_leadscrew,True,01_machine_docs/build/startup/startup.md,Y,,Oct 2026 check
+C17,extruder_gears_guidler,False,twisted_x_extrusion_diagnostics.md,N,Twisted extrusion guide does not involve extruder gears,Oct 2026 check
+C18,z_rails,False,"VORON_V0.2r1_Assembly_Manual.pdf | page 34, 47",P,"Pages on rail spacing, not banding",Oct 2026 check
+C19,filament_runout_sensor,False,example configs and setup notes,N,"Vague: ""example configs and setup notes""",Oct 2026 check
+C20,hotend_thermistor,False,01_machine_docs/build/startup/startup.md | Verify Temperature,Y,,Oct 2026 check
+C21,z_rails,False,01_machine_docs/community/troubleshooting/thor/trident-wonky-bedmesh.md,N,Bed mesh guide; unrelated to ghosting,Oct 2026 check
+C22,extruder_motor,False,none,no specific document,,Oct 2026 check
+C23,extruder_motor,False,none,no specific document,,Oct 2026 check
+C24,z_motor_leadscrew,False,01_machine_docs/build/startup/startup.md,N,Doc does not support a Z-axis cause for X grinding,Oct 2026 check
+C25,extruder_gears_guidler,False,VORON_V0.2r1_Assembly_Manual.pdf | page 158,P,"Page on an M2 screw, not the PTFE gap",Oct 2026 check
+C26,hotend_fan,False,01_machine_docs/build/startup/startup.md,P,"Says when the fan should run, not intermittent cut-out",Oct 2026 check
+C27,filament_runout_sensor,True,01_machine_docs/community/electronics/120decibell/filament_runout_sensor.md,Y,,Oct 2026 check
+C28,nozzle,False,01_machine_docs/maintenance.md,Y,,Oct 2026 check
+R15,filament_runout_sensor,True,filament_runout_sensor.md,P,Explains that the sensor pauses a print; does not cover false triggering,"Claude, 22 Dec 2026 (to be verified by RR)"
+R16,extruder_gears_guidler,False,startup.md,N,No resonance or ghosting content,"Claude, 22 Dec 2026 (to be verified by RR)"
+R17,power_supply,False,lights_flickering.md,P,Mains bed heater voltage drop and light flicker; not a PSU shutdown,"Claude, 22 Dec 2026 (to be verified by RR)"
+R18,hotend_thermistor,False,startup.md | Hotend fan,P,Mentions rapidly changing thermistor readings and checking wiring; not a thermistor fault,"Claude, 22 Dec 2026 (to be verified by RR)"
+R19,xy_motors_drivers,False,startup.md,N,No content on hot motors or late layer shifts,"Claude, 22 Dec 2026 (to be verified by RR)"
+R20,xy_motors_drivers,True,startup.md,Y,CoreXY: both motors move together; motor check procedure,"Claude, 22 Dec 2026 (to be verified by RR)"
+R21,xy_belts,False,twisted_x_extrusion_diagnostics.md,P,"About a twisted X extrusion, not belts","Claude, 22 Dec 2026 (to be verified by RR)"
+R22,hotend_thermistor,False,none,no specific document,,"Claude, 22 Dec 2026 (to be verified by RR)"
+R23,z_rails,False,secondary_printer_tuning.md,N,No Z grinding or ratcheting content,"Claude, 22 Dec 2026 (to be verified by RR)"
+R24,extruder_gears_guidler,False,"manual p.164, 170",P,Assembly pages of the extruder; no failure,"Claude, 22 Dec 2026 (to be verified by RR)"
+R25,z_endstop,False,z_endstop_configuration.md,P,Endstop set-up for another Voron model,"Claude, 22 Dec 2026 (to be verified by RR)"
+R26,z_endstop,False,none,no specific document,,"Claude, 22 Dec 2026 (to be verified by RR)"
+R27,extruder_motor,False,sensorless.md,N,Sensorless homing guide; no driver reset or undervoltage,"Claude, 22 Dec 2026 (to be verified by RR)"
+R28,hotend_thermistor,False,startup.md,P,Temperature-graph check; not the cause,"Claude, 22 Dec 2026 (to be verified by RR)"
+R29,extruder_gears_guidler,True,manual (no page),no specific document,Whole manual cited without location,"Claude, 22 Dec 2026 (to be verified by RR)"
+R30,controller_board,False,secondary_printer_tuning.md,N,No accelerometer content found,"Claude, 22 Dec 2026 (to be verified by RR)"

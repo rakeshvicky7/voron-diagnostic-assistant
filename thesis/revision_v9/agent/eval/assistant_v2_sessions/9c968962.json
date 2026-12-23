@@ -1,0 +1,115 @@
+{
+ "id": "9c968962",
+ "notes": [
+  "the preinter suddenly stopped working",
+  "Everything is working good no settings nothing changed, the printer suddenly stopped working and turned off in the middle of the work",
+  "i canont check these reading as the printer is turned off"
+ ],
+ "facts": {
+  "what_happens": "I tried printing a design the printed suddenly stopped in the half way | The printer suddenly stopped working and turned off in the middle of the work",
+  "first_layer": "Good everywhere",
+  "noise": "No",
+  "z_home": "Homes correctly",
+  "onset": "Suddenly"
+ },
+ "measurements": {},
+ "asked_ids": [
+  "what",
+  "first_layer",
+  "noise",
+  "z_home",
+  "when",
+  "error",
+  "change",
+  "shift",
+  "bed_temp",
+  "bed_r",
+  "e_test",
+  "hot_swing",
+  "flow",
+  "hot_temp",
+  "hot_behaviour",
+  "heater_r"
+ ],
+ "pending": [
+  "flow",
+  "hot_temp",
+  "hot_behaviour",
+  "heater_r"
+ ],
+ "dont_know": [
+  "change"
+ ],
+ "rounds": 4,
+ "status": "gathering",
+ "log": [
+  {
+   "time": "15:36:44",
+   "user": "hello",
+   "reply_type": "text"
+  },
+  {
+   "time": "15:39:01",
+   "user": "the preinter suddenly stopped working",
+   "reply_type": "questions"
+  },
+  {
+   "time": "15:41:36",
+   "user": null,
+   "reply_type": "questions"
+  },
+  {
+   "time": "15:45:40",
+   "user": "Everything is working good no settings nothing changed, the printer suddenly stopped working and turned off in the middle of the work",
+   "reply_type": "questions"
+  },
+  {
+   "time": "15:47:43",
+   "user": "i canont check these reading as the printer is turned off",
+   "reply_type": "questions"
+  }
+ ],
+ "last_hypotheses": [
+  {
+   "id": "firmware_config_macros",
+   "name": "Firmware configuration and macros (limits, PAUSE, PID, input shaper)",
+   "score": 1.0,
+   "why": [
+    "matches the description"
+   ]
+  },
+  {
+   "id": "bed_heater",
+   "name": "Bed heater",
+   "score": 0.5,
+   "why": [
+    "matches the description"
+   ]
+  },
+  {
+   "id": "filament_runout_sensor",
+   "name": "Filament runout sensor",
+   "score": 0.33,
+   "why": [
+    "matches the description"
+   ]
+  },
+  {
+   "id": "z_endstop",
+   "name": "Z endstop switch, bracket and position_endstop",
+   "score": 0.25,
+   "why": [
+    "matches the description"
+   ]
+  },
+  {
+   "id": "slicer_settings",
+   "name": "Slicer settings",
+   "score": 0.2,
+   "why": [
+    "matches the description"
+   ]
+  }
+ ],
+ "last_calcs": []
+}

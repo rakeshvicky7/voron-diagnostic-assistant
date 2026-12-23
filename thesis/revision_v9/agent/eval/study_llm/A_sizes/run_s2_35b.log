@@ -1,0 +1,53 @@
+P01 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': '', 'R_top3': 'hotend_fan umbilical_wiring heatbreak_ptfe', 'secs': 91}
+P02 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': '', 'R_top3': 'hotend_thermistor umbilical_wiring', 'secs': 43}
+P03 {'graph': 2, 'R': 3, 'graph+R': 3, 'graph+G': '', 'R_top3': 'extruder_gears_guidler filament_material extruder_motor', 'secs': 88}
+P04 {'graph': 3, 'R': 1, 'graph+R': 1, 'graph+G': '', 'R_top3': 'firmware_config_macros extruder_motor extruder_gears_guidler', 'secs': 67}
+P05 {'graph': 1, 'R': 2, 'graph+R': 1, 'graph+G': '', 'R_top3': 'power_supply host_computer dc_power_wiring', 'secs': 72}
+P06 {'graph': 1, 'R': 2, 'graph+R': 1, 'graph+G': '', 'R_top3': 'hotend_fan umbilical_wiring hotend_thermistor', 'secs': 71}
+P07 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': '', 'R_top3': 'firmware_config_macros z_endstop bed_plate_carrier', 'secs': 76}
+P08 {'graph': 4, 'R': 5, 'graph+R': None, 'graph+G': '', 'R_top3': 'umbilical_wiring slicer_settings extruder_motor', 'secs': 100}
+P09 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': '', 'R_top3': 'xy_belts xy_motors_drivers xy_pulleys_idlers', 'secs': 79}
+P10 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': '', 'R_top3': 'xy_belts xy_pulleys_idlers x_linear_rail', 'secs': 52}
+P11 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': '', 'R_top3': 'xy_belts xy_pulleys_idlers', 'secs': 34}
+P12 {'graph': 1, 'R': 5, 'graph+R': 1, 'graph+G': '', 'R_top3': 'dc_power_wiring power_supply umbilical_wiring', 'secs': 103}
+P13 {'graph': 4, 'R': None, 'graph+R': 4, 'graph+G': '', 'R_top3': 'z_motor_leadscrew z_rails x_linear_rail', 'secs': 58}
+P14 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': '', 'R_top3': 'z_motor_leadscrew z_rails', 'secs': 42}
+P15 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': '', 'R_top3': 'umbilical_wiring controller_board', 'secs': 60}
+R01 {'graph': 1, 'R': 3, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'firmware_config_macros xy_belts xy_motors_drivers', 'secs': 70}
+R02 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'firmware_config_macros controller_board', 'secs': 65}
+R03 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'firmware_config_macros', 'secs': 41}
+R04 {'graph': 2, 'R': 4, 'graph+R': 4, 'graph+G': 2, 'R_top3': 'umbilical_wiring controller_board dc_power_wiring', 'secs': 67}
+R05 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'bed_plate_carrier z_motor_leadscrew z_endstop', 'secs': 70}
+R06 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'hotend_thermistor firmware_config_macros umbilical_wiring', 'secs': 59}
+R07 {'graph': 3, 'R': None, 'graph+R': 3, 'graph+G': 3, 'R_top3': 'xy_belts xy_pulleys_idlers toolhead', 'secs': 63}
+R08 {'graph': 1, 'R': 2, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'umbilical_wiring part_cooling_fan', 'secs': 45}
+R09 {'graph': 3, 'R': 2, 'graph+R': 1, 'graph+G': 5, 'R_top3': 'firmware_config_macros xy_motors_drivers', 'secs': 60}
+R10 {'graph': 1, 'R': 4, 'graph+R': 3, 'graph+G': 1, 'R_top3': 'z_motor_leadscrew z_rails bed_plate_carrier', 'secs': 86}
+R11 {'graph': 1, 'R': 2, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'hotend_fan umbilical_wiring hotend_thermistor', 'secs': 59}
+R12 {'graph': 5, 'R': None, 'graph+R': None, 'graph+G': None, 'R_top3': 'x_linear_rail xy_belts z_motor_leadscrew', 'secs': 81}
+R13 {'graph': 2, 'R': 2, 'graph+R': 3, 'graph+G': 2, 'R_top3': 'dc_power_wiring power_supply controller_board', 'secs': 71}
+R14 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'umbilical_wiring part_cooling_fan hotend_fan', 'secs': 71}
+C01 {'graph': 2, 'R': 4, 'graph+R': 4, 'graph+G': 2, 'R_top3': 'slicer_settings nozzle filament_material', 'secs': 74}
+C02 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'hotend_thermistor umbilical_wiring hotend_fan', 'secs': 55}
+C03 {'graph': 1, 'R': 2, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'hotend_fan hotend_heater firmware_config_macros', 'secs': 64}
+C04 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'bed_thermistor controller_board bed_heater', 'secs': 51}
+C05 {'graph': 2, 'R': 1, 'graph+R': 2, 'graph+G': 1, 'R_top3': 'bed_heater bed_thermal_fuse bed_thermistor', 'secs': 63}
+C06 {'graph': 5, 'R': 2, 'graph+R': 3, 'graph+G': 5, 'R_top3': 'firmware_config_macros z_endstop bed_plate_carrier', 'secs': 75}
+C07 {'graph': 2, 'R': 2, 'graph+R': 1, 'graph+G': 4, 'R_top3': 'bed_plate_carrier z_endstop z_motor_leadscrew', 'secs': 65}
+C08 {'graph': 3, 'R': 3, 'graph+R': 3, 'graph+G': 1, 'R_top3': 'xy_pulleys_idlers xy_motors_drivers xy_belts', 'secs': 73}
+C09 {'graph': 2, 'R': 1, 'graph+R': 2, 'graph+G': 1, 'R_top3': 'xy_pulleys_idlers xy_motors_drivers xy_belts', 'secs': 67}
+C10 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'xy_motors_drivers xy_belts x_linear_rail', 'secs': 56}
+C11 {'graph': 1, 'R': 2, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'hotend_fan part_cooling_fan slicer_settings', 'secs': 66}
+C12 {'graph': 1, 'R': 1, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'hotend_fan extruder_motor extruder_gears_guidler', 'secs': 72}
+C13 {'graph': 1, 'R': 2, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'filament_material nozzle hotend_fan', 'secs': 68}
+C14 {'graph': 1, 'R': 2, 'graph+R': 1, 'graph+G': 1, 'R_top3': 'hotend_fan extruder_gears_guidler heatbreak_ptfe', 'secs': 79}
+# Arm R: the model reasons with the whole printer knowledge (dev, 43 cases)
+
+Model: qwen3.5:35b; variant: facts=False, critique=self, think=0; knowledge pack in every call (about 14,000 tokens). The model answered 43/43 cases. Self-critique revised the ranking in 25 cases; it judged the message 'enough' in 3 cases. Total time 48 min.
+
+| Method | Right first | Within 2 checks | Top 3 |
+|---|---|---|---|
+| Symptom graph alone (thesis) | 28/43 (65 %) | 35/43 (81 %) | 39/43 (91 %) |
+| Arm R: model reasoning with full knowledge | 20/43 (47 %) | 32/43 (74 %) | 35/43 (81 %) |
+| Symptom graph + R boost | 30/43 (70 %) | 32/43 (74 %) | 38/43 (88 %) |
+| Symptom graph + arm G boost (n=28) | 20/28 (71 %) | 23/28 (82 %) | 24/28 (86 %) |

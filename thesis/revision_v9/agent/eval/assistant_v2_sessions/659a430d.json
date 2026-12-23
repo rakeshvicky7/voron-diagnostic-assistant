@@ -1,0 +1,100 @@
+{
+ "id": "659a430d",
+ "notes": [
+  "my prints have layer shifts after the first layer with clicking"
+ ],
+ "facts": {
+  "what_happens": "my prints have layer shifts after the first layer with clicking",
+  "when": "Right after the first layer",
+  "problem_kind": "Movement problem (layer shift, noise, crash)"
+ },
+ "measurements": {},
+ "asked_ids": [
+  "shift"
+ ],
+ "pending": [
+  "shift"
+ ],
+ "dont_know": [],
+ "rounds": 1,
+ "status": "gathering",
+ "log": [
+  {
+   "time": "19:11:47",
+   "user": "my prints have layer shifts after the first layer with clicking",
+   "reply_type": "questions",
+   "secs": 0.0
+  }
+ ],
+ "last_hypotheses": [
+  {
+   "id": "xy_motors_drivers",
+   "name": "XY (A/B) motors and TMC2209 drivers",
+   "p": 0.332,
+   "score": 0.332,
+   "why": [
+    "upstream in the failure graph of XY (A/B) belts, XY pulleys and idlers",
+    "your answer: Movement problem (layer shift, noise, crash)",
+    "your answer: Right after the first layer",
+    "calculation: What changes after the first layer (Voron slicer profile) = head moves 4.2x faster; kinetic energy of the head ~17x (E = m v^2 / 2); acceleration x1.0; heater load slightly lower"
+   ]
+  },
+  {
+   "id": "xy_belts",
+   "name": "XY (A/B) belts",
+   "p": 0.096,
+   "score": 0.096,
+   "why": [
+    "matches the description",
+    "your answer: Movement problem (layer shift, noise, crash)"
+   ]
+  },
+  {
+   "id": "xy_pulleys_idlers",
+   "name": "XY pulleys and idlers",
+   "p": 0.084,
+   "score": 0.084,
+   "why": [
+    "matches the description",
+    "your answer: Movement problem (layer shift, noise, crash)"
+   ]
+  },
+  {
+   "id": "x_linear_rail",
+   "name": "X linear rail (MGN7)",
+   "p": 0.069,
+   "score": 0.069,
+   "why": [
+    "your answer: Movement problem (layer shift, noise, crash)"
+   ]
+  },
+  {
+   "id": "y_linear_rails",
+   "name": "Y linear rails",
+   "p": 0.069,
+   "score": 0.069,
+   "why": [
+    "your answer: Movement problem (layer shift, noise, crash)"
+   ]
+  }
+ ],
+ "last_calcs": [
+  {
+   "id": "layer2",
+   "title": "What changes after the first layer (Voron slicer profile)",
+   "formula": "speed 30 -> 100-125 mm/s; acceleration capped by max_accel 2000; part fan off until layer 4; bed 100 -> 90 C",
+   "result": "head moves 4.2x faster; kinetic energy of the head ~17x (E = m v^2 / 2); acceleration x1.0; heater load slightly lower",
+   "expected": "a fault that starts exactly here is triggered by motion/vibration, not by heating or the part fan",
+   "verdict": "info",
+   "meaning": "At layer 2 the head moves about 4x faster, so the frame and cables shake much more; the part fan is still off and the bed needs less power. A stop at this moment points to a connection that opens under vibration (power plug, crimps, toolhead cable) or to motion overload, not to overheating.",
+   "points_to": [
+    "mains_power_input",
+    "dc_power_wiring",
+    "umbilical_wiring",
+    "xy_motors_drivers"
+   ],
+   "source": "Slicer profile Voron_V0_DD.ini:94; Slicer profile Voron_V0_DD.ini:112; Slicer profile Voron_V0_DD.ini:31; bigtreetech-skr-pico-v1.0.cfg:44 max_accel",
+   "keys": []
+  }
+ ]
+}

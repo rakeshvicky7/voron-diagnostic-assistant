@@ -1,0 +1,165 @@
+{
+ "id": "070627bc",
+ "notes": [
+  "can you help in repairing my 3d printer",
+  "the bed is not moving properly",
+  "how to repair this"
+ ],
+ "facts": {
+  "machine": "Yes, my Voron 0.2 3D printer",
+  "problem_kind": "Movement problem (layer shift, noise, crash)",
+  "what_happens": "the bed is not moving properly",
+  "shift_axis": "Y only",
+  "move_by_hand": "Rough or tight in X",
+  "noise": "Squeaking",
+  "when": "Only when the head moves"
+ },
+ "measurements": {},
+ "asked_ids": [
+  "kind",
+  "shift",
+  "by_hand",
+  "noise",
+  "axis_test",
+  "when"
+ ],
+ "pending": [],
+ "dont_know": [
+  "axis_test"
+ ],
+ "rounds": 6,
+ "status": "diagnosed",
+ "log": [
+  {
+   "time": "23:23:49",
+   "user": "hello",
+   "reply_type": "text",
+   "secs": 0.0
+  },
+  {
+   "time": "23:24:37",
+   "user": "can you help in repairing my 3d printer ",
+   "reply_type": "questions",
+   "secs": 28.8
+  },
+  {
+   "time": "23:27:04",
+   "user": null,
+   "reply_type": "questions",
+   "secs": 88.8
+  },
+  {
+   "time": "23:30:43",
+   "user": "the bed is not moving properly",
+   "reply_type": "questions",
+   "secs": 116.4
+  },
+  {
+   "time": "23:31:17",
+   "user": null,
+   "reply_type": "questions",
+   "secs": 18.7
+  },
+  {
+   "time": "23:32:24",
+   "user": null,
+   "reply_type": "questions",
+   "secs": 19.5
+  },
+  {
+   "time": "23:33:06",
+   "user": null,
+   "reply_type": "questions",
+   "secs": 16.2
+  },
+  {
+   "time": "23:34:04",
+   "user": null,
+   "reply_type": "questions",
+   "secs": 15.9
+  },
+  {
+   "time": "23:35:02",
+   "user": null,
+   "reply_type": "diagnosis",
+   "secs": 15.5
+  },
+  {
+   "time": "23:35:57",
+   "user": null,
+   "reply_type": "explain",
+   "secs": 54.4
+  },
+  {
+   "time": "23:37:39",
+   "user": "how to repair this",
+   "reply_type": "diagnosis",
+   "secs": 102.4
+  },
+  {
+   "time": "23:38:40",
+   "user": null,
+   "reply_type": "explain",
+   "secs": 59.9
+  }
+ ],
+ "clarified": true,
+ "last_hypotheses": [
+  {
+   "id": "y_linear_rails",
+   "name": "Y linear rails",
+   "p": 0.329,
+   "score": 0.329,
+   "why": [
+    "your answer: Y only",
+    "your answer: Squeaking",
+    "your answer: Movement problem (layer shift, noise, crash)"
+   ]
+  },
+  {
+   "id": "x_linear_rail",
+   "name": "X linear rail (MGN7)",
+   "p": 0.196,
+   "score": 0.196,
+   "why": [
+    "your answer: Squeaking",
+    "your answer: Rough or tight in X",
+    "your answer: Movement problem (layer shift, noise, crash)"
+   ]
+  },
+  {
+   "id": "xy_pulleys_idlers",
+   "name": "XY pulleys and idlers",
+   "p": 0.179,
+   "score": 0.179,
+   "why": [
+    "model reading all part cards: connected: XY pulleys and idlers (drives) \u2192 Bed plate, carrier and tramming screws",
+    "your answer: Y only",
+    "your answer: Rough or tight in X",
+    "your answer: Movement problem (layer shift, noise, crash)"
+   ]
+  },
+  {
+   "id": "bed_plate_carrier",
+   "name": "Bed plate, carrier and tramming screws",
+   "p": 0.165,
+   "score": 0.165,
+   "why": [
+    "model reading all part cards: bed not level or tramming screws loose gives first layer height changes from edge to centre",
+    "the part you mentioned",
+    "matches the description"
+   ]
+  },
+  {
+   "id": "z_motor_leadscrew",
+   "name": "Z motor and lead screw",
+   "p": 0.03,
+   "score": 0.03,
+   "why": [
+    "connected upstream of Bed plate, carrier and tramming screws (z_motor_leadscrew --moves--> bed_plate_carrier)",
+    "your answer: Movement problem (layer shift, noise, crash)"
+   ]
+  }
+ ],
+ "last_calcs": []
+}

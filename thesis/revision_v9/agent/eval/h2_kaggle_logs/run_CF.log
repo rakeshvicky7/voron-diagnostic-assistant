@@ -1,0 +1,73 @@
+  embedding 158 items for index CF (one-time)...
+CF R01 ['xy_belts', 'xy_motors_drivers', 'extruder_gears_guidler'] strict3
+CF R02 ['firmware_config_macros', 'xy_motors_drivers', 'z_endstop'] strict3
+CF R03 ['controller_board', 'host_computer', 'power_supply'] miss
+CF R04 ['controller_board', 'firmware_config_macros', 'hotend_heater'] miss
+CF R05 ['bed_plate_carrier', 'z_rails', 'bed_heater'] strict3
+CF R06 ['hotend_heater', 'hotend_thermistor'] strict3
+CF R07 ['xy_belts', 'x_linear_rail', 'toolhead'] miss
+CF R08 ['part_cooling_fan', 'umbilical_wiring', 'hotend_thermistor'] strict3
+CF R09 ['toolhead', 'x_linear_rail', 'extruder_motor'] miss
+CF R10 ['xy_belts', 'toolhead', 'xy_pulleys_idlers'] top3
+CF R11 ['hotend_heater', 'hotend_thermistor', 'extruder_motor'] top3
+CF R12 ['xy_belts', 'bed_plate_carrier', 'toolhead'] miss
+CF R13 ['controller_board', 'power_supply', 'host_computer'] strict3
+CF R14 ['part_cooling_fan', 'hotend_fan'] top3
+CF C01 ['nozzle', 'heatbreak_ptfe', 'extruder_gears_guidler'] top3
+CF C02 ['hotend_thermistor', 'hotend_heater', 'umbilical_wiring'] strict3
+CF C03 ['hotend_heater', 'hotend_thermistor', 'bed_heater'] strict3
+CF C04 ['bed_thermistor', 'controller_board', 'power_supply'] strict3
+CF C05 ['bed_heater', 'bed_thermistor', 'bed_plate_carrier'] strict3
+CF C06 ['bed_heater', 'bed_plate_carrier', 'z_endstop'] strict3
+CF C07 ['toolhead', 'bed_plate_carrier', 'z_rails'] miss
+CF C08 ['extruder_motor', 'z_motor_leadscrew', 'xy_motors_drivers'] miss
+CF C09 ['xy_motors_drivers', 'extruder_motor', 'xy_belts'] top3
+CF C10 ['xy_belts', 'extruder_gears_guidler', 'xy_motors_drivers'] strict3
+CF C11 ['part_cooling_fan', 'hotend_fan', 'heatbreak_ptfe'] strict3
+CF C12 ['extruder_motor', 'extruder_gears_guidler', 'heatbreak_ptfe'] top3
+CF C13 ['nozzle', 'heatbreak_ptfe', 'filament_material'] strict3
+CF C14 ['hotend_fan', 'heatbreak_ptfe', 'filament_material'] miss
+CF C15 ['extruder_motor', 'extruder_gears_guidler', 'filament_material'] strict3
+CF C16 ['z_motor_leadscrew', 'z_endstop'] strict3
+CF C17 ['toolhead', 'xy_belts', 'xy_pulleys_idlers'] miss
+CF C18 ['z_rails', 'y_linear_rails', 'x_linear_rail'] top3
+CF C19 ['host_computer', 'controller_board', 'filament_runout_sensor'] miss
+CF C20 ['hotend_heater', 'hotend_thermistor', 'extruder_motor'] strict3
+CF C21 ['firmware_config_macros', 'extruder_gears_guidler', 'nozzle'] top3
+CF C22 ['extruder_motor', 'extruder_gears_guidler', 'filament_material'] top3
+CF C23 ['hotend_heater', 'extruder_motor', 'extruder_gears_guidler'] top3
+CF C24 ['x_linear_rail', 'toolhead', 'xy_motors_drivers'] top3
+CF C25 ['heatbreak_ptfe', 'nozzle', 'hotend_heater'] strict3
+CF C26 ['umbilical_wiring', 'hotend_fan', 'part_cooling_fan'] strict3
+CF C27 ['filament_runout_sensor', 'firmware_config_macros', 'extruder_gears_guidler'] strict3
+CF C28 ['filament_material', 'nozzle', 'extruder_gears_guidler'] strict3
+CF R15 ['filament_runout_sensor', 'extruder_gears_guidler', 'firmware_config_macros'] strict3
+CF R16 ['y_linear_rails', 'xy_belts'] top3
+CF R17 ['power_supply', 'hotend_heater', 'controller_board'] strict3
+CF R18 ['hotend_thermistor', 'hotend_fan', 'umbilical_wiring'] strict3
+CF R19 ['xy_motors_drivers', 'xy_belts'] top3
+CF R20 ['xy_motors_drivers', 'z_motor_leadscrew', 'xy_belts'] strict3
+CF R21 ['x_linear_rail', 'xy_belts'] miss
+CF R22 ['hotend_heater', 'heatbreak_ptfe', 'extruder_motor'] top3
+CF R23 ['z_motor_leadscrew', 'z_endstop'] strict3
+CF R24 ['extruder_gears_guidler', 'extruder_motor', 'filament_runout_sensor'] top3
+CF R25 ['z_endstop', 'z_motor_leadscrew', 'z_rails'] strict3
+CF R26 ['x_linear_rail', 'xy_motors_drivers', 'toolhead'] top3
+CF R27 ['extruder_motor', 'xy_motors_drivers', 'extruder_gears_guidler'] top3
+CF R28 ['hotend_thermistor', 'hotend_heater', 'umbilical_wiring'] strict3
+CF R29 ['extruder_gears_guidler', 'filament_material', 'extruder_motor'] strict3
+CF R30 ['firmware_config_macros', 'controller_board', 'umbilical_wiring'] top3
+# H2 control: component cards (C) vs the same facts as flat passages (CF)
+
+Model qwen2.5:7b-instruct; 58 paired cases (Study 1 test set); both arms run in the same session. Pre-registration: eval/h2_control_prereg.md.
+
+| Endpoint | C | CF | C only / CF only | exact McNemar p | CF - C (95% CI, Newcombe) |
+|---|---|---|---|---|---|
+| **Top-3, primary only (primary endpoint)** | 33/58 | 29/58 | 8 / 4 | 0.388 | -6.9 pts (-17.9 to +4.5) |
+| Top-3 with accepted alternatives | 45/58 | 47/58 | 5 / 7 | 0.774 | +3.4 pts (-8.4 to +15.3) |
+| Top-1 (primary) | 19/58 | 20/58 | 5 / 6 | 1.000 | +1.7 pts (-9.3 to +12.7) |
+
+Answers without a valid component id: C 0, CF 0.
+
+Reading: a difference near zero means that, with identical content, organising the facts by component did not change accuracy;
+a clear advantage for C would support H2 (structure matters beyond content).

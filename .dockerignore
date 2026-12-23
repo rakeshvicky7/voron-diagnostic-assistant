@@ -20,3 +20,6 @@ data/indexes/emb_D_*
 data/indexes/emb_V2_nomic-embed-text.npy
 thesis
 docs
+
+# thesis revision data (not needed by the web app)
+thesis/revision_v9

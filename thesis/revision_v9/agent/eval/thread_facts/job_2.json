@@ -1,0 +1,80 @@
+[
+ {
+  "id": "R17",
+  "source": "https://forum.vorondesign.com/threads/233",
+  "opener": "Sometimes when the hotend starts heating the whole power supply switches off and the printer restarts.",
+  "cause_to_leave_out": "Heater cable broken/shorting at its connector"
+ },
+ {
+  "id": "R24",
+  "source": "https://forum.vorondesign.com/threads/1344",
+  "opener": "Print stopped mid-way; afterwards the extruder makes a loud rattle and the gears only twitch back and forth instead of turning.",
+  "cause_to_leave_out": "Faulty harness cable between toolhead PCB and frame PCB"
+ },
+ {
+  "id": "H01",
+  "source": "https://klipper.discourse.group/t/heater-extruder-not-heating-at-expected-rate-on-elegoo-neptune-4-max/22884",
+  "opener": "Prints keep stopping with 'Heater extruder not heating at expected rate'. I already replaced the whole extruder unit and it still happens.",
+  "cause_to_leave_out": "broken ground wire about 3 inches from the toolhead connector"
+ },
+ {
+  "id": "H08",
+  "source": "https://forum.vorondesign.com/threads/de-racking-trident-gantry.1509/",
+  "opener": "When I push the gantry by hand along Y it feels tight and catches in places.",
+  "cause_to_leave_out": "carriage bearings catch on the Y rails because the gantry is racked"
+ },
+ {
+  "id": "H15",
+  "source": "https://forum.vorondesign.com/threads/layer-shift-x-y-v2-4-formbot-kit.799/",
+  "opener": "Severe and continuous layer shift in +x and +y after a couple of layers. It can start on the 2nd or the 15th layer, and once it starts it keeps drifting. I can hear skipping where the belt skips on one of the motors. It worked fine for 60 hours and started suddenly.",
+  "cause_to_leave_out": "belt routed wrongly in the belt path"
+ },
+ {
+  "id": "H22",
+  "source": "https://forum.vorondesign.com/threads/no-stepper_buzz-stepper-stepper_z-activities.1156/",
+  "opener": "The lead screw for the Z axis is not moving during homing. X and Y work fine. The Z motor only goes into hold at the end of the homing and does not buzz in the stepper test. The endstops read correctly.",
+  "cause_to_leave_out": "firmware version"
+ },
+ {
+  "id": "H29",
+  "source": "https://forum.vorondesign.com/threads/reported-temp-of-cold-hotend-is-15%C2%BA-above-ambient.2013/",
+  "opener": "The web interface reports a hotend temperature about 15 degrees above room temperature on a cold machine that was just powered up. The hotend reaches its target and is stable, but after heating is off it cools down to 15 degrees above ambient again.",
+  "cause_to_leave_out": "wrong pullup_resistor value for the thermistor in printer.cfg"
+ },
+ {
+  "id": "H36",
+  "source": "https://forum.vorondesign.com/threads/galileo2-pla-issue.1490/",
+  "opener": "Since I switched from ABS to PLA the extrusion is inconsistent and I hear clicking. I replaced the hotend and nozzle without improvement. When I open the extruder the gear teeth are filled with ground filament.",
+  "cause_to_leave_out": "tension screw insert faulty, too little grip on the filament"
+ },
+ {
+  "id": "H43",
+  "source": "https://forum.vorondesign.com/threads/printing-problems.1568/",
+  "opener": "The slicer preview shows 2 walls and 15% cubic infill printed normally, but on the printer the part prints bottom first and then walls, only one wall comes out, and there is a gap between walls and infill. Near the top of the model (a Cali dragon) the walls are missing completely and only infill prints.",
+  "cause_to_leave_out": "The G-code produced by the OrcaSlicer setup was faulty; the same model sliced in Cura printed correctly."
+ },
+ {
+  "id": "H50",
+  "source": "https://forum.vorondesign.com/threads/occasional-layer-shifting-caused-by-heat.548/",
+  "opener": "I get occasional layer shifts on my V0.1 printing ABS: several good prints, then repeated shifts on later prints, more often with several parts on the bed. Speeds are at most 240 mm/s with 3000 mm/s² acceleration, stepper run current is 0.75 A from the motor rating, rails run smoothly, and everything in the Ellis checks looks fine.",
+  "cause_to_leave_out": "The A/B stepper motors (low temperature rating) were overheating inside the hot enclosure and electronics bay, causing skipped steps."
+ },
+ {
+  "id": "H57",
+  "source": "https://forum.vorondesign.com/threads/what-else-might-cause-the-parts-cooling-fan-to-randomly-turn-on-to-100.246/",
+  "opener": "The part cooling fan sometimes jumps to 100% during a print even though I set 0% cooling in the slicer. I searched the G-code and found no fan commands. It seems to happen mostly on long prints of 8 hours or more.",
+  "cause_to_leave_out": "Cura's experimental Bridging option was turning the part cooling fan to full speed on bridges."
+ },
+ {
+  "id": "H64",
+  "source": "https://klipper.discourse.group/t/another-one-heater-extruder-not-heating-at-expected-rate/24057",
+  "opener": "A few minutes into every print, Klipper stops with \"Heater extruder not heating at expected rate\". I already put in a new thermistor and a new heating element and still get the same error, even though the temperature curve looks stable to me.",
+  "cause_to_leave_out": "A USB webcam on the host broke host-to-MCU communication, so temperature updates were missed and the heater check tripped."
+ },
+ {
+  "id": "H71",
+  "source": "https://klipper.discourse.group/t/severe-undextrusion-problem/8067",
+  "opener": "I have severe, uneven under-extrusion with both PLA and PETG. The extruder calibration gives roughly 100 mm, and I fitted new nozzles, a whole new hotend assembly, checked the bowden tube for blockages and confirmed 1.75 mm filament in the slicer. Printing hotter and slower made it worse, and the problem also shows up when I go back to the old firmware.",
+  "cause_to_leave_out": "The extruder drive gear was worn or faulty and did not grip the filament properly."
+ }
+]

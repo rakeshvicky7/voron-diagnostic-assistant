@@ -1,0 +1,409 @@
+[
+ {
+  "id": "H40",
+  "part": "mains_power_input",
+  "ok": [
+   "mains_power_input",
+   "power_supply"
+  ],
+  "evidence": "high (poster confirmed the bad switch was the fault and the printer powers up after replacing it)",
+  "machine": "Voron V0.2r1 (Formbot kit)",
+  "source": "https://forum.vorondesign.com/threads/meanwell-lrs-150-24-failure.1828/",
+  "cause": "The IEC power inlet/switch module was damaged and open on the neutral side, so no AC reached the PSU.",
+  "opener": "My V0.2 was running fine, but after I moved it and plugged it back in there is 0 V on the +V terminal of the Meanwell 24 V supply and its green LED stays off. I didn't see any smoke, but there's a smell like cooked epoxy. I swapped in a brand-new PSU and it does exactly the same thing."
+ },
+ {
+  "id": "H41",
+  "part": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros",
+   "controller_board"
+  ],
+  "evidence": "high (poster confirmed the fix worked)",
+  "machine": "Voron 0.2 (Siboor kit, Mellow board)",
+  "source": "https://forum.vorondesign.com/threads/crooked-prints.1637/",
+  "cause": "The A/B stepper sections were missing step_pulse_duration: 0.000001, which the Mellow board needs, so steps were lost.",
+  "opener": "Some prints come out crooked, leaning toward +X and -Y more and more as they get taller, while other prints of the same part are perfectly straight. A/B belt tension is matched, I swapped the A and B TMC drivers, raised and lowered motor current, re-checked the motion system and tried a fresh slicer profile, and none of it helped."
+ },
+ {
+  "id": "H42",
+  "part": "power_supply",
+  "ok": [
+   "power_supply",
+   "dc_power_wiring"
+  ],
+  "evidence": "medium-high (poster reports consecutive successful prints after replacing the PSU; thread marked Solved)",
+  "machine": "Voron Zero, LDO V0.2-S1 kit (SKR Pico, Picobilical, Raspberry Pi)",
+  "source": "https://forum.vorondesign.com/threads/mcu-timeout-on-connect.2039/",
+  "cause": "The kit's 24 V Mornsun PSU was not giving stable power to the SKR Pico and Picobilical; a Meanwell PSU fixed it.",
+  "opener": "The printer stops dead at random points in a print (sometimes after 20 minutes, sometimes after 2 hours) and only a power cycle brings it back. The logs show \"mcu 'mcu': Timeout on connect\" and \"Lost communication with MCU 'mcu'\", and the Pi's system log shows both USB boards disconnecting at the same moment. Better ventilation, matching firmware versions, a separate 5 V supply for the Pi, a new USB cable, UART instead of USB, a Pi 5, and turning off the camera and display have not stopped it."
+ },
+ {
+  "id": "H43",
+  "part": "slicer_settings",
+  "ok": [
+   "slicer_settings"
+  ],
+  "evidence": "high (poster confirmed: reslicing in another slicer printed correctly)",
+  "machine": "Voron Zero (forum section V0)",
+  "source": "https://forum.vorondesign.com/threads/printing-problems.1568/",
+  "cause": "The G-code produced by the OrcaSlicer setup was faulty; the same model sliced in Cura printed correctly.",
+  "opener": "The slicer preview shows 2 walls and 15% cubic infill printed normally, but on the printer the part prints bottom first and then walls, only one wall comes out, and there is a gap between walls and infill. Near the top of the model (a Cali dragon) the walls are missing completely and only infill prints."
+ },
+ {
+  "id": "H44",
+  "part": "filament_material",
+  "ok": [
+   "filament_material",
+   "heatbreak_ptfe",
+   "hotend_fan"
+  ],
+  "evidence": "high (poster confirmed no more problems with the door open and top hat removed)",
+  "machine": "Voron V0.1 (Phaetus Dragon ST hotend)",
+  "source": "https://forum.vorondesign.com/threads/v0-1-extruder-stops-extruding-after-20-30-min.912/",
+  "cause": "PLA was being printed in a fully closed, heated-up enclosure, so it softened and jammed (heat creep).",
+  "opener": "When printing PLA, after about 20-30 minutes the extruder starts to stick or under-extrude. Pushing the filament by hand gets it going for a few minutes, then it happens again, and the filament shows a worn spot from the drive gears. I replaced both PTFE tubes and the extruder gears, set retraction to zero and tried different hotend temperatures without success. The printer is fully enclosed, and with the top cover off it seems to happen less."
+ },
+ {
+  "id": "H45",
+  "part": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros",
+   "extruder_motor"
+  ],
+  "evidence": "high (poster confirmed the fix)",
+  "machine": "Voron V0.1 (BTT SKR Mini E3 V3.0)",
+  "source": "https://forum.vorondesign.com/threads/v0-1-running-btt-e3-v3-0-extruder-doesnt-extrude.1225/",
+  "cause": "The extruder enable_pin was carried over from the SKR Mini E3 V2 config (!PD2) instead of the V3 pin (!PD1).",
+  "opener": "I just swapped my SKR Mini E3 V2 for a V3.0 and now the extruder motor never turns, although homing and the rest of a print run normally. The motor is definitely in the right connector, the hotend heats and passed PID tuning, min extrude temp is set to 0, and I can push filament through the nozzle by hand. I built the new printer.cfg using my old one as a reference."
+ },
+ {
+  "id": "H46",
+  "part": "dc_power_wiring",
+  "ok": [
+   "dc_power_wiring",
+   "umbilical_wiring"
+  ],
+  "evidence": "high (poster confirmed 5 V output and both MCUs present after the fix; thread marked Solved)",
+  "machine": "LDO Voron V0.2 (Picobilical, Pi 3B)",
+  "source": "https://forum.vorondesign.com/threads/no-5v-out-of-picobilical-frame-pcb.1043/",
+  "cause": "The 24 V input leads (and 5 V output leads) were not properly secured in the Picobilical frame PCB terminals.",
+  "opener": "Freshly wired LDO V0.2: no 5 V comes out of the Picobilical frame PCB for the Pi. The SKR Pico gets 24 V and I measure 24 V at the cable going to the Picobilical; it's wired exactly as the LDO docs show, with no sparks or smoke. I got the board flashed once, but afterwards couldn't get anything out of it again."
+ },
+ {
+  "id": "H47",
+  "part": "xy_pulleys_idlers",
+  "ok": [
+   "xy_pulleys_idlers",
+   "xy_belts"
+  ],
+  "evidence": "high (poster confirmed problem solved)",
+  "machine": "Voron V0.1",
+  "source": "https://forum.vorondesign.com/threads/solved-v0-1-only-moves-diagonally.875/",
+  "cause": "A motor pulley (pinion) was misaligned with the belt.",
+  "opener": "Bringing up my V0.1, the only movement it makes is diagonal. STEPPER_BUZZ on stepper_x and on stepper_y both work properly."
+ },
+ {
+  "id": "H48",
+  "part": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros",
+   "xy_motors_drivers"
+  ],
+  "evidence": "high (poster confirmed full travel after the change; thread marked Solved)",
+  "machine": "Voron V0.1 (sensorless XY homing)",
+  "source": "https://forum.vorondesign.com/threads/y-travel-limited-to-115mm-on-a-basically-stock-v0-1-using-sensorless-homing.677/",
+  "cause": "The StallGuard sensitivity for Y was set too high, so homing triggered before the true end of travel.",
+  "opener": "Since building my V0.1 I've only had about 116-117 mm of Y travel before the carriage hits the front idler blocks, so I limit Y to 115 mm. I assumed the endstop setup was to blame and switched to sensorless homing, but I still can't get the full travel."
+ },
+ {
+  "id": "H49",
+  "part": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros"
+  ],
+  "evidence": "high (poster confirmed; thread marked Solved)",
+  "machine": "Voron V0.1",
+  "source": "https://forum.vorondesign.com/threads/voron-0-1-build-homes-wrongly.587/",
+  "cause": "printer.cfg did not set kinematics to corexy, so only one motor ran at a time during homing.",
+  "opener": "First build, now setting it up. STEPPER_BUZZ for stepper_x and stepper_y turns each motor clockwise and back correctly, but when I home the printer the toolhead moves off diagonally toward the front-left. I've checked against the V0 motor configuration diagram."
+ },
+ {
+  "id": "H50",
+  "part": "xy_motors_drivers",
+  "ok": [
+   "xy_motors_drivers"
+  ],
+  "evidence": "medium (poster reports no layer shifts since leaving the back panel off; motors were noticeably hot)",
+  "machine": "Voron V0.1 (Formbot kit, stock Oukeda steppers)",
+  "source": "https://forum.vorondesign.com/threads/occasional-layer-shifting-caused-by-heat.548/",
+  "cause": "The A/B stepper motors (low temperature rating) were overheating inside the hot enclosure and electronics bay, causing skipped steps.",
+  "opener": "I get occasional layer shifts on my V0.1 printing ABS: several good prints, then repeated shifts on later prints, more often with several parts on the bed. Speeds are at most 240 mm/s with 3000 mm/s² acceleration, stepper run current is 0.75 A from the motor rating, rails run smoothly, and everything in the Ellis checks looks fine."
+ },
+ {
+  "id": "H51",
+  "part": "heatbreak_ptfe",
+  "ok": [
+   "heatbreak_ptfe",
+   "hotend_fan"
+  ],
+  "evidence": "high (poster confirmed the fix)",
+  "machine": "Voron V0.1 (LGX Lite, Dragonfly hotend, Dragonfly 3010 shroud)",
+  "source": "https://forum.vorondesign.com/threads/heat-creep-issues-with-lgx-shroud.513/",
+  "cause": "Enclosure air above 60 °C overheated the hotend heatsink and caused heat creep; a temperature-controlled exhaust fan fixed it.",
+  "opener": "Printing ABS at 245/110 °C, some prints keep failing late in the job with full heat creep all the way up the heatsink, and it's more likely after a couple of prints that day. The hotend fan is new and never seems to slow. Switching from a Dragon HF to an SF and then a Dragonfly with a 3010 fan, and printing faster, only helped a little. It started after I changed to the LGX toolhead."
+ },
+ {
+  "id": "H52",
+  "part": "xy_belts",
+  "ok": [
+   "xy_belts",
+   "xy_pulleys_idlers"
+  ],
+  "evidence": "high (poster confirmed it is now smooth)",
+  "machine": "Voron V0.1 (Afterburner)",
+  "source": "https://forum.vorondesign.com/threads/stepper-motors-are-too-hard.65/",
+  "cause": "Both belts were routed on the wrong side of the bearings at the motors, so they dragged on plastic.",
+  "opener": "On my first V0.1 build the toolhead is very hard to move by hand, even with the belts so loose they almost fall off. The rails feel smooth as long as the belt isn't running past the stepper motors, and the frame is square. Another V0.1 I have access to has much tighter belts and still moves easily."
+ },
+ {
+  "id": "H53",
+  "part": "xy_pulleys_idlers",
+  "ok": [
+   "xy_pulleys_idlers",
+   "firmware_config_macros"
+  ],
+  "evidence": "high (poster replaced the pulleys and confirmed the default rotation_distance 40 then works)",
+  "machine": "Voron 2.4 (same failure possible on V0.2)",
+  "source": "https://forum.vorondesign.com/threads/problems-with-xy-motors.2040/",
+  "cause": "16-tooth pulleys were fitted on the A/B motors instead of 20-tooth pulleys.",
+  "opener": "With rotation_distance at the usual value, a commanded 100 mm move on X or Y only travels about 80 mm. I tuned the rotation distance down to about 32 for each axis, but Y still falls a few mm short of full travel and both axes seem to lose steps."
+ },
+ {
+  "id": "H54",
+  "part": "extruder_gears_guidler",
+  "ok": [
+   "extruder_gears_guidler"
+  ],
+  "evidence": "high (poster confirmed the artefact disappeared after adjusting)",
+  "machine": "Voron 2.4 with Clockwork 2 (same failure possible on V0.2)",
+  "source": "https://forum.vorondesign.com/threads/potemkin-print-great-front-messed-up-back.1787/",
+  "cause": "Idler/guidler tension and the anti-squish screw were too loose, so the filament grip slipped whenever extra friction appeared during forward Y moves.",
+  "opener": "Since I rebuilt the extruder with new helical gears, walls facing the front print cleanly, but the back-facing walls show a diagonal wavy pattern tied to the Y direction. It also shows up on a vase-mode cylinder. I have already calibrated e-steps, pressure advance, flow and input shaper."
+ },
+ {
+  "id": "H55",
+  "part": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros",
+   "umbilical_wiring"
+  ],
+  "evidence": "high (poster confirmed the fix)",
+  "machine": "Voron 2.4 Siboor kit with CAN toolhead (same failure possible on V0.2)",
+  "source": "https://forum.vorondesign.com/threads/first-time-build-2-4-using-2-4-kit-cant-home.1594/",
+  "cause": "The X endstop pin was missing the pull-up (^) in the endstop_pin config.",
+  "opener": "New build: QUERY_ENDSTOPS always reports X as triggered, whether the switch is pressed or not, so the printer cannot home. The X switch is wired through the toolhead board. Stepper directions are already corrected, and everything else on that board (heater, temperature, LEDs) works."
+ },
+ {
+  "id": "H56",
+  "part": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros",
+   "xy_motors_drivers"
+  ],
+  "evidence": "high (poster confirmed reversing one motor solved it)",
+  "machine": "Voron 2.4 (same failure possible on V0.2)",
+  "source": "https://forum.vorondesign.com/threads/gantry-struggles-to-reach-xy-endswitch.972/",
+  "cause": "One CoreXY motor direction was inverted in printer.cfg (dir_pin needed inverting).",
+  "opener": "While homing, Y now moves fine, but on X the motors just grind and the toolhead does not travel toward the endstop. When I disconnect one motor at a time, each motor seems to turn correctly on its own."
+ },
+ {
+  "id": "H57",
+  "part": "slicer_settings",
+  "ok": [
+   "slicer_settings",
+   "part_cooling_fan"
+  ],
+  "evidence": "high (poster found and confirmed the setting)",
+  "machine": "Voron 2.4 (same failure possible on V0.2)",
+  "source": "https://forum.vorondesign.com/threads/what-else-might-cause-the-parts-cooling-fan-to-randomly-turn-on-to-100.246/",
+  "cause": "Cura's experimental Bridging option was turning the part cooling fan to full speed on bridges.",
+  "opener": "The part cooling fan sometimes jumps to 100% during a print even though I set 0% cooling in the slicer. I searched the G-code and found no fan commands. It seems to happen mostly on long prints of 8 hours or more."
+ },
+ {
+  "id": "H58",
+  "part": "host_computer",
+  "ok": [
+   "host_computer"
+  ],
+  "evidence": "high (poster swapped the Pi and confirmed it works)",
+  "machine": "Voron Trident variant, Raspberry Pi 3B (same failure possible on V0.2)",
+  "source": "https://forum.vorondesign.com/threads/raspi-freezing-on-startup.8467/",
+  "cause": "The Raspberry Pi was faulty (hardware); a replacement Pi with the same SD card worked.",
+  "opener": "Most of the time the Pi hangs at startup on the login prompt before Klipper starts: Mainsail is unreachable and a USB keyboard does nothing. I tried isolating the USB 5 V line, a separate power supply for the Pi and a fresh install. It only boots reliably if the Pi gets power before the controller board."
+ },
+ {
+  "id": "H59",
+  "part": "slicer_settings",
+  "ok": [
+   "slicer_settings",
+   "xy_motors_drivers"
+  ],
+  "evidence": "high (poster confirmed the print finished after changing the profile)",
+  "machine": "Voron Trident 350 (same failure possible on V0.2)",
+  "source": "https://forum.vorondesign.com/threads/skipping-issues-during-printing-big-prints.1460/",
+  "cause": "The default OrcaSlicer profile speeds were far too high for the motion system, causing skipped steps.",
+  "opener": "Small prints in the middle of the bed are fine, but on large or full-plate prints a high-pitched sound starts at random moments and the axes skip. I have thread-locked the pulley grub screws, re-tensioned the belts, raised motor current and confirmed stealthChop is off. The motors are only lukewarm."
+ },
+ {
+  "id": "H60",
+  "part": "heatbreak_ptfe",
+  "ok": [
+   "heatbreak_ptfe"
+  ],
+  "evidence": "high (poster confirmed no more clogs after replacing the tube)",
+  "machine": "Voron 2.4 / Stealthburner with Rapido 2 HF and LGX Lite (same failure possible on V0.2)",
+  "source": "https://forum.vorondesign.com/threads/stealthburner-with-rapido2-hf-clogging.1757/",
+  "cause": "A low-quality PTFE tube between extruder and hotend (2.2 mm ID, unknown brand) caused clogs on retraction; a Capricorn 2 mm ID tube fixed it.",
+  "opener": "The hotend keeps clogging, mostly around the heat block and heatsink, and it seems to happen when filament is retracted. I already replaced the hotend fan and added an unload macro, but I still have to strip the toolhead every time."
+ },
+ {
+  "id": "H61",
+  "part": "hotend_heater",
+  "ok": [
+   "hotend_heater"
+  ],
+  "evidence": "high (poster reported months later that replacing the heater cartridge stopped the error for good)",
+  "machine": "Klipper bed-slinger printer (same failure possible on V0.2)",
+  "source": "https://klipper.discourse.group/t/heater-extruder-not-heating-at-expected-rate-another-one/966",
+  "cause": "The hotend heater cartridge was failing and could not keep the block at temperature.",
+  "opener": "Prints keep stopping with \"Heater extruder not heating at expected rate\", always at the same point in a given file, so anything longer than an hour or two fails. I already ran PID calibration, resliced in two different slicers, changed layer height and speed and turned off pressure advance, with no change. The part fan does not seem to pull the temperature down, and the block has a silicone sock."
+ },
+ {
+  "id": "H62",
+  "part": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros",
+   "part_cooling_fan"
+  ],
+  "evidence": "high (poster confirmed the problem was solved after re-tuning)",
+  "machine": "Two Trees Bluer, MKS Robin Nano v1.3 (same failure possible on V0.2)",
+  "source": "https://klipper.discourse.group/t/both-extruder-and-bed-heater-not-heating-at-expected-rate-suddenly/17748",
+  "cause": "The hotend PID had been tuned with the part fan off, so it could not hold temperature with the fan on in a colder room; re-running PID_CALIBRATE with the fan on fixed it.",
+  "opener": "After hundreds of hours of good printing, the printer now stops mid-print with \"extruder not heating at expected rate\". I replaced the thermistor and heater cartridge, re-ran PID, and then rewired everything, but the error came back on the next print. The log also seems to show the bed losing heat."
+ },
+ {
+  "id": "H63",
+  "part": "umbilical_wiring",
+  "ok": [
+   "umbilical_wiring",
+   "hotend_thermistor"
+  ],
+  "evidence": "high (poster found the wire and the problem went away after rerouting and strapping it)",
+  "machine": "Ender 3 Pro, Creality 4.2.7 (same failure possible on V0.2)",
+  "source": "https://klipper.discourse.group/t/bad-thermistor-heater-extruder-not-heating-at-expected-rate/13264",
+  "cause": "A hotend wire was damaged by movement and rubbing, so the connection broke for short moments as the head moved.",
+  "opener": "Since I fitted a new hotend, overnight prints shut down with \"Heater Extruder Not Heating At Expected Rate\". The temperature graph shows several sharp short dips downward. I ran PID tuning with the cooling fans both on and off and still get the error."
+ },
+ {
+  "id": "H64",
+  "part": "host_computer",
+  "ok": [
+   "host_computer"
+  ],
+  "evidence": "high (poster confirmed unplugging the webcam fixed it)",
+  "machine": "Ender 3 V2, Raspberry Pi host (same failure possible on V0.2)",
+  "source": "https://klipper.discourse.group/t/another-one-heater-extruder-not-heating-at-expected-rate/24057",
+  "cause": "A USB webcam on the host broke host-to-MCU communication, so temperature updates were missed and the heater check tripped.",
+  "opener": "A few minutes into every print, Klipper stops with \"Heater extruder not heating at expected rate\". I already put in a new thermistor and a new heating element and still get the same error, even though the temperature curve looks stable to me."
+ },
+ {
+  "id": "H65",
+  "part": "umbilical_wiring",
+  "ok": [
+   "umbilical_wiring",
+   "extruder_motor"
+  ],
+  "evidence": "high (poster measured an open wire, replaced it and the motor works normally)",
+  "machine": "Anet A8, BTT SKR 1.3 (same failure possible on V0.2)",
+  "source": "https://klipper.discourse.group/t/extruder-motor-flicking-back-and-forwards-no-feed/17406",
+  "cause": "One conductor of the extruder motor cable had broken (open circuit) at the crimp by the motor-end connector.",
+  "opener": "After I stripped and reassembled the hotend to clear a clog, the extruder motor only clicks back and forth and does not feed filament. When I move it to another driver socket, the fault stays with this motor. A different driver, a brand-new motor and a clean reinstall of Klipper and the config made no difference. The motor turns freely out of the extruder."
+ },
+ {
+  "id": "H66",
+  "part": "controller_board",
+  "ok": [
+   "controller_board",
+   "firmware_config_macros"
+  ],
+  "evidence": "high (poster marked it solved after removing the jumpers)",
+  "machine": "Custom cartesian, MKS Gen L V2 (same failure possible on V0.2: the SKR Pico has DIAG jumpers too)",
+  "source": "https://klipper.discourse.group/t/x-endstop-triggers-then-does-not-release/20998",
+  "cause": "DIAG jumpers were fitted on the board, linking the drivers' diag outputs to the endstop inputs, so the endstops showed triggered as soon as the motors moved.",
+  "opener": "When homing starts, the X endstop goes to triggered right away and stays that way until I power-cycle; a firmware restart does not clear it. Homing ends with \"endstop still triggered after retract\", even with no switch plugged in. Inverting the pin, a short USB cable, a fresh config and reflashing the MCU did not help, and other endstop ports behave the same once that axis homes."
+ },
+ {
+  "id": "H67",
+  "part": "power_supply",
+  "ok": [
+   "power_supply",
+   "host_computer"
+  ],
+  "evidence": "medium-high (poster confirmed replacing the Pi supply fixed it)",
+  "machine": "Rebuilt CR-10S, SKR 1.4 Turbo, Raspberry Pi host (same failure possible on V0.2)",
+  "source": "https://klipper.discourse.group/t/klipper-disconnects-from-mcu-after-printing-3-5-layers/9325",
+  "cause": "The Raspberry Pi's 5 V supply was failing: its output sagged below about 4.65 V over time and the Pi shut down.",
+  "opener": "After rebuilding the printer (new 24 V supply, new controller board, new hotend and bed) I got one short successful print. Since then, every print ends after 3 to 5 layers with Klipper saying it lost the connection to the MCU."
+ },
+ {
+  "id": "H68",
+  "part": "part_cooling_fan",
+  "ok": [
+   "part_cooling_fan",
+   "umbilical_wiring"
+  ],
+  "evidence": "high (poster found the cause; agreed by helper)",
+  "machine": "Ender 3 Pro, atmega1284p board (same failure possible on V0.2)",
+  "source": "https://klipper.discourse.group/t/part-cooling-fan-rarely-works/4656",
+  "cause": "A crimp pin had slipped out of the part-cooling-fan connector housing.",
+  "opener": "I only have control of the part cooling fans about one time in ten. M106 S255 is accepted but nothing spins, and sometimes a firmware restart or replugging USB brings them back. It happens with different slicers and directly from the dashboard. Bending and wiggling the fan wires while printing does not make them start."
+ },
+ {
+  "id": "H69",
+  "part": "part_cooling_fan",
+  "ok": [
+   "part_cooling_fan",
+   "toolhead"
+  ],
+  "evidence": "high (poster confirmed full function after clearing the obstruction)",
+  "machine": "Voron-style CoreXY with Stealthburner toolhead (same failure possible on V0.2 Mini Stealthburner)",
+  "source": "https://klipper.discourse.group/t/set-up-blower-fan-for-stealthburner-sb2209-rp2040-canbus/23258",
+  "cause": "Excess extruded plastic on the printed faceplate was touching the blower blades and stopping them from turning.",
+  "opener": "On a new build, the toolhead blower fan only buzzes and does not spin when commanded on, while the hotend fan works. I swapped the toolhead daughter board, re-crimped and checked that voltage reaches the connector, confirmed the board's fan jumper is set to 24 V, and tried several new blowers; one burned out and the others still just buzz."
+ },
+ {
+  "id": "H70",
+  "part": "host_computer",
+  "ok": [
+   "host_computer"
+  ],
+  "evidence": "high (poster confirmed the new card has run rock solid)",
+  "machine": "Ender 3 S1, Raspberry Pi Zero 2 W (same failure possible on V0.2)",
+  "source": "https://klipper.discourse.group/t/mcu-shutdown-timer-too-close-sd-card/21693",
+  "cause": "The Pi's old, slow SD card was failing and gave I/O errors; a new card with the configs copied over fixed it.",
+  "opener": "Now and then the printer stops mid-print with \"MCU shutdown: Timer too close\", and it also happened while running input shaper calibration. The web interface sometimes freezes or drops the connection, and longer prints fail more often. The webcam was unplugged during the tests, the 5 V buck output reads a steady 5.05 V, and I shielded the serial link to the board."
+ },
+ {
+  "id": "H71",
+  "part": "extruder_gears_guidler",
+  "ok": [
+   "extruder_gears_guidler"
+  ],
+  "evidence": "high (poster confirmed replacing the extruder gear fixed it)",
+  "machine": "Ender 3, SKR Mini E3 V2 (same failure possible on V0.2)",
+  "source": "https://klipper.discourse.group/t/severe-undextrusion-problem/8067",
+  "cause": "The extruder drive gear was worn or faulty and did not grip the filament properly.",
+  "opener": "I have severe, uneven under-extrusion with both PLA and PETG. The extruder calibration gives roughly 100 mm, and I fitted new nozzles, a whole new hotend assembly, checked the bowden tube for blockages and confirmed 1.75 mm filament in the slicer. Printing hotter and slower made it worse, and the problem also shows up when I go back to the old firmware."
+ }
+]

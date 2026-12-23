@@ -1,0 +1,212 @@
+[
+ {
+  "id": "R18",
+  "facts": [
+   "The printer is a Voron 0.2 with the full R1 upgrade.",
+   "It has a Dragon ST hotend and a Kirigami bed.",
+   "It uses the standard umbilical with strain relief at the hotend side.",
+   "The printer has about 258 hours of printing on it and otherwise runs very well.",
+   "After a new umbilical cable is fitted it runs fine for up to about a hundred hours, then the problem returns.",
+   "The problem gets gradually worse until the printer cannot print at all.",
+   "I have replaced the umbilical cable three times in about 250 hours of printing, and each time the problem came back.",
+   "Klipper reported errors because the hotend temperature reading spiked as if the thermistor lost connection.",
+   "Another time I could hear the hotend fan stop when the head moved in certain directions.",
+   "The dropouts are intermittent and look a little different each time.",
+   "During one episode a heater died, and during another the hotend fan died."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "R25",
+  "facts": [
+   "The printer is a newly built LDO Voron 0.2 kit, still in the setup and calibration phase.",
+   "Homing Z fails with the error 'Endstop z still triggered after retract'.",
+   "The bed hits the Z switch, I hear the switch click and the bed stops immediately.",
+   "The motor makes the noise as if it is trying to retract, but the bed does not move away from the switch.",
+   "The Z endstop shows open and changes to triggered when I press it by hand in the endstop query.",
+   "The first Z motor and leadscrew bound up when the bed was at the bottom; LDO sent a replacement with an uncoated screw and that one no longer binds.",
+   "Changing the homing retract distance to 10 mm did not help.",
+   "Changing the Z microsteps to 16 did not help.",
+   "Gently pushing the bed up from underneath with a finger during the retract did not help.",
+   "With the motor disabled, turning it by hand moves the bed normally and smoothly, many times over.",
+   "I use the LDO-supplied config for the 0.2, changed only the MCU serial and the settings above; others found nothing wrong in it.",
+   "After a failed home I cannot move the bed because every command asks to home first."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H02",
+  "facts": [
+   "The printer is brand new; I did a couple of good prints after calibration before the error appeared.",
+   "The board is an SKR Mini E3 V3.",
+   "Klipper stops with 'Heater extruder not heating at expected rate'.",
+   "When I set 200 C the hotend climbs to about 185 C, the heater power drops a little as it approaches the target, and then the temperature stops rising completely.",
+   "After it stops heating, the heater power goes back to 100% but the temperature does not respond.",
+   "The temperature graph shows a sharp drop.",
+   "It happened with no axis movement at all.",
+   "I repeated it about 10 times and it happens at whatever target temperature I set, right as it approaches the target.",
+   "All the hotend wires run in a single ribbon cable to the toolhead.",
+   "The ribbon cable often comes loose from its clamp, and once it was dragged across the hot bed for a couple of hours during a print."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H09",
+  "facts": [
+   "The thermistor is a 100K type taken from an older Monoprice Maker Select Plus, and I do not know its exact type.",
+   "The hotend temperature reading used to work correctly.",
+   "At room temperature (around 23 C) the hotend reads about 175 C.",
+   "The reading wanders between about 125 C and 175 C without following what the hotend is really doing.",
+   "The heater itself heats the block very quickly.",
+   "PID calibration of the hotend gets interrupted at around 170 C.",
+   "I redid the wiring, which had been poor, and the same wrong readings came back.",
+   "After rewiring everything it worked briefly and then the wrong readings returned."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H16",
+  "facts": [
+   "The printer is a newly built LDO Voron 2.4 R2 Rev D.",
+   "It has a Clockwork 2 extruder in a Stealthburner, a Revo hotend with a 0.6 mm nozzle, a Nitehawk toolhead board and a Leviathan 1.3 main board.",
+   "On my first print the head shifted about 15 mm along X and along Y on the third layer.",
+   "The shift looks like a physical skip of the motors or belts, not something commanded by the G-code.",
+   "The shift always happens at the exact same spot: on the third layer at the top left corner.",
+   "It happens with cubes, cylinders and at different positions on the bed, across dozens of attempts.",
+   "Changing slicer speeds, infill, z-hop and nozzle temperature did not help.",
+   "I checked the grub screws on all the motors and de-racked the gantry, with no change.",
+   "I disassembled the Stealthburner, re-tensioned the XY and Z belts and recalibrated per the Voron docs, and the problem remained.",
+   "When calibrating the extruder, the commanded extrusion length did not match what was actually extruded with the standard 50:10 gear ratio."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H23",
+  "facts": [
+   "The printer is a Voron V0.1 with an E3D V6 hotend and an Orbiter 2.0 extruder.",
+   "It is a stock V0.1 with no probe, so no bed mesh is used.",
+   "The first layer has an irregular band running roughly across X near the front of the bed, at about Y 10-40 mm.",
+   "In that band every other line squishes well and every other line bulges up, depending on the direction of travel.",
+   "Prints in the middle of the bed have a good first layer and good top layers.",
+   "The bed and build plate are clean and flat.",
+   "The extruder is calibrated for length and the flow is tuned with a calibration cube.",
+   "In one corner the lines stick together in pairs, while the right side centre looks slightly over-squished.",
+   "I am printing PLA with the bed at 55 C.",
+   "When I gently push or pull the top of the toolhead, it rocks slightly forward and back with very little force.",
+   "When the toolhead moves to the back, the PTFE filament tube pushes the top of the toolhead forward, and at the front it pulls it backward.",
+   "The point where the toolhead shifts position is at the same Y position as the irregular band."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H30",
+  "facts": [
+   "The printer is a newly built Voron 2.4 300 mm with a Clockwork 1 extruder and Afterburner.",
+   "The motors are very loud, but only during certain moves.",
+   "In certain moves I hear a very loud noise that sounds like step skipping.",
+   "Watching the belts, the belt at the B drive moves up until it scratches the printed B drive housing.",
+   "The belt rides up and down over the bearing at the B drive end.",
+   "It happens when the head is near the front right of the bed (around X 300, Y 10).",
+   "It also happens on quick moves, such as a homing move, from the front right corner.",
+   "Changing motor current settings and microsteps (16 to 128) made no real difference to the noise.",
+   "StealthChop is a bit quieter than SpreadCycle.",
+   "The motors are StepperOnline 17HS19-2004S1.",
+   "I spent about three days adjusting things before asking for help and could not stop the belt moving."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H37",
+  "facts": [
+   "The printer is a Voron 2.4 350 with a Stealthburner and a Phaetus Rapido HF hotend.",
+   "On 8 inch tall parts the layers start to look split at around 8 inches height.",
+   "The same thing used to happen at lower heights before I de-racked the gantry.",
+   "I use the same old nozzle at 93% flow.",
+   "The filament is a few months old.",
+   "The side panels are off and the garage is cold.",
+   "The PTFE tube is clear tubing with 3 mm inner diameter.",
+   "When extruding by hand there is a delay before filament comes out.",
+   "Extruding 25 mm at 2 mm/s gives a fat smooth line at first that turns thin, thread-like and rough.",
+   "The filament tube jerks and squirms while extruding.",
+   "The same poor extrusion happens with the toolhead lowered, not only at the problem height.",
+   "The filament path feels like it has a lot of resistance."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H44",
+  "facts": [
+   "The printer is a Voron V0.1 with a Phaetus Dragon ST hotend.",
+   "I am printing PLA.",
+   "After about 20-30 minutes of printing the extruder starts to stick or under-extrude.",
+   "If I push the filament by hand it extrudes again for a few minutes and then the problem returns.",
+   "The filament shows a worn spot where the extruder gears ground into it and could no longer grip.",
+   "Replacing the PTFE tube had no effect.",
+   "Replacing the PTFE tube between the gear and the hotend did not help.",
+   "Replacing the extruder gears did not help.",
+   "Changing retraction settings did not help; I now use zero retraction.",
+   "Trying different hotend temperatures made no clear difference.",
+   "The printer is completely enclosed.",
+   "With the top cover removed it seems to happen less often.",
+   "My other printers never had filament sticking problems."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H51",
+  "facts": [
+   "The printer is a Voron V0.1 that mainly prints ABS.",
+   "I print Sunlu ABS at 245 C hotend and 110 C bed with 60% part cooling.",
+   "It has an LGX toolhead with the LGX Lite extruder and a Dragonfly 3010 shroud.",
+   "The hotend fan is a GDSTime 3010 24 V and was new recently; it never appears to fail or slow down.",
+   "Retraction is 0.4 mm at 35 mm/s, default speed 200 mm/s and acceleration 3000.",
+   "Some prints complete with good quality, while others fail repeatedly near the end, around layer 75 of 82.",
+   "The failure is full heat creep all the way up the heatsink to where it attaches to the hotend mount behind the shroud.",
+   "It is more likely to happen after a few prints have already been run that day.",
+   "When first built with a Dragon HF at about 120 mm/s it worked faultlessly.",
+   "The heat creep started after I switched to the LGX extruder and toolhead.",
+   "Changing to a Dragon SF hotend made no difference.",
+   "Changing to a Dragonfly with a 3010 fan helped a bit but did not fix it.",
+   "Raising print speed up to 240 mm/s did not fix it.",
+   "The printer is in the UK and it is winter."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H58",
+  "facts": [
+   "The printer is a Trident variant with a Fysetc Spider 3.0 main board and an LDO Nitehawk toolhead board.",
+   "The host is a Raspberry Pi 3B running a 32-bit MainsailOS image.",
+   "The Pi gets 5 V from the Spider through a dedicated wire and talks to both boards over USB.",
+   "Most of the time the Pi stops at the login prompt showing its IP address before Klipper starts.",
+   "When it hangs, Mainsail is not reachable over the network.",
+   "When it hangs, a USB keyboard plugged into the Pi cannot type anything.",
+   "It seems to happen when the Spider boots at the same time as the Pi.",
+   "Taping over the 5 V line of the USB cable between Pi and Spider did not help.",
+   "Powering the Pi from its own separate power supply did not help.",
+   "A fresh install without KlipperScreen, Obico or other add-ons did not help.",
+   "Adding a dwc2 overlay to the boot config gave a couple of good reboots, but then the Nitehawk could not be connected.",
+   "It boots every time if the Pi is powered first and the Spider is powered after the Pi has booted.",
+   "Whether the Nitehawk is powered or not makes no difference.",
+   "With the 64-bit MainsailOS I had the same startup problem plus random freezes while printing."
+  ],
+  "fetched": true
+ },
+ {
+  "id": "H65",
+  "facts": [
+   "The printer is a second-hand Anet A8 with a BTT SKR v1.3 board and a Raspberry Pi 4.",
+   "It printed a couple of things successfully before the hotend clogged.",
+   "After I stripped and reassembled the hotend to clear the clog, the extruder motor only clicks back and forth and feeds no filament.",
+   "The motor looks fine on inspection.",
+   "Moving the extruder motor to another driver socket, the fault stays with the motor.",
+   "Swapping the TMC2208 driver made no difference.",
+   "A brand-new motor in the extruder position also did not work.",
+   "The new motor works fine when plugged into the Y axis, and the Y motor plugged into the E0 socket also works.",
+   "A clean reinstall of Klipper and firmware with a printer.cfg written from scratch made no difference.",
+   "The extruder is disassembled, so the motor is free to turn and not blocked.",
+   "The E1 socket is in use for the second Z motor."
+  ],
+  "fetched": true
+ }
+]

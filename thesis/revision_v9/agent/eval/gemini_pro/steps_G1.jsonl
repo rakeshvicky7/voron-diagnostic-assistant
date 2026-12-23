@@ -1,0 +1,144 @@
+{"id": "H60", "set": "test_H", "primary": "heatbreak_ptfe", "ok": ["heatbreak_ptfe"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "C27", "set": "test_B", "primary": "filament_runout_sensor", "ok": ["filament_runout_sensor"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H54", "set": "test_H", "primary": "extruder_gears_guidler", "ok": ["extruder_gears_guidler"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "R09", "set": "test_A", "primary": "xy_motors_drivers", "ok": ["xy_motors_drivers"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "R07", "set": "test_A", "primary": "extruder_motor", "ok": ["extruder_gears_guidler", "extruder_motor"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H34", "set": "test_G", "primary": "dc_power_wiring", "ok": ["dc_power_wiring", "power_supply"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H05", "set": "test_C", "primary": "extruder_gears_guidler", "ok": ["extruder_gears_guidler", "extruder_motor"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H06", "set": "test_C", "primary": "firmware_config_macros", "ok": ["firmware_config_macros"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H28", "set": "test_F", "primary": "nozzle", "ok": ["nozzle", "slicer_settings"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "P09", "set": "practice", "primary": "xy_belts", "ok": ["xy_belts"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H17", "set": "test_D", "primary": "host_computer", "ok": ["host_computer"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H38", "set": "test_G", "primary": "host_computer", "ok": ["firmware_config_macros", "host_computer"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "R03", "set": "test_A", "primary": "hotend_thermistor", "ok": ["firmware_config_macros", "hotend_thermistor"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "R13", "set": "test_A", "primary": "host_computer", "ok": ["host_computer", "power_supply"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H46", "set": "test_H", "primary": "dc_power_wiring", "ok": ["dc_power_wiring", "umbilical_wiring"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "R05", "set": "test_A", "primary": "bed_plate_carrier", "ok": ["bed_plate_carrier", "z_rails"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "C07", "set": "test_A", "primary": "z_endstop", "ok": ["z_endstop"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H44", "set": "test_H", "primary": "filament_material", "ok": ["filament_material", "heatbreak_ptfe", "hotend_fan"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "C01", "set": "test_A", "primary": "extruder_motor", "ok": ["extruder_gears_guidler", "extruder_motor"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "P08", "set": "practice", "primary": "filament_material", "ok": ["filament_material"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H12", "set": "test_D", "primary": "bed_thermal_fuse", "ok": ["bed_thermal_fuse"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H29", "set": "test_F", "primary": "firmware_config_macros", "ok": ["firmware_config_macros", "hotend_thermistor"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "P14", "set": "practice", "primary": "z_motor_leadscrew", "ok": ["z_motor_leadscrew"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "R02", "set": "test_A", "primary": "firmware_config_macros", "ok": ["filament_runout_sensor", "firmware_config_macros"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "R24", "set": "test_B", "primary": "umbilical_wiring", "ok": ["extruder_motor", "umbilical_wiring"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "R30", "set": "test_B", "primary": "host_computer", "ok": ["firmware_config_macros", "host_computer", "umbilical_wiring"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "R25", "set": "test_B", "primary": "z_rails", "ok": ["z_endstop", "z_motor_leadscrew", "z_rails"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H04", "set": "test_C", "primary": "bed_heater", "ok": ["bed_heater", "controller_board", "dc_power_wiring"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "P15", "set": "practice", "primary": "umbilical_wiring", "ok": ["umbilical_wiring"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H02", "set": "test_C", "primary": "umbilical_wiring", "ok": ["hotend_heater", "umbilical_wiring"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "C26", "set": "test_B", "primary": "umbilical_wiring", "ok": ["umbilical_wiring"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "C19", "set": "test_B", "primary": "hotend_thermistor", "ok": ["firmware_config_macros", "hotend_thermistor"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "C11", "set": "test_A", "primary": "part_cooling_fan", "ok": ["part_cooling_fan", "umbilical_wiring"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H18", "set": "test_D", "primary": "hotend_fan", "ok": ["heatbreak_ptfe", "hotend_fan"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "R16", "set": "test_B", "primary": "x_linear_rail", "ok": ["x_linear_rail", "y_linear_rails"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "R26", "set": "test_B", "primary": "firmware_config_macros", "ok": ["firmware_config_macros", "xy_motors_drivers"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "C15", "set": "test_B", "primary": "extruder_motor", "ok": ["extruder_motor"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H70", "set": "test_H", "primary": "host_computer", "ok": ["host_computer"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "C20", "set": "test_B", "primary": "hotend_heater", "ok": ["firmware_config_macros", "hotend_heater"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "C16", "set": "test_B", "primary": "z_motor_leadscrew", "ok": ["z_motor_leadscrew"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H67", "set": "test_H", "primary": "power_supply", "ok": ["host_computer", "power_supply"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "R20", "set": "test_B", "primary": "xy_motors_drivers", "ok": ["firmware_config_macros", "xy_motors_drivers"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H32", "set": "test_F", "primary": "firmware_config_macros", "ok": ["bed_heater", "firmware_config_macros"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "R11", "set": "test_A", "primary": "umbilical_wiring", "ok": ["hotend_thermistor", "umbilical_wiring"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "R06", "set": "test_A", "primary": "hotend_thermistor", "ok": ["hotend_thermistor"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H40", "set": "test_H", "primary": "mains_power_input", "ok": ["mains_power_input", "power_supply"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "R15", "set": "test_B", "primary": "filament_runout_sensor", "ok": ["filament_runout_sensor", "firmware_config_macros"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H56", "set": "test_H", "primary": "firmware_config_macros", "ok": ["firmware_config_macros", "xy_motors_drivers"], "modes": [], "parts": [], "person": "person1", "search": null}
+{"id": "H16", "set": "test_D", "primary": "firmware_config_macros", "ok": ["extruder_motor", "firmware_config_macros"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H48", "set": "test_H", "primary": "firmware_config_macros", "ok": ["firmware_config_macros", "xy_motors_drivers"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H50", "set": "test_H", "primary": "xy_motors_drivers", "ok": ["xy_motors_drivers"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "P05", "set": "practice", "primary": "host_computer", "ok": ["host_computer"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H39", "set": "test_G", "primary": "nozzle", "ok": ["heatbreak_ptfe", "nozzle"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "R10", "set": "test_A", "primary": "x_linear_rail", "ok": ["toolhead", "x_linear_rail"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "P02", "set": "practice", "primary": "umbilical_wiring", "ok": ["hotend_thermistor", "umbilical_wiring"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H30", "set": "test_F", "primary": "xy_pulleys_idlers", "ok": ["xy_belts", "xy_pulleys_idlers"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "R01", "set": "test_A", "primary": "xy_motors_drivers", "ok": ["xy_motors_drivers"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H33", "set": "test_G", "primary": "bed_plate_carrier", "ok": ["bed_plate_carrier"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "C03", "set": "test_A", "primary": "hotend_heater", "ok": ["hotend_heater"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H55", "set": "test_H", "primary": "firmware_config_macros", "ok": ["firmware_config_macros", "umbilical_wiring"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H13", "set": "test_D", "primary": "extruder_gears_guidler", "ok": ["extruder_gears_guidler"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H21", "set": "test_E", "primary": "umbilical_wiring", "ok": ["hotend_thermistor", "umbilical_wiring"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "C13", "set": "test_A", "primary": "nozzle", "ok": ["nozzle"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "C14", "set": "test_A", "primary": "extruder_gears_guidler", "ok": ["extruder_gears_guidler", "extruder_motor"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "R27", "set": "test_B", "primary": "power_supply", "ok": ["controller_board", "extruder_motor", "power_supply"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H08", "set": "test_C", "primary": "y_linear_rails", "ok": ["xy_pulleys_idlers", "y_linear_rails"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H45", "set": "test_H", "primary": "firmware_config_macros", "ok": ["extruder_motor", "firmware_config_macros"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H52", "set": "test_H", "primary": "xy_belts", "ok": ["xy_belts", "xy_pulleys_idlers"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "C28", "set": "test_B", "primary": "filament_material", "ok": ["filament_material"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "R18", "set": "test_B", "primary": "umbilical_wiring", "ok": ["hotend_fan", "hotend_thermistor", "umbilical_wiring"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H03", "set": "test_C", "primary": "hotend_thermistor", "ok": ["hotend_thermistor", "umbilical_wiring"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H68", "set": "test_H", "primary": "part_cooling_fan", "ok": ["part_cooling_fan", "umbilical_wiring"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H63", "set": "test_H", "primary": "umbilical_wiring", "ok": ["hotend_thermistor", "umbilical_wiring"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "C25", "set": "test_B", "primary": "heatbreak_ptfe", "ok": ["heatbreak_ptfe"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H47", "set": "test_H", "primary": "xy_pulleys_idlers", "ok": ["xy_belts", "xy_pulleys_idlers"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "R22", "set": "test_B", "primary": "hotend_fan", "ok": ["heatbreak_ptfe", "hotend_fan", "umbilical_wiring"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "R21", "set": "test_B", "primary": "umbilical_wiring", "ok": ["toolhead", "umbilical_wiring"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "C23", "set": "test_B", "primary": "firmware_config_macros", "ok": ["firmware_config_macros", "hotend_heater", "hotend_thermistor"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "R17", "set": "test_B", "primary": "hotend_heater", "ok": ["hotend_heater", "umbilical_wiring"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H27", "set": "test_F", "primary": "host_computer", "ok": ["host_computer"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H58", "set": "test_H", "primary": "host_computer", "ok": ["host_computer"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H10", "set": "test_D", "primary": "part_cooling_fan", "ok": ["part_cooling_fan"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "C08", "set": "test_A", "primary": "xy_belts", "ok": ["xy_belts"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "R29", "set": "test_B", "primary": "extruder_gears_guidler", "ok": ["extruder_gears_guidler", "extruder_motor"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H20", "set": "test_E", "primary": "hotend_heater", "ok": ["hotend_heater", "umbilical_wiring"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "R23", "set": "test_B", "primary": "z_motor_leadscrew", "ok": ["firmware_config_macros", "z_motor_leadscrew", "z_rails"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H31", "set": "test_F", "primary": "extruder_motor", "ok": ["extruder_motor", "umbilical_wiring"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "C04", "set": "test_A", "primary": "bed_thermistor", "ok": ["bed_thermistor"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "C12", "set": "test_A", "primary": "hotend_fan", "ok": ["heatbreak_ptfe", "hotend_fan"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H15", "set": "test_D", "primary": "xy_belts", "ok": ["xy_belts", "xy_pulleys_idlers"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "P03", "set": "practice", "primary": "umbilical_wiring", "ok": ["extruder_motor", "umbilical_wiring"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H01", "set": "test_C", "primary": "umbilical_wiring", "ok": ["hotend_heater", "umbilical_wiring"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "P01", "set": "practice", "primary": "hotend_fan", "ok": ["hotend_fan"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H53", "set": "test_H", "primary": "xy_pulleys_idlers", "ok": ["firmware_config_macros", "xy_pulleys_idlers"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "R12", "set": "test_A", "primary": "slicer_settings", "ok": ["slicer_settings"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "H09", "set": "test_C", "primary": "hotend_thermistor", "ok": ["bed_thermistor", "hotend_thermistor"], "modes": [], "parts": [], "person": "person2", "search": null}
+{"id": "C10", "set": "test_A", "primary": "xy_motors_drivers", "ok": ["xy_motors_drivers"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "P06", "set": "practice", "primary": "umbilical_wiring", "ok": ["hotend_thermistor", "umbilical_wiring"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H07", "set": "test_C", "primary": "firmware_config_macros", "ok": ["firmware_config_macros", "xy_belts", "xy_motors_drivers"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H24", "set": "test_E", "primary": "firmware_config_macros", "ok": ["firmware_config_macros", "z_motor_leadscrew", "z_rails"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H66", "set": "test_H", "primary": "controller_board", "ok": ["controller_board", "firmware_config_macros"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "P11", "set": "practice", "primary": "xy_pulleys_idlers", "ok": ["xy_belts", "xy_pulleys_idlers"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H69", "set": "test_H", "primary": "part_cooling_fan", "ok": ["part_cooling_fan", "toolhead"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "C21", "set": "test_B", "primary": "toolhead", "ok": ["firmware_config_macros", "toolhead"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "R08", "set": "test_A", "primary": "part_cooling_fan", "ok": ["part_cooling_fan"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H37", "set": "test_G", "primary": "filament_material", "ok": ["filament_material"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H26", "set": "test_F", "primary": "umbilical_wiring", "ok": ["extruder_motor", "umbilical_wiring"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H61", "set": "test_H", "primary": "hotend_heater", "ok": ["hotend_heater"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "P13", "set": "practice", "primary": "bed_plate_carrier", "ok": ["bed_plate_carrier"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "C24", "set": "test_B", "primary": "controller_board", "ok": ["controller_board", "xy_motors_drivers"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H64", "set": "test_H", "primary": "host_computer", "ok": ["host_computer"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H57", "set": "test_H", "primary": "slicer_settings", "ok": ["part_cooling_fan", "slicer_settings"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "C06", "set": "test_A", "primary": "z_endstop", "ok": ["z_endstop"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H36", "set": "test_G", "primary": "extruder_gears_guidler", "ok": ["extruder_gears_guidler"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H49", "set": "test_H", "primary": "firmware_config_macros", "ok": ["firmware_config_macros"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H25", "set": "test_E", "primary": "heatbreak_ptfe", "ok": ["heatbreak_ptfe", "hotend_fan"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H71", "set": "test_H", "primary": "extruder_gears_guidler", "ok": ["extruder_gears_guidler"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H11", "set": "test_D", "primary": "hotend_fan", "ok": ["hotend_fan", "umbilical_wiring"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "P07", "set": "practice", "primary": "firmware_config_macros", "ok": ["firmware_config_macros", "z_endstop"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H41", "set": "test_H", "primary": "firmware_config_macros", "ok": ["controller_board", "firmware_config_macros"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H62", "set": "test_H", "primary": "firmware_config_macros", "ok": ["firmware_config_macros", "part_cooling_fan"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "C05", "set": "test_A", "primary": "bed_heater", "ok": ["bed_heater", "controller_board"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H51", "set": "test_H", "primary": "heatbreak_ptfe", "ok": ["heatbreak_ptfe", "hotend_fan"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H22", "set": "test_E", "primary": "firmware_config_macros", "ok": ["controller_board", "firmware_config_macros"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "R28", "set": "test_B", "primary": "umbilical_wiring", "ok": ["hotend_thermistor", "umbilical_wiring"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H65", "set": "test_H", "primary": "umbilical_wiring", "ok": ["extruder_motor", "umbilical_wiring"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "C18", "set": "test_B", "primary": "z_motor_leadscrew", "ok": ["z_motor_leadscrew", "z_rails"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "P04", "set": "practice", "primary": "firmware_config_macros", "ok": ["firmware_config_macros"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H19", "set": "test_E", "primary": "z_rails", "ok": ["z_motor_leadscrew", "z_rails"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "R04", "set": "test_A", "primary": "power_supply", "ok": ["host_computer", "power_supply"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "C09", "set": "test_A", "primary": "xy_pulleys_idlers", "ok": ["xy_belts", "xy_pulleys_idlers"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "P12", "set": "practice", "primary": "firmware_config_macros", "ok": ["firmware_config_macros", "hotend_heater", "part_cooling_fan"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "P10", "set": "practice", "primary": "xy_pulleys_idlers", "ok": ["xy_belts", "xy_motors_drivers", "xy_pulleys_idlers"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H23", "set": "test_E", "primary": "x_linear_rail", "ok": ["x_linear_rail"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "C17", "set": "test_B", "primary": "bed_plate_carrier", "ok": ["bed_plate_carrier"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "C22", "set": "test_B", "primary": "firmware_config_macros", "ok": ["extruder_motor", "firmware_config_macros", "hotend_heater"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H14", "set": "test_D", "primary": "extruder_gears_guidler", "ok": ["extruder_gears_guidler", "extruder_motor"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H42", "set": "test_H", "primary": "power_supply", "ok": ["dc_power_wiring", "power_supply"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H43", "set": "test_H", "primary": "slicer_settings", "ok": ["slicer_settings"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "R14", "set": "test_A", "primary": "umbilical_wiring", "ok": ["hotend_fan", "part_cooling_fan", "umbilical_wiring"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "R19", "set": "test_B", "primary": "slicer_settings", "ok": ["firmware_config_macros", "slicer_settings", "xy_motors_drivers"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H35", "set": "test_G", "primary": "nozzle", "ok": ["heatbreak_ptfe", "nozzle"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "H59", "set": "test_H", "primary": "slicer_settings", "ok": ["slicer_settings", "xy_motors_drivers"], "modes": [], "parts": [], "person": "person3", "search": null}
+{"id": "C02", "set": "test_A", "primary": "hotend_thermistor", "ok": ["hotend_thermistor", "umbilical_wiring"], "modes": [], "parts": [], "person": "person3", "search": null}

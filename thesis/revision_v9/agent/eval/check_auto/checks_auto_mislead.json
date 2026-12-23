@@ -1,0 +1,935 @@
+{
+ "H05": [
+  {
+   "symptom": "grinding_fil",
+   "type": "look",
+   "question": "Do the extruder gears turn but the filament does not move (chewed, ground filament)?",
+   "answer": "No",
+   "misleading": true
+  },
+  {
+   "symptom": "temp_moves_head",
+   "type": "test",
+   "question": "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "fan_stutter",
+   "type": "look",
+   "question": "Does a toolhead fan stutter or stop and start?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H07": [
+  {
+   "symptom": "shift_y",
+   "type": "look",
+   "question": "Does the shift go only along Y (front-back)?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "rough_y",
+   "type": "feel",
+   "question": "With motors off, does the gantry feel rough, tight or notchy in Y?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "shift_same_height",
+   "type": "look",
+   "question": "With the same model, does the shift happen at about the same height every time?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H11": [
+  {
+   "symptom": "temp_moves_head",
+   "type": "test",
+   "question": "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "temp_off_room",
+   "type": "screen",
+   "question": "When the printer is cold, does a reading show far from room temperature (or -14, 0, 400 C)?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "heater_open",
+   "type": "measure",
+   "question": "Measured with a multimeter (power off), is a heater's resistance open (OL)?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H12": [
+  {
+   "symptom": "bed_temp_jumps",
+   "type": "screen",
+   "question": "Does the bed temperature reading jump or show nonsense?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "adc_error",
+   "type": "screen",
+   "question": "Does Klipper stop with 'ADC out of range'?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "fuse_open",
+   "type": "measure",
+   "question": "Measured across the bed's thermal fuse (power off), is it open (OL)?",
+   "answer": "Yes",
+   "misleading": false
+  }
+ ],
+ "H14": [
+  {
+   "symptom": "grinding_fil",
+   "type": "look",
+   "question": "Do the extruder gears turn but the filament does not move (chewed, ground filament)?",
+   "answer": "No",
+   "misleading": true
+  },
+  {
+   "symptom": "swollen_end",
+   "type": "look",
+   "question": "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "hotend_fan_stop",
+   "type": "look",
+   "question": "Is the hotend (heatsink) fan not spinning, or spinning slowly, while the hotend is hot?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H15": [
+  {
+   "symptom": "temp_moves_head",
+   "type": "test",
+   "question": "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "slower_fixes",
+   "type": "test",
+   "question": "If you lower the speed and acceleration, do the shifts or skips stop?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "fan_stutter",
+   "type": "look",
+   "question": "Does a toolhead fan stutter or stop and start?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H16": [
+  {
+   "symptom": "xy_clunk",
+   "type": "listen",
+   "question": "Is there a loud click, thump or bang from the motion system?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "ringing",
+   "type": "look",
+   "question": "Are there ripples/ghosting after corners?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "slower_fixes",
+   "type": "test",
+   "question": "If you lower the speed and acceleration, do the shifts or skips stop?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H17": [
+  {
+   "symptom": "web_dead",
+   "type": "screen",
+   "question": "Does the web interface (Mainsail/Fluidd) stop loading or freeze?",
+   "answer": "No",
+   "misleading": true
+  },
+  {
+   "symptom": "tug_resets",
+   "type": "test",
+   "question": "Does the board reset when you gently tug the 24 V wires at the board?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "board_hot",
+   "type": "feel",
+   "question": "Does the electronics bay fan not run, or the board/drivers get very hot?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H19": [
+  {
+   "symptom": "z_crash",
+   "type": "look",
+   "question": "When Z homes, does the bed crash or not stop?",
+   "answer": "Yes",
+   "misleading": true
+  }
+ ],
+ "H20": [
+  {
+   "symptom": "temp_moves_head",
+   "type": "test",
+   "question": "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "tug_resets",
+   "type": "test",
+   "question": "Does the board reset when you gently tug the 24 V wires at the board?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "heater_open",
+   "type": "measure",
+   "question": "Measured with a multimeter (power off), is a heater's resistance open (OL)?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H22": [
+  {
+   "symptom": "lost_comm",
+   "type": "screen",
+   "question": "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "board_hot",
+   "type": "feel",
+   "question": "Does the electronics bay fan not run, or the board/drivers get very hot?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H23": [
+  {
+   "symptom": "ringing",
+   "type": "look",
+   "question": "Are there ripples/ghosting after corners?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "shift_same_height",
+   "type": "look",
+   "question": "With the same model, does the shift happen at about the same height every time?",
+   "answer": "Yes",
+   "misleading": false
+  },
+  {
+   "symptom": "xy_squeak",
+   "type": "listen",
+   "question": "Is there squeaking when the head moves?",
+   "answer": "Yes",
+   "misleading": false
+  }
+ ],
+ "H24": [
+  {
+   "symptom": "z_bind",
+   "type": "feel",
+   "question": "With the motor off, does the bed feel tight or uneven when moved by hand in Z?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "z_banding",
+   "type": "look",
+   "question": "Are there regular wavy lines / bands in Z on the walls?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "z_crash",
+   "type": "look",
+   "question": "When Z homes, does the bed crash or not stop?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H25": [
+  {
+   "symptom": "swollen_end",
+   "type": "look",
+   "question": "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "leak_top",
+   "type": "look",
+   "question": "Does plastic leak around the top of the nozzle / heater block?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H28": [
+  {
+   "symptom": "hard_push",
+   "type": "test",
+   "question": "With the extruder idler opened and the hotend hot, is it hard to push filament through by hand?",
+   "answer": "No",
+   "misleading": true
+  },
+  {
+   "symptom": "stops_midprint",
+   "type": "look",
+   "question": "Does extrusion start fine and then stop after some minutes, while the head keeps moving?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "click_slow",
+   "type": "test",
+   "question": "At printing temperature, does it still click or fail when you extrude slowly (about 2 mm/s)?",
+   "answer": "Yes",
+   "misleading": false
+  }
+ ],
+ "H29": [
+  {
+   "symptom": "lost_comm",
+   "type": "screen",
+   "question": "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "temp_moves_head",
+   "type": "test",
+   "question": "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "drop_part_fan",
+   "type": "screen",
+   "question": "Does the hotend temperature drop when the part cooling fan turns on?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H32": [
+  {
+   "symptom": "bed_temp_jumps",
+   "type": "screen",
+   "question": "Does the bed temperature reading jump or show nonsense?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "adc_error",
+   "type": "screen",
+   "question": "Does Klipper stop with 'ADC out of range'?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "fl_one_side",
+   "type": "look",
+   "question": "Is the first layer good on one side and bad on the other?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H36": [
+  {
+   "symptom": "spool_snag",
+   "type": "look",
+   "question": "Is the spool tangled, hard to pull, or does the filament path snag?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "stops_midprint",
+   "type": "look",
+   "question": "Does extrusion start fine and then stop after some minutes, while the head keeps moving?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "clicking",
+   "type": "listen",
+   "question": "Does the extruder click, knock or jump back?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H37": [
+  {
+   "symptom": "no_extrusion",
+   "type": "look",
+   "question": "Does no plastic come out at all?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "stops_midprint",
+   "type": "look",
+   "question": "Does extrusion start fine and then stop after some minutes, while the head keeps moving?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "hard_push",
+   "type": "test",
+   "question": "With the extruder idler opened and the hotend hot, is it hard to push filament through by hand?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H42": [
+  {
+   "symptom": "tug_resets",
+   "type": "test",
+   "question": "Does the board reset when you gently tug the 24 V wires at the board?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "all_power_off",
+   "type": "look",
+   "question": "Does everything go off at once (lights, fans, Raspberry Pi)?",
+   "answer": "Yes",
+   "misleading": false
+  },
+  {
+   "symptom": "bed_not_heat",
+   "type": "screen",
+   "question": "Does the bed heat slowly, not reach its target, or stop heating ('heater_bed not heating at expected rate')?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H43": [
+  {
+   "symptom": "clicking",
+   "type": "listen",
+   "question": "Does the extruder click, knock or jump back?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "motor_hot",
+   "type": "feel",
+   "question": "Does the extruder motor get too hot to touch?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "rotdist_wrong",
+   "type": "test",
+   "question": "Does an extrusion test (mark, extrude 100 mm) feed clearly more or less than commanded, every time the same?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H44": [
+  {
+   "symptom": "hotend_fan_stop",
+   "type": "look",
+   "question": "Is the hotend (heatsink) fan not spinning, or spinning slowly, while the hotend is hot?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "spool_snag",
+   "type": "look",
+   "question": "Is the spool tangled, hard to pull, or does the filament path snag?",
+   "answer": "Yes",
+   "misleading": false
+  },
+  {
+   "symptom": "swollen_end",
+   "type": "look",
+   "question": "When you pull the filament out, is the end swollen or a blob of soft plastic stuck above the nozzle?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H46": [
+  {
+   "symptom": "unable_connect",
+   "type": "screen",
+   "question": "Does Klipper say 'mcu: Unable to connect' at start?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "lost_comm",
+   "type": "screen",
+   "question": "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+   "answer": "Yes",
+   "misleading": false
+  },
+  {
+   "symptom": "tug_resets",
+   "type": "test",
+   "question": "Does the board reset when you gently tug the 24 V wires at the board?",
+   "answer": "Yes",
+   "misleading": false
+  }
+ ],
+ "H47": [
+  {
+   "symptom": "layer_shift",
+   "type": "look",
+   "question": "Do layers shift sideways partway up the print?",
+   "answer": "No",
+   "misleading": true
+  },
+  {
+   "symptom": "belt_slack",
+   "type": "measure",
+   "question": "Is a belt loose or clearly lower in pitch than the other when plucked?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "pulley_marks",
+   "type": "test",
+   "question": "Mark the A/B pulleys and motor shafts with a pen. After a print, have the marks moved apart?",
+   "answer": "Yes",
+   "misleading": false
+  }
+ ],
+ "H51": [
+  {
+   "symptom": "stops_midprint",
+   "type": "look",
+   "question": "Does extrusion start fine and then stop after some minutes, while the head keeps moving?",
+   "answer": "No",
+   "misleading": true
+  },
+  {
+   "symptom": "temp_moves_head",
+   "type": "test",
+   "question": "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "fan_noise",
+   "type": "listen",
+   "question": "Is there a rattling or buzzing fan noise?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H52": [
+  {
+   "symptom": "xy_grind",
+   "type": "listen",
+   "question": "Is there a grinding or scraping noise when the head moves?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "layer_shift",
+   "type": "look",
+   "question": "Do layers shift sideways partway up the print?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H53": [
+  {
+   "symptom": "layer_shift",
+   "type": "look",
+   "question": "Do layers shift sideways partway up the print?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "pulley_marks",
+   "type": "test",
+   "question": "Mark the A/B pulleys and motor shafts with a pen. After a print, have the marks moved apart?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "xy_clunk",
+   "type": "listen",
+   "question": "Is there a loud click, thump or bang from the motion system?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H54": [
+  {
+   "symptom": "rough_y",
+   "type": "feel",
+   "question": "With motors off, does the gantry feel rough, tight or notchy in Y?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "xy_grind",
+   "type": "listen",
+   "question": "Is there a grinding or scraping noise when the head moves?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "shift_same_height",
+   "type": "look",
+   "question": "With the same model, does the shift happen at about the same height every time?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H57": [
+  {
+   "symptom": "temp_moves_head",
+   "type": "test",
+   "question": "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "overhang_droop",
+   "type": "look",
+   "question": "Do overhangs and bridges droop or curl (poor cooling)?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "pid_osc",
+   "type": "screen",
+   "question": "Does the hotend temperature swing slowly up and down around the target?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H59": [
+  {
+   "symptom": "rough_x",
+   "type": "feel",
+   "question": "With motors off, does the head feel rough, tight or notchy in X?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "shift_x",
+   "type": "look",
+   "question": "Does the shift go only along X (left-right)?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "rough_y",
+   "type": "feel",
+   "question": "With motors off, does the gantry feel rough, tight or notchy in Y?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H62": [
+  {
+   "symptom": "temp_moves_head",
+   "type": "test",
+   "question": "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "fan_stutter",
+   "type": "look",
+   "question": "Does a toolhead fan stutter or stop and start?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "clicking",
+   "type": "listen",
+   "question": "Does the extruder click, knock or jump back?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H63": [
+  {
+   "symptom": "temp_moves_head",
+   "type": "test",
+   "question": "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+   "answer": "No",
+   "misleading": true
+  },
+  {
+   "symptom": "temp_off_room",
+   "type": "screen",
+   "question": "When the printer is cold, does a reading show far from room temperature (or -14, 0, 400 C)?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "hot_spikes",
+   "type": "screen",
+   "question": "Does the hotend reading jump suddenly (spikes or drops) and then come back?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "H64": [
+  {
+   "symptom": "drop_part_fan",
+   "type": "screen",
+   "question": "Does the hotend temperature drop when the part cooling fan turns on?",
+   "answer": "Yes",
+   "misleading": true
+  }
+ ],
+ "H65": [
+  {
+   "symptom": "fan_stutter",
+   "type": "look",
+   "question": "Does a toolhead fan stutter or stop and start?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "temp_moves_head",
+   "type": "test",
+   "question": "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+   "answer": "Yes",
+   "misleading": false
+  }
+ ],
+ "H71": [
+  {
+   "symptom": "grinding_fil",
+   "type": "look",
+   "question": "Do the extruder gears turn but the filament does not move (chewed, ground filament)?",
+   "answer": "No",
+   "misleading": true
+  },
+  {
+   "symptom": "temp_moves_head",
+   "type": "test",
+   "question": "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "fan_stutter",
+   "type": "look",
+   "question": "Does a toolhead fan stutter or stop and start?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "R16": [
+  {
+   "symptom": "temp_moves_head",
+   "type": "test",
+   "question": "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "layer_shift",
+   "type": "look",
+   "question": "Do layers shift sideways partway up the print?",
+   "answer": "Yes",
+   "misleading": false
+  },
+  {
+   "symptom": "hot_spikes",
+   "type": "screen",
+   "question": "Does the hotend reading jump suddenly (spikes or drops) and then come back?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "R17": [
+  {
+   "symptom": "tug_resets",
+   "type": "test",
+   "question": "Does the board reset when you gently tug the 24 V wires at the board?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "temp_moves_head",
+   "type": "test",
+   "question": "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "lost_comm",
+   "type": "screen",
+   "question": "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "R19": [
+  {
+   "symptom": "pulley_marks",
+   "type": "test",
+   "question": "Mark the A/B pulleys and motor shafts with a pen. After a print, have the marks moved apart?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "xy_clunk",
+   "type": "listen",
+   "question": "Is there a loud click, thump or bang from the motion system?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "board_hot",
+   "type": "feel",
+   "question": "Does the electronics bay fan not run, or the board/drivers get very hot?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "R20": [
+  {
+   "symptom": "layer_shift",
+   "type": "look",
+   "question": "Do layers shift sideways partway up the print?",
+   "answer": "No",
+   "misleading": true
+  },
+  {
+   "symptom": "fl_high",
+   "type": "look",
+   "question": "Is the first layer too high / not sticking everywhere?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "fl_squish",
+   "type": "look",
+   "question": "Is the first layer squished everywhere (nozzle too close)?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "R21": [
+  {
+   "symptom": "rough_x",
+   "type": "feel",
+   "question": "With motors off, does the head feel rough, tight or notchy in X?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "shift_x",
+   "type": "look",
+   "question": "Does the shift go only along X (left-right)?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "xy_squeak",
+   "type": "listen",
+   "question": "Is there squeaking when the head moves?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "R25": [
+  {
+   "symptom": "z_bind",
+   "type": "feel",
+   "question": "With the motor off, does the bed feel tight or uneven when moved by hand in Z?",
+   "answer": "No",
+   "misleading": true
+  },
+  {
+   "symptom": "z_crash",
+   "type": "look",
+   "question": "When Z homes, does the bed crash or not stop?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "z_banding",
+   "type": "look",
+   "question": "Are there regular wavy lines / bands in Z on the walls?",
+   "answer": "Yes",
+   "misleading": false
+  }
+ ],
+ "R27": [
+  {
+   "symptom": "tug_resets",
+   "type": "test",
+   "question": "Does the board reset when you gently tug the 24 V wires at the board?",
+   "answer": "Yes",
+   "misleading": true
+  },
+  {
+   "symptom": "unable_connect",
+   "type": "screen",
+   "question": "Does Klipper say 'mcu: Unable to connect' at start?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "web_dead",
+   "type": "screen",
+   "question": "Does the web interface (Mainsail/Fluidd) stop loading or freeze?",
+   "answer": "No",
+   "misleading": false
+  }
+ ],
+ "R30": [
+  {
+   "symptom": "web_dead",
+   "type": "screen",
+   "question": "Does the web interface (Mainsail/Fluidd) stop loading or freeze?",
+   "answer": "No",
+   "misleading": true
+  },
+  {
+   "symptom": "temp_moves_head",
+   "type": "test",
+   "question": "Does the temperature problem appear or get worse when the toolhead moves or you move its cable?",
+   "answer": "No",
+   "misleading": false
+  },
+  {
+   "symptom": "lost_comm",
+   "type": "screen",
+   "question": "Does Klipper show 'Lost communication with MCU' (the Pi stays on but motors and heaters stop)?",
+   "answer": "No",
+   "misleading": false
+  }
+ ]
+}

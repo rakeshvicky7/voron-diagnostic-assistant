@@ -1,0 +1,80 @@
+[
+ {
+  "id": "R16",
+  "source": "https://forum.vorondesign.com/threads/1244",
+  "opener": "Strong ghosting on prints that input shaping cannot remove; the Y resonance chart shows a large spike that looks like it belongs to X.",
+  "cause_to_leave_out": "Low-quality linear rails/carriages with play"
+ },
+ {
+  "id": "R23",
+  "source": "https://forum.vorondesign.com/threads/1665",
+  "opener": "Z homes once, moves away from the switch, then makes a loud ratcheting noise and will not move further; it grinds after a few millimetres.",
+  "cause_to_leave_out": "Z run current too low (0.37 A) for the load; possible rail binding"
+ },
+ {
+  "id": "R30",
+  "source": "https://forum.vorondesign.com/threads/780",
+  "opener": "Input-shaper calibration does not work: the accelerometer on the umbilical board gives no usable measurement.",
+  "cause_to_leave_out": "Incompatibility/communication issue between the Pi 4 and the Picobilical accelerometer; worked with a Pi 3B+"
+ },
+ {
+  "id": "H07",
+  "source": "https://forum.vorondesign.com/threads/strange-vibration-noise-on-y-axis-moves-and-extrusion-issues.609/",
+  "opener": "There is a strange vibration and buzzing noise on Y moves, and the extrusion looks bad too.",
+  "cause_to_leave_out": "TMC drivers set to interpolate=true (motors buzz, frame resonance); belts also not tensioned correctly"
+ },
+ {
+  "id": "H14",
+  "source": "https://forum.vorondesign.com/threads/voron-0-2-cannot-pull-thread.827/",
+  "opener": "It has an intermittent issue where it stops extruding and the extruder motor gets very hot.",
+  "cause_to_leave_out": "grub screw of the extruder gear not tightened"
+ },
+ {
+  "id": "H21",
+  "source": "https://forum.vorondesign.com/threads/extruder-temp-spikes.809/",
+  "opener": "It was printing fine, but all of a sudden the hotend temperature reading randomly spikes to 600 C and then I get an error. The temperature does not really reach that. I made sure there is no broken wire, and the same hotend works without spikes on my other printer.",
+  "cause_to_leave_out": "cracked connector of the thermistor at the toolhead board"
+ },
+ {
+  "id": "H28",
+  "source": "https://forum.vorondesign.com/threads/top-layer-of-printed-voron-parts-are-a-little-rough.942/",
+  "opener": "The top layer of my ABS prints is a little rough, I need to sand the parts to get a good fit. Changing the top layer flow did not help.",
+  "cause_to_leave_out": "badly worn nozzle"
+ },
+ {
+  "id": "H35",
+  "source": "https://forum.vorondesign.com/threads/mosquito-nozzle-leaking.406/",
+  "opener": "I keep getting plastic oozing through the threads and down the outside of the nozzle. The manufacturer sent me a new heater block but that did not fix it.",
+  "cause_to_leave_out": "wrong nozzle type (too short), gap at the threads"
+ },
+ {
+  "id": "H42",
+  "source": "https://forum.vorondesign.com/threads/mcu-timeout-on-connect.2039/",
+  "opener": "The printer stops dead at random points in a print (sometimes after 20 minutes, sometimes after 2 hours) and only a power cycle brings it back. The logs show \"mcu 'mcu': Timeout on connect\" and \"Lost communication with MCU 'mcu'\", and the Pi's system log shows both USB boards disconnecting at the same moment. Better ventilation, matching firmware versions, a separate 5 V supply for the Pi, a new USB cable, UART instead of USB, a Pi 5, and turning off the camera and display have not stopped it.",
+  "cause_to_leave_out": "The kit's 24 V Mornsun PSU was not giving stable power to the SKR Pico and Picobilical; a Meanwell PSU fixed it."
+ },
+ {
+  "id": "H49",
+  "source": "https://forum.vorondesign.com/threads/voron-0-1-build-homes-wrongly.587/",
+  "opener": "First build, now setting it up. STEPPER_BUZZ for stepper_x and stepper_y turns each motor clockwise and back correctly, but when I home the printer the toolhead moves off diagonally toward the front-left. I've checked against the V0 motor configuration diagram.",
+  "cause_to_leave_out": "printer.cfg did not set kinematics to corexy, so only one motor ran at a time during homing."
+ },
+ {
+  "id": "H56",
+  "source": "https://forum.vorondesign.com/threads/gantry-struggles-to-reach-xy-endswitch.972/",
+  "opener": "While homing, Y now moves fine, but on X the motors just grind and the toolhead does not travel toward the endstop. When I disconnect one motor at a time, each motor seems to turn correctly on its own.",
+  "cause_to_leave_out": "One CoreXY motor direction was inverted in printer.cfg (dir_pin needed inverting)."
+ },
+ {
+  "id": "H63",
+  "source": "https://klipper.discourse.group/t/bad-thermistor-heater-extruder-not-heating-at-expected-rate/13264",
+  "opener": "Since I fitted a new hotend, overnight prints shut down with \"Heater Extruder Not Heating At Expected Rate\". The temperature graph shows several sharp short dips downward. I ran PID tuning with the cooling fans both on and off and still get the error.",
+  "cause_to_leave_out": "A hotend wire was damaged by movement and rubbing, so the connection broke for short moments as the head moved."
+ },
+ {
+  "id": "H70",
+  "source": "https://klipper.discourse.group/t/mcu-shutdown-timer-too-close-sd-card/21693",
+  "opener": "Now and then the printer stops mid-print with \"MCU shutdown: Timer too close\", and it also happened while running input shaper calibration. The web interface sometimes freezes or drops the connection, and longer prints fail more often. The webcam was unplugged during the tests, the 5 V buck output reads a steady 5.05 V, and I shielded the serial link to the board.",
+  "cause_to_leave_out": "The Pi's old, slow SD card was failing and gave I/O errors; a new card with the configs copied over fixed it."
+ }
+]

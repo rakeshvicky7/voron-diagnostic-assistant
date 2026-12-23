@@ -1,0 +1,102 @@
+id,set,part,visible,real,1 one-shot,2 + log,3 + realistic Q&A,4 + log + realistic Q&A,5 + ideal Q&A,6 + log + ideal Q&A,log_symptoms,tech_answers
+C15,test_B,extruder_motor,False,False,,,,,,,,
+C16,test_B,z_motor_leadscrew,False,False,2,2,,,2,2,,
+C17,test_B,bed_plate_carrier,False,False,1,1,,,1,1,,
+C18,test_B,z_motor_leadscrew,False,False,1,1,,,1,1,,
+C19,test_B,hotend_thermistor,True,False,1,1,,,1,1,temp_off_room,
+C20,test_B,hotend_heater,True,False,2,1,,,1,1,hot_not_heat,
+C21,test_B,toolhead,False,False,1,1,,,1,1,,
+C22,test_B,firmware_config_macros,True,False,1,,,,2,,,
+C23,test_B,firmware_config_macros,True,False,1,,,,2,,,
+C24,test_B,controller_board,True,False,2,1,,,1,1,unable_connect,
+C25,test_B,heatbreak_ptfe,False,False,,,,,,,,
+C26,test_B,umbilical_wiring,True,False,1,1,,,1,1,adc_error,
+C27,test_B,filament_runout_sensor,True,False,,1,,,1,1,runout_msg,
+C28,test_B,filament_material,False,False,1,1,,,1,1,,
+R15,test_B,filament_runout_sensor,True,True,1,1,1,1,1,1,runout_msg,lost_comm=?; spool_snag=?
+R16,test_B,x_linear_rail,False,True,,,,,,,,layer_shift=?; pulley_marks=?; xy_clunk=?
+R17,test_B,hotend_heater,True,True,3,3,3,3,3,3,hot_not_heat,under_load_off=?; cord_sensitive=?; while_heating=?
+R18,test_B,umbilical_wiring,True,True,1,1,1,1,1,1,adc_error,swollen_end=?; adc_error=?; clicking=?
+R19,test_B,slicer_settings,False,True,1,1,1,1,1,1,,pulley_marks=?; rough_y=?; rough_x=?
+R20,test_B,xy_motors_drivers,True,True,2,,2,,2,,,runout_msg=?; runout_false=?; lost_comm=?
+R21,test_B,umbilical_wiring,True,True,,,,,1,1,adc_error,layer_shift=?; pulley_marks=?; belt_slack=?
+R22,test_B,hotend_fan,False,True,,,,,,,,drop_part_fan=?; runout_msg=?; shift_same_height=?
+R23,test_B,z_motor_leadscrew,False,True,1,1,1,1,1,1,,homing_jump=?; z_early=?; z_bind=?
+R24,test_B,umbilical_wiring,True,True,,,,,2,2,adc_error,all_power_off=?; under_load_off=?; cord_sensitive=?
+R25,test_B,z_rails,False,True,1,1,1,1,1,1,,z_crash=no; z_bind=?; always=?
+R26,test_B,firmware_config_macros,True,True,1,1,1,1,1,1,,home_anywhere=?; bed_not_heat=?; z_bind=?
+R27,test_B,power_supply,True,True,2,2,2,2,2,1,all_power_off comes_back_on,layer_shift=?; web_dead=?; swollen_end=?
+R28,test_B,umbilical_wiring,True,True,1,1,1,1,1,1,adc_error,temp_moves_head=?; temp_off_room=?; fan_stutter=?
+R29,test_B,extruder_gears_guidler,False,True,,,,,,,,stops_midprint=?; after_minutes=?; swollen_end=?
+R30,test_B,host_computer,True,True,1,1,1,1,1,1,timer_close pid_osc,runout_msg=?; shift_same_height=?; layer_shift=?
+H01,test_C,umbilical_wiring,True,True,1,2,1,2,1,2,adc_error,bed_cold_stuck=?; fuse_open=?; drop_part_fan=?
+H02,test_C,umbilical_wiring,True,True,2,3,2,3,1,2,adc_error,bed_cold_stuck=?; comes_back_on=?; under_load_off=?
+H03,test_C,hotend_thermistor,True,True,2,1,2,1,1,1,temp_off_room,hot_not_heat=?; bed_not_heat=?; bed_temp_jumps=?
+H04,test_C,bed_heater,True,True,2,2,2,2,1,1,,bed_cold_stuck=yes; fuse_open=?; fl_high=?
+H05,test_C,extruder_gears_guidler,False,True,1,1,1,1,1,1,,worse_fast=?; grinding_fil=?; stops_midprint=?
+H06,test_C,firmware_config_macros,True,True,1,1,1,1,1,1,,z_early=?; fl_high=?; fl_one_side=?
+H07,test_C,firmware_config_macros,True,True,1,,1,,,,,runout_msg=?; runout_false=?; ringing=?
+H08,test_C,y_linear_rails,False,True,1,1,1,1,1,1,,stops_midprint=?; clicking=?; shift_same_height=?
+H09,test_C,hotend_thermistor,True,True,1,1,1,1,1,1,temp_off_room,hot_spikes=?; bed_not_heat=?; adc_error=?
+H10,test_D,part_cooling_fan,False,True,1,1,1,1,1,1,,stops_midprint=?; overhang_droop=?; swollen_end=?
+H11,test_D,hotend_fan,False,True,1,1,1,1,1,1,,web_dead=?; tug_resets=?; temp_moves_head=?
+H12,test_D,bed_thermal_fuse,True,True,1,1,1,1,1,1,bed_not_heat pid_osc,fuse_open=?; fl_high=?; while_heating=yes
+H13,test_D,extruder_gears_guidler,False,True,,,,,,,,after_minutes=?; hotend_fan_stop=?; swollen_end=?
+H14,test_D,extruder_gears_guidler,False,True,1,1,1,1,1,1,,swollen_end=?; clicking=?; worse_fast=?
+H15,test_D,xy_belts,False,True,,,,,2,2,,rough_y=?; rough_x=?; xy_squeak=?
+H16,test_D,firmware_config_macros,True,True,,,,,,,,rough_y=?; rough_x=?; xy_squeak=?
+H17,test_D,host_computer,True,True,1,1,1,1,1,1,timer_close,web_dead=?; tug_resets=?; under_load_off=?
+H18,test_D,hotend_fan,False,True,,,,,,3,,layer_shift=?; shift_diag=?; pulley_marks=?
+H19,test_E,z_rails,False,True,2,2,1,1,1,1,,z_bind=?; bed_cold_stuck=?; z_crash=no
+H20,test_E,hotend_heater,True,True,,,,,2,2,hot_not_heat,bed_cold_stuck=?; all_power_off=?; fuse_open=?
+H21,test_E,umbilical_wiring,True,True,1,1,1,1,1,1,hot_not_heat hot_spikes pid_osc,bed_cold_stuck=?; while_heating=?; adc_error=?
+H22,test_E,firmware_config_macros,True,True,,,,,3,3,,layer_shift=?; z_early=?; pulley_marks=?
+H23,test_E,x_linear_rail,False,True,3,2,3,2,1,1,,rough_x=?; shift_same_height=?; layer_shift=?
+H24,test_E,firmware_config_macros,True,True,2,2,2,2,2,2,,homing_jump=?; fl_varies=?; lost_comm=?
+H25,test_E,heatbreak_ptfe,False,True,1,1,1,1,1,1,,stops_midprint=?; swollen_end=?; curl_extrude=?
+H26,test_F,umbilical_wiring,True,True,1,1,1,1,1,1,adc_error,hard_push=?; worse_fast=?; fan_stutter=?
+H27,test_F,host_computer,True,True,1,1,1,1,1,1,timer_close,overhang_droop=?; web_dead=?; lost_comm=?
+H28,test_F,nozzle,False,True,2,2,2,2,1,1,,worse_fast=?; grinding_fil=?; hard_push=?
+H29,test_F,firmware_config_macros,True,True,1,1,1,1,1,1,,bed_temp_jumps=?; bed_not_heat=?; adc_error=?
+H30,test_F,xy_pulleys_idlers,False,True,1,1,1,1,1,1,,after_maintenance=?; layer_shift=?; shift_same_height=?
+H31,test_F,extruder_motor,False,True,1,1,1,1,1,1,,lost_comm=?; no_extrusion=?; tug_resets=?
+H32,test_F,firmware_config_macros,True,True,3,3,3,3,2,3,,bed_cold_stuck=?; bed_temp_jumps=?; while_heating=?
+H33,test_G,bed_plate_carrier,False,True,1,1,1,1,1,1,,fl_one_side=?; runout_msg=?; shift_same_height=?
+H34,test_G,dc_power_wiring,True,False,1,1,,,1,1,lost_comm,
+H35,test_G,nozzle,False,True,1,1,1,1,1,1,,runout_msg=?; popping=?; stops_midprint=?
+H36,test_G,extruder_gears_guidler,False,True,1,1,1,1,1,1,,under_extrusion=?; spool_snag=?; lost_comm=?
+H37,test_G,filament_material,False,True,1,1,1,1,1,1,,runout_msg=?; under_extrusion=yes; clicking=?
+H38,test_G,host_computer,True,True,1,1,1,1,1,1,lost_comm,pi_reboots=?; under_load_off=?; timer_close=?
+H39,test_G,nozzle,False,True,1,1,1,1,1,1,,stops_midprint=?; clicking=?; hard_push=?
+H40,test_H,mains_power_input,True,True,1,1,1,1,1,1,all_power_off comes_back_on,psu_led_off=yes; stays_dead=yes
+H41,test_H,firmware_config_macros,True,True,,,,,,,,after_minutes=?; board_hot=?; ringing=?
+H42,test_H,power_supply,True,True,2,1,2,1,2,1,all_power_off comes_back_on,web_dead=?; tug_resets=?; swollen_end=?
+H43,test_H,slicer_settings,False,True,1,1,1,1,1,1,,grinding_fil=?; hard_push=?; after_slicer_change=?
+H44,test_H,filament_material,False,True,1,1,1,1,1,1,,hotend_fan_stop=?; stops_midprint=yes; leak_top=?
+H45,test_H,firmware_config_macros,True,True,2,2,2,2,1,1,,curl_extrude=?; click_slow=?; stops_midprint=?
+H46,test_H,dc_power_wiring,True,True,,3,,3,3,1,lost_comm pid_osc,hard_push=?; under_extrusion=?; clicking=?
+H47,test_H,xy_pulleys_idlers,False,True,1,1,1,1,1,1,,layer_shift=?; pulley_marks=?; xy_clunk=?
+H48,test_H,firmware_config_macros,True,True,1,1,1,1,1,1,,home_anywhere=?; ringing=?; lost_comm=?
+H49,test_H,firmware_config_macros,True,True,,,,,,,,all_power_off=?; layer_shift=?; under_load_off=?
+H50,test_H,xy_motors_drivers,True,True,1,1,1,1,1,1,,pulley_marks=?; shift_diag=?; rough_y=?
+H51,test_H,heatbreak_ptfe,False,True,1,1,1,1,1,1,,stops_midprint=?; swollen_end=?; after_minutes=?
+H52,test_H,xy_belts,False,True,1,1,1,1,1,1,,fl_varies=?; z_banding=?; z_noise=?
+H53,test_H,xy_pulleys_idlers,False,True,1,1,1,1,1,1,,layer_shift=?; pulley_marks=?; after_cfg_change=?
+H54,test_H,extruder_gears_guidler,False,True,,,,,,1,,runout_msg=?; shift_same_height=?; layer_shift=?
+H55,test_H,firmware_config_macros,True,True,,,,,3,3,,unable_connect=?; z_crash=?; lost_comm=?
+H56,test_H,firmware_config_macros,True,True,,,,,3,3,,ringing=?; endstop_moves=?; z_bind=?
+H57,test_H,slicer_settings,False,True,1,1,1,1,1,1,,overhang_droop=?; under_extrusion=?; after_slicer_change=?
+H58,test_H,host_computer,True,True,2,1,2,1,1,1,lost_comm,board_missing=?; always=?; lost_comm=?
+H59,test_H,slicer_settings,False,True,,,,,,,,layer_shift=?; shift_diag=?; lost_comm=?
+H60,test_H,heatbreak_ptfe,False,True,,,,,2,2,,stops_midprint=?; swollen_end=?; after_minutes=?
+H61,test_H,hotend_heater,True,True,2,2,2,2,1,1,hot_not_heat,bed_cold_stuck=?; while_heating=?; under_extrusion=?
+H62,test_H,firmware_config_macros,True,True,,,,,,,,bed_cold_stuck=?; swollen_end=?; clicking=?
+H63,test_H,umbilical_wiring,True,True,,,,,,1,adc_error hot_spikes pid_osc,bed_cold_stuck=?; while_heating=?; fuse_open=?
+H64,test_H,host_computer,True,True,,,,,,,timer_close,drop_part_fan=?; bed_cold_stuck=?; while_heating=?
+H65,test_H,umbilical_wiring,True,True,1,1,1,1,1,1,adc_error,worse_fast=?; hard_push=?; fan_stutter=?
+H66,test_H,controller_board,True,True,2,2,2,2,3,1,unable_connect,z_crash=?; z_bind=?; after_cfg_change=?
+H67,test_H,power_supply,True,True,,1,,1,,1,all_power_off comes_back_on,unable_connect=?; tug_resets=?; board_missing=?
+H68,test_H,part_cooling_fan,False,True,1,1,1,1,1,1,,under_extrusion=?; overhang_droop=?; temp_moves_head=?
+H69,test_H,part_cooling_fan,False,True,2,2,2,2,1,1,,overhang_droop=?; lost_comm=?; tug_resets=?
+H70,test_H,host_computer,True,True,1,1,1,1,1,1,lost_comm,web_dead=yes; pi_reboots=?; board_hot=?
+H71,test_H,extruder_gears_guidler,False,True,3,3,3,3,1,1,,hard_push=?; grinding_fil=?; after_slicer_change=?

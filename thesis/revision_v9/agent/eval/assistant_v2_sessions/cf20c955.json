@@ -1,0 +1,23 @@
+{
+ "id": "cf20c955",
+ "notes": [],
+ "facts": {
+  "problem_kind": "Movement problem (layer shift, noise, crash)"
+ },
+ "measurements": {},
+ "asked_ids": [],
+ "pending": [],
+ "dont_know": [],
+ "rounds": 0,
+ "status": "gathering",
+ "log": [
+  {
+   "time": "10:11:24",
+   "user": null,
+   "reply_type": "text",
+   "secs": 0.0
+  }
+ ],
+ "last_hypotheses": [],
+ "last_calcs": []
+}

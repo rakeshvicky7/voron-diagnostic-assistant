@@ -1,0 +1,166 @@
+{
+ "id": "66f29138",
+ "notes": [
+  "i am facing a problem with my rpinter right now, my printer is not turning on at all",
+  "how are you",
+  "my computer printer is not working",
+  "light is not working",
+  "fan is not working"
+ ],
+ "facts": {
+  "problem_kind": "The printer stops, switches off or restarts",
+  "stop_type": "Everything goes off: lights, fans, Raspberry Pi"
+ },
+ "measurements": {},
+ "asked_ids": [
+  "kind",
+  "stop_type",
+  "volts"
+ ],
+ "pending": [],
+ "dont_know": [],
+ "rounds": 3,
+ "status": "diagnosed",
+ "log": [
+  {
+   "time": "11:02:12",
+   "user": "hello",
+   "reply_type": "text",
+   "secs": 0.0
+  },
+  {
+   "time": "11:03:07",
+   "user": "i am facing a problem with my rpinter right now, my printer is not turning on at all",
+   "reply_type": "questions",
+   "secs": 15.9
+  },
+  {
+   "time": "11:03:33",
+   "user": null,
+   "reply_type": "questions",
+   "secs": 0.0
+  },
+  {
+   "time": "11:03:50",
+   "user": null,
+   "reply_type": "diagnosis",
+   "secs": 0.0
+  },
+  {
+   "time": "11:03:54",
+   "user": null,
+   "reply_type": "explain",
+   "secs": 3.5
+  },
+  {
+   "time": "11:53:52",
+   "user": null,
+   "reply_type": "explain",
+   "secs": 3.6
+  },
+  {
+   "time": "11:53:58",
+   "user": null,
+   "reply_type": "explain",
+   "secs": 6.7
+  },
+  {
+   "time": "11:53:58",
+   "user": "hgfhf",
+   "reply_type": "notice",
+   "secs": 0.0
+  },
+  {
+   "time": "11:54:20",
+   "user": "how are you",
+   "reply_type": "questions",
+   "secs": 10.0
+  },
+  {
+   "time": "11:54:57",
+   "user": "my tv remote is not working",
+   "reply_type": "notice",
+   "secs": 0.7
+  },
+  {
+   "time": "11:55:22",
+   "user": "my computer printer is not working ",
+   "reply_type": "diagnosis",
+   "secs": 7.0
+  },
+  {
+   "time": "11:55:26",
+   "user": null,
+   "reply_type": "explain",
+   "secs": 3.8
+  },
+  {
+   "time": "11:55:58",
+   "user": "light is not working",
+   "reply_type": "diagnosis",
+   "secs": 10.3
+  },
+  {
+   "time": "11:56:20",
+   "user": "fan is not working",
+   "reply_type": "diagnosis",
+   "secs": 8.0
+  }
+ ],
+ "last_hypotheses": [
+  {
+   "id": "power_supply",
+   "name": "Power supply (24 V) and 5 V rail",
+   "p": 0.749,
+   "score": 0.749,
+   "why": [
+    "graph agent's reading of your description (rank 1)",
+    "matches the description",
+    "your answer: The printer stops, switches off or restarts",
+    "your answer: Everything goes off: lights, fans, Raspberry Pi"
+   ]
+  },
+  {
+   "id": "mains_power_input",
+   "name": "Mains power input (C13 power cord, IEC C14 inlet, AC wiring to the PSU)",
+   "p": 0.111,
+   "score": 0.111,
+   "why": [
+    "matches the description",
+    "your answer: The printer stops, switches off or restarts",
+    "your answer: Everything goes off: lights, fans, Raspberry Pi"
+   ]
+  },
+  {
+   "id": "controller_board",
+   "name": "Controller board (SKR Pico) incl. jumpers",
+   "p": 0.025,
+   "score": 0.025,
+   "why": [
+    "graph agent's reading of your description (rank 2)",
+    "matches the description",
+    "your answer: The printer stops, switches off or restarts"
+   ]
+  },
+  {
+   "id": "host_computer",
+   "name": "Host computer (Raspberry Pi) running Klipper",
+   "p": 0.02,
+   "score": 0.02,
+   "why": [
+    "matches the description",
+    "your answer: The printer stops, switches off or restarts"
+   ]
+  },
+  {
+   "id": "filament_runout_sensor",
+   "name": "Filament runout sensor",
+   "p": 0.011,
+   "score": 0.011,
+   "why": [
+    "your answer: The printer stops, switches off or restarts"
+   ]
+  }
+ ],
+ "last_calcs": []
+}

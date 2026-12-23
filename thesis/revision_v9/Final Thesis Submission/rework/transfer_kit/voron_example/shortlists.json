@@ -1,0 +1,845 @@
+{
+ "P01": [
+  "hotend_fan",
+  "heatbreak_ptfe",
+  "umbilical_wiring",
+  "filament_material"
+ ],
+ "P02": [
+  "umbilical_wiring",
+  "hotend_thermistor"
+ ],
+ "P03": [
+  "xy_belts",
+  "x_linear_rail",
+  "y_linear_rails",
+  "bed_plate_carrier",
+  "extruder_motor"
+ ],
+ "P04": [
+  "firmware_config_macros",
+  "slicer_settings",
+  "extruder_gears_guidler",
+  "hotend_fan",
+  "filament_material",
+  "nozzle"
+ ],
+ "P05": [
+  "host_computer",
+  "power_supply",
+  "controller_board",
+  "dc_power_wiring"
+ ],
+ "P06": [
+  "umbilical_wiring",
+  "hotend_thermistor",
+  "hotend_heater"
+ ],
+ "P07": [
+  "firmware_config_macros",
+  "z_endstop",
+  "bed_plate_carrier",
+  "z_motor_leadscrew"
+ ],
+ "P08": [
+  "filament_material",
+  "hotend_fan",
+  "umbilical_wiring",
+  "extruder_gears_guidler"
+ ],
+ "P09": [
+  "xy_belts",
+  "xy_pulleys_idlers",
+  "x_linear_rail",
+  "y_linear_rails"
+ ],
+ "P10": [
+  "xy_pulleys_idlers",
+  "xy_belts",
+  "x_linear_rail"
+ ],
+ "P11": [
+  "xy_belts",
+  "xy_pulleys_idlers"
+ ],
+ "P12": [
+  "hotend_heater",
+  "umbilical_wiring",
+  "power_supply",
+  "firmware_config_macros"
+ ],
+ "P13": [
+  "z_motor_leadscrew",
+  "z_rails",
+  "bed_plate_carrier",
+  "firmware_config_macros"
+ ],
+ "P14": [
+  "z_motor_leadscrew",
+  "z_rails",
+  "bed_plate_carrier"
+ ],
+ "P15": [
+  "umbilical_wiring",
+  "controller_board",
+  "dc_power_wiring"
+ ],
+ "R01": [
+  "firmware_config_macros",
+  "xy_belts",
+  "x_linear_rail",
+  "xy_motors_drivers"
+ ],
+ "R02": [
+  "firmware_config_macros",
+  "controller_board"
+ ],
+ "R03": [
+  "firmware_config_macros"
+ ],
+ "R04": [
+  "controller_board",
+  "dc_power_wiring",
+  "host_computer",
+  "umbilical_wiring",
+  "power_supply"
+ ],
+ "R05": [
+  "bed_plate_carrier",
+  "z_endstop",
+  "firmware_config_macros",
+  "z_rails"
+ ],
+ "R06": [
+  "hotend_thermistor",
+  "umbilical_wiring",
+  "firmware_config_macros"
+ ],
+ "R07": [
+  "toolhead",
+  "xy_pulleys_idlers",
+  "xy_belts",
+  "x_linear_rail"
+ ],
+ "R08": [
+  "umbilical_wiring",
+  "part_cooling_fan",
+  "power_supply"
+ ],
+ "R09": [
+  "firmware_config_macros",
+  "controller_board",
+  "umbilical_wiring"
+ ],
+ "R10": [
+  "bed_plate_carrier",
+  "z_motor_leadscrew",
+  "z_rails",
+  "firmware_config_macros",
+  "toolhead"
+ ],
+ "R11": [
+  "umbilical_wiring",
+  "hotend_thermistor",
+  "controller_board"
+ ],
+ "R12": [
+  "firmware_config_macros",
+  "xy_belts",
+  "x_linear_rail",
+  "slicer_settings",
+  "toolhead"
+ ],
+ "R13": [
+  "controller_board",
+  "power_supply",
+  "dc_power_wiring",
+  "mains_power_input"
+ ],
+ "R14": [
+  "umbilical_wiring",
+  "part_cooling_fan",
+  "controller_board",
+  "firmware_config_macros"
+ ],
+ "C01": [
+  "firmware_config_macros",
+  "slicer_settings",
+  "extruder_gears_guidler",
+  "filament_material",
+  "nozzle"
+ ],
+ "C02": [
+  "hotend_thermistor",
+  "umbilical_wiring",
+  "controller_board",
+  "firmware_config_macros"
+ ],
+ "C03": [
+  "hotend_heater",
+  "umbilical_wiring",
+  "part_cooling_fan",
+  "hotend_thermistor"
+ ],
+ "C04": [
+  "bed_thermistor",
+  "umbilical_wiring",
+  "controller_board",
+  "firmware_config_macros"
+ ],
+ "C05": [
+  "bed_thermal_fuse",
+  "bed_heater",
+  "bed_thermistor",
+  "dc_power_wiring",
+  "controller_board"
+ ],
+ "C06": [
+  "firmware_config_macros",
+  "bed_plate_carrier",
+  "z_endstop"
+ ],
+ "C07": [
+  "bed_plate_carrier",
+  "z_endstop",
+  "z_motor_leadscrew",
+  "toolhead"
+ ],
+ "C08": [
+  "xy_belts",
+  "xy_pulleys_idlers",
+  "xy_motors_drivers"
+ ],
+ "C09": [
+  "xy_motors_drivers",
+  "xy_pulleys_idlers",
+  "xy_belts",
+  "x_linear_rail"
+ ],
+ "C10": [
+  "xy_motors_drivers",
+  "xy_belts",
+  "xy_pulleys_idlers",
+  "x_linear_rail",
+  "y_linear_rails"
+ ],
+ "C11": [
+  "part_cooling_fan",
+  "slicer_settings",
+  "hotend_fan"
+ ],
+ "C12": [
+  "hotend_fan",
+  "heatbreak_ptfe",
+  "umbilical_wiring",
+  "extruder_motor",
+  "filament_material"
+ ],
+ "C13": [
+  "nozzle",
+  "heatbreak_ptfe",
+  "slicer_settings",
+  "extruder_gears_guidler"
+ ],
+ "C14": [
+  "hotend_fan",
+  "extruder_gears_guidler",
+  "extruder_motor",
+  "heatbreak_ptfe",
+  "filament_material"
+ ],
+ "C15": [
+  "extruder_motor",
+  "firmware_config_macros",
+  "extruder_gears_guidler"
+ ],
+ "C16": [
+  "firmware_config_macros",
+  "z_endstop",
+  "z_motor_leadscrew"
+ ],
+ "C17": [
+  "bed_plate_carrier",
+  "z_endstop",
+  "z_rails",
+  "firmware_config_macros"
+ ],
+ "C18": [
+  "z_motor_leadscrew",
+  "z_rails",
+  "toolhead",
+  "firmware_config_macros",
+  "slicer_settings"
+ ],
+ "C19": [
+  "firmware_config_macros",
+  "hotend_thermistor"
+ ],
+ "C20": [
+  "firmware_config_macros",
+  "hotend_thermistor",
+  "part_cooling_fan",
+  "hotend_heater",
+  "umbilical_wiring"
+ ],
+ "C21": [
+  "xy_belts",
+  "x_linear_rail",
+  "y_linear_rails",
+  "toolhead",
+  "firmware_config_macros"
+ ],
+ "C22": [
+  "extruder_motor",
+  "nozzle",
+  "umbilical_wiring",
+  "firmware_config_macros",
+  "extruder_gears_guidler"
+ ],
+ "C23": [
+  "hotend_thermistor",
+  "umbilical_wiring",
+  "firmware_config_macros",
+  "hotend_heater"
+ ],
+ "C24": [
+  "firmware_config_macros",
+  "xy_motors_drivers",
+  "controller_board",
+  "xy_belts",
+  "x_linear_rail"
+ ],
+ "C25": [
+  "nozzle",
+  "heatbreak_ptfe",
+  "slicer_settings"
+ ],
+ "C26": [
+  "umbilical_wiring",
+  "controller_board",
+  "dc_power_wiring"
+ ],
+ "C27": [
+  "filament_runout_sensor",
+  "umbilical_wiring",
+  "filament_material",
+  "controller_board"
+ ],
+ "C28": [
+  "filament_material",
+  "slicer_settings",
+  "nozzle"
+ ],
+ "R15": [
+  "filament_runout_sensor",
+  "umbilical_wiring",
+  "host_computer",
+  "controller_board"
+ ],
+ "R16": [
+  "xy_belts",
+  "toolhead",
+  "x_linear_rail",
+  "xy_pulleys_idlers"
+ ],
+ "R17": [
+  "power_supply",
+  "dc_power_wiring",
+  "hotend_heater",
+  "mains_power_input",
+  "umbilical_wiring"
+ ],
+ "R18": [
+  "umbilical_wiring",
+  "hotend_thermistor",
+  "hotend_fan"
+ ],
+ "R19": [
+  "xy_motors_drivers",
+  "xy_belts",
+  "x_linear_rail",
+  "y_linear_rails"
+ ],
+ "R20": [
+  "xy_belts",
+  "xy_pulleys_idlers"
+ ],
+ "R21": [
+  "xy_belts",
+  "x_linear_rail",
+  "toolhead",
+  "xy_pulleys_idlers",
+  "xy_motors_drivers"
+ ],
+ "R22": [
+  "hotend_fan",
+  "part_cooling_fan",
+  "umbilical_wiring",
+  "hotend_heater",
+  "firmware_config_macros",
+  "hotend_thermistor"
+ ],
+ "R23": [
+  "z_motor_leadscrew",
+  "z_rails",
+  "z_endstop",
+  "firmware_config_macros"
+ ],
+ "R24": [
+  "nozzle",
+  "hotend_fan",
+  "extruder_gears_guidler",
+  "extruder_motor",
+  "filament_material",
+  "umbilical_wiring"
+ ],
+ "R25": [
+  "z_motor_leadscrew",
+  "z_rails",
+  "z_endstop",
+  "firmware_config_macros"
+ ],
+ "R26": [
+  "firmware_config_macros",
+  "xy_belts",
+  "x_linear_rail",
+  "controller_board"
+ ],
+ "R27": [
+  "power_supply",
+  "dc_power_wiring",
+  "umbilical_wiring",
+  "controller_board",
+  "xy_motors_drivers"
+ ],
+ "R28": [
+  "umbilical_wiring",
+  "hotend_thermistor",
+  "controller_board",
+  "firmware_config_macros"
+ ],
+ "R29": [
+  "extruder_gears_guidler",
+  "filament_material",
+  "heatbreak_ptfe",
+  "extruder_motor"
+ ],
+ "R30": [
+  "umbilical_wiring",
+  "controller_board",
+  "firmware_config_macros"
+ ],
+ "H01": [
+  "umbilical_wiring",
+  "controller_board",
+  "firmware_config_macros",
+  "hotend_heater",
+  "part_cooling_fan"
+ ],
+ "H02": [
+  "umbilical_wiring",
+  "hotend_heater",
+  "hotend_thermistor",
+  "controller_board"
+ ],
+ "H03": [
+  "hotend_thermistor",
+  "umbilical_wiring",
+  "controller_board",
+  "firmware_config_macros"
+ ],
+ "H04": [
+  "firmware_config_macros",
+  "bed_thermistor",
+  "bed_heater",
+  "bed_thermal_fuse"
+ ],
+ "H05": [
+  "extruder_gears_guidler",
+  "nozzle",
+  "hotend_fan",
+  "slicer_settings",
+  "filament_material",
+  "heatbreak_ptfe"
+ ],
+ "H06": [
+  "firmware_config_macros",
+  "bed_plate_carrier",
+  "z_endstop"
+ ],
+ "H07": [
+  "xy_belts",
+  "xy_motors_drivers",
+  "x_linear_rail",
+  "toolhead",
+  "xy_pulleys_idlers",
+  "extruder_gears_guidler"
+ ],
+ "H08": [
+  "y_linear_rails",
+  "x_linear_rail",
+  "xy_belts",
+  "xy_pulleys_idlers",
+  "toolhead"
+ ],
+ "H09": [
+  "hotend_thermistor",
+  "umbilical_wiring",
+  "firmware_config_macros"
+ ],
+ "H10": [
+  "umbilical_wiring",
+  "part_cooling_fan",
+  "controller_board"
+ ],
+ "H11": [
+  "hotend_heater",
+  "umbilical_wiring",
+  "power_supply",
+  "dc_power_wiring",
+  "controller_board"
+ ],
+ "H12": [
+  "bed_heater",
+  "bed_thermistor",
+  "bed_thermal_fuse",
+  "umbilical_wiring",
+  "controller_board"
+ ],
+ "H13": [
+  "extruder_gears_guidler",
+  "filament_material",
+  "extruder_motor",
+  "heatbreak_ptfe"
+ ],
+ "H14": [
+  "extruder_motor",
+  "hotend_fan",
+  "umbilical_wiring",
+  "extruder_gears_guidler",
+  "xy_motors_drivers",
+  "nozzle"
+ ],
+ "H15": [
+  "xy_pulleys_idlers",
+  "xy_belts",
+  "xy_motors_drivers"
+ ],
+ "H16": [
+  "xy_belts",
+  "x_linear_rail",
+  "y_linear_rails",
+  "xy_motors_drivers"
+ ],
+ "H17": [
+  "controller_board",
+  "dc_power_wiring",
+  "umbilical_wiring",
+  "power_supply"
+ ],
+ "H18": [
+  "slicer_settings",
+  "hotend_fan",
+  "filament_material",
+  "extruder_motor",
+  "heatbreak_ptfe",
+  "firmware_config_macros"
+ ],
+ "H19": [
+  "z_motor_leadscrew",
+  "z_endstop",
+  "z_rails",
+  "firmware_config_macros"
+ ],
+ "H20": [
+  "umbilical_wiring",
+  "hotend_heater",
+  "power_supply"
+ ],
+ "H21": [
+  "umbilical_wiring",
+  "hotend_thermistor",
+  "controller_board"
+ ],
+ "H22": [
+  "z_motor_leadscrew",
+  "umbilical_wiring",
+  "firmware_config_macros",
+  "controller_board"
+ ],
+ "H23": [
+  "z_rails",
+  "z_motor_leadscrew",
+  "z_endstop",
+  "bed_plate_carrier",
+  "firmware_config_macros"
+ ],
+ "H24": [
+  "z_motor_leadscrew",
+  "z_rails",
+  "z_endstop",
+  "firmware_config_macros"
+ ],
+ "H25": [
+  "hotend_fan",
+  "filament_material",
+  "heatbreak_ptfe",
+  "slicer_settings"
+ ],
+ "H26": [
+  "umbilical_wiring",
+  "slicer_settings",
+  "toolhead",
+  "filament_material"
+ ],
+ "H27": [
+  "host_computer",
+  "power_supply",
+  "mains_power_input"
+ ],
+ "H28": [
+  "slicer_settings",
+  "part_cooling_fan",
+  "filament_material",
+  "nozzle"
+ ],
+ "H29": [
+  "hotend_thermistor",
+  "umbilical_wiring",
+  "firmware_config_macros"
+ ],
+ "H30": [
+  "xy_pulleys_idlers",
+  "xy_belts"
+ ],
+ "H31": [
+  "extruder_motor",
+  "umbilical_wiring",
+  "controller_board",
+  "firmware_config_macros"
+ ],
+ "H32": [
+  "bed_heater",
+  "bed_plate_carrier",
+  "bed_thermistor",
+  "bed_thermal_fuse"
+ ],
+ "H33": [
+  "bed_plate_carrier",
+  "z_endstop",
+  "z_motor_leadscrew",
+  "z_rails"
+ ],
+ "H34": [
+  "umbilical_wiring",
+  "dc_power_wiring",
+  "xy_motors_drivers",
+  "power_supply"
+ ],
+ "H35": [
+  "nozzle",
+  "heatbreak_ptfe",
+  "slicer_settings"
+ ],
+ "H36": [
+  "extruder_gears_guidler",
+  "heatbreak_ptfe",
+  "nozzle",
+  "slicer_settings",
+  "filament_material",
+  "extruder_motor"
+ ],
+ "H37": [
+  "hotend_fan",
+  "heatbreak_ptfe",
+  "slicer_settings",
+  "umbilical_wiring"
+ ],
+ "H38": [
+  "host_computer",
+  "power_supply",
+  "controller_board",
+  "dc_power_wiring"
+ ],
+ "H39": [
+  "hotend_fan",
+  "part_cooling_fan",
+  "umbilical_wiring",
+  "hotend_heater"
+ ],
+ "H40": [
+  "mains_power_input",
+  "power_supply",
+  "dc_power_wiring"
+ ],
+ "H41": [
+  "xy_belts",
+  "xy_pulleys_idlers",
+  "x_linear_rail",
+  "y_linear_rails",
+  "firmware_config_macros",
+  "slicer_settings"
+ ],
+ "H42": [
+  "power_supply",
+  "dc_power_wiring",
+  "controller_board",
+  "umbilical_wiring",
+  "mains_power_input"
+ ],
+ "H43": [
+  "slicer_settings",
+  "hotend_fan",
+  "extruder_motor",
+  "filament_material"
+ ],
+ "H44": [
+  "hotend_fan",
+  "part_cooling_fan",
+  "heatbreak_ptfe",
+  "slicer_settings"
+ ],
+ "H45": [
+  "firmware_config_macros",
+  "extruder_motor",
+  "umbilical_wiring"
+ ],
+ "H46": [
+  "controller_board",
+  "umbilical_wiring",
+  "power_supply"
+ ],
+ "H47": [
+  "firmware_config_macros",
+  "xy_belts"
+ ],
+ "H48": [
+  "xy_belts",
+  "xy_pulleys_idlers",
+  "firmware_config_macros"
+ ],
+ "H49": [
+  "firmware_config_macros",
+  "xy_belts"
+ ],
+ "H50": [
+  "xy_motors_drivers",
+  "xy_belts",
+  "xy_pulleys_idlers",
+  "slicer_settings"
+ ],
+ "H51": [
+  "part_cooling_fan",
+  "heatbreak_ptfe",
+  "slicer_settings",
+  "umbilical_wiring"
+ ],
+ "H52": [
+  "xy_belts",
+  "xy_pulleys_idlers",
+  "x_linear_rail"
+ ],
+ "H53": [
+  "xy_belts",
+  "xy_motors_drivers",
+  "xy_pulleys_idlers"
+ ],
+ "H54": [
+  "xy_belts",
+  "xy_pulleys_idlers",
+  "extruder_gears_guidler",
+  "x_linear_rail"
+ ],
+ "H55": [
+  "firmware_config_macros",
+  "umbilical_wiring",
+  "controller_board"
+ ],
+ "H56": [
+  "xy_belts",
+  "firmware_config_macros",
+  "x_linear_rail",
+  "xy_pulleys_idlers"
+ ],
+ "H57": [
+  "firmware_config_macros",
+  "umbilical_wiring",
+  "host_computer"
+ ],
+ "H58": [
+  "controller_board",
+  "host_computer",
+  "dc_power_wiring"
+ ],
+ "H59": [
+  "x_linear_rail",
+  "y_linear_rails",
+  "xy_belts",
+  "xy_motors_drivers",
+  "umbilical_wiring"
+ ],
+ "H60": [
+  "hotend_fan",
+  "heatbreak_ptfe",
+  "slicer_settings",
+  "filament_material"
+ ],
+ "H61": [
+  "umbilical_wiring",
+  "hotend_heater",
+  "hotend_fan"
+ ],
+ "H62": [
+  "umbilical_wiring",
+  "power_supply",
+  "controller_board",
+  "dc_power_wiring"
+ ],
+ "H63": [
+  "hotend_heater",
+  "umbilical_wiring",
+  "hotend_thermistor",
+  "part_cooling_fan"
+ ],
+ "H64": [
+  "umbilical_wiring",
+  "firmware_config_macros",
+  "part_cooling_fan",
+  "hotend_heater"
+ ],
+ "H65": [
+  "heatbreak_ptfe",
+  "nozzle",
+  "extruder_gears_guidler",
+  "umbilical_wiring"
+ ],
+ "H66": [
+  "firmware_config_macros",
+  "controller_board",
+  "dc_power_wiring"
+ ],
+ "H67": [
+  "dc_power_wiring",
+  "umbilical_wiring",
+  "host_computer",
+  "controller_board",
+  "power_supply"
+ ],
+ "H68": [
+  "umbilical_wiring",
+  "controller_board",
+  "part_cooling_fan",
+  "firmware_config_macros"
+ ],
+ "H69": [
+  "umbilical_wiring",
+  "part_cooling_fan",
+  "controller_board"
+ ],
+ "H70": [
+  "host_computer",
+  "controller_board",
+  "dc_power_wiring"
+ ],
+ "H71": []
+}

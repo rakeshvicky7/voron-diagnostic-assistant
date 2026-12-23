@@ -1,0 +1,1975 @@
+{
+ "P01": {
+  "split": "dev",
+  "text": "During prints the filament suddenly stops feeding, sometimes after 5 minutes, sometimes after 5 hours. The filament end comes out swollen, like it melted and cooled inside the hotend. The hotend temperature looks normal.",
+  "primary": "hotend_fan",
+  "ok": [
+   "hotend_fan"
+  ],
+  "llm_top3": [
+   "hotend_fan",
+   "heatbreak_ptfe",
+   "umbilical_wiring"
+  ]
+ },
+ "P02": {
+  "split": "dev",
+  "text": "The hotend temperature reading spikes up and down by a lot for a moment, then comes back. The heater itself seems fine.",
+  "primary": "umbilical_wiring",
+  "ok": [
+   "hotend_thermistor",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "hotend_thermistor"
+  ]
+ },
+ "P03": {
+  "split": "dev",
+  "text": "Every print is under-extruded, but only on the front side of the bed. There the extruder clicks and skips; at the back it prints fine.",
+  "primary": "umbilical_wiring",
+  "ok": [
+   "extruder_motor",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "y_linear_rails",
+   "bed_plate_carrier",
+   "z_motor_leadscrew"
+  ]
+ },
+ "P04": {
+  "split": "dev",
+  "text": "My new prints look under-extruded: thin layers with gaps. I recently set up the configuration.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "slicer_settings",
+   "extruder_gears_guidler"
+  ]
+ },
+ "P05": {
+  "split": "dev",
+  "text": "The printer randomly freezes in the middle of a print. Klipper and the Raspberry Pi stop responding and the print halts.",
+  "primary": "host_computer",
+  "ok": [
+   "host_computer"
+  ],
+  "llm_top3": [
+   "host_computer",
+   "power_supply",
+   "dc_power_wiring"
+  ]
+ },
+ "P06": {
+  "split": "dev",
+  "text": "Klipper keeps shutting down with heater errors during prints. Sometimes the hotend temperature drops suddenly.",
+  "primary": "umbilical_wiring",
+  "ok": [
+   "hotend_thermistor",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "hotend_thermistor",
+   "umbilical_wiring",
+   "hotend_heater"
+  ]
+ },
+ "P07": {
+  "split": "dev",
+  "text": "When a print starts the nozzle is about 5 mm above the bed, even after I calibrated the Z endstop.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros",
+   "z_endstop"
+  ],
+  "llm_top3": [
+   "z_endstop",
+   "firmware_config_macros",
+   "z_motor_leadscrew"
+  ]
+ },
+ "P08": {
+  "split": "dev",
+  "text": "My print splits at a certain height: some layers come out thin and weak, then it continues.",
+  "primary": "filament_material",
+  "ok": [
+   "filament_material"
+  ],
+  "llm_top3": [
+   "z_motor_leadscrew",
+   "x_linear_rail",
+   "y_linear_rails"
+  ]
+ },
+ "P09": {
+  "split": "dev",
+  "text": "I get layer shifts in X and Y after I replaced the belts.",
+  "primary": "xy_belts",
+  "ok": [
+   "xy_belts"
+  ],
+  "llm_top3": [
+   "xy_belts",
+   "xy_pulleys_idlers",
+   "x_linear_rail"
+  ]
+ },
+ "P10": {
+  "split": "dev",
+  "text": "There is a strange scraping noise when the toolhead moves, and the belt does not run straight at one drive.",
+  "primary": "xy_pulleys_idlers",
+  "ok": [
+   "xy_belts",
+   "xy_motors_drivers",
+   "xy_pulleys_idlers"
+  ],
+  "llm_top3": [
+   "xy_pulleys_idlers",
+   "xy_belts",
+   "x_linear_rail"
+  ]
+ },
+ "P11": {
+  "split": "dev",
+  "text": "The belt moves up and rubs at the B drive corner while the head moves.",
+  "primary": "xy_pulleys_idlers",
+  "ok": [
+   "xy_belts",
+   "xy_pulleys_idlers"
+  ],
+  "llm_top3": [
+   "xy_belts",
+   "xy_pulleys_idlers"
+  ]
+ },
+ "P12": {
+  "split": "dev",
+  "text": "Klipper randomly shuts down mid-print with 'Heater extruder not heating at expected rate'.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros",
+   "hotend_heater",
+   "part_cooling_fan"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "hotend_heater",
+   "power_supply"
+  ]
+ },
+ "P13": {
+  "split": "dev",
+  "text": "My prints have a regular wobble in the layer height, a repeating wave on the walls.",
+  "primary": "bed_plate_carrier",
+  "ok": [
+   "bed_plate_carrier"
+  ],
+  "llm_top3": [
+   "z_motor_leadscrew",
+   "z_rails",
+   "bed_plate_carrier"
+  ]
+ },
+ "P14": {
+  "split": "dev",
+  "text": "When the bed moves down there is a loud groaning noise from the back of the printer.",
+  "primary": "z_motor_leadscrew",
+  "ok": [
+   "z_motor_leadscrew"
+  ],
+  "llm_top3": [
+   "z_motor_leadscrew",
+   "z_rails",
+   "bed_plate_carrier"
+  ]
+ },
+ "P15": {
+  "split": "dev",
+  "text": "During prints Klipper stops with 'Lost communication with MCU' for the toolhead board.",
+  "primary": "umbilical_wiring",
+  "ok": [
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "controller_board",
+   "dc_power_wiring"
+  ]
+ },
+ "R01": {
+  "split": "dev",
+  "text": "When homing X or Y the toolhead reaches the end but sometimes jumps once sideways before stopping; worse at higher acceleration.",
+  "primary": "xy_motors_drivers",
+  "ok": [
+   "xy_motors_drivers"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "xy_belts",
+   "x_linear_rail"
+  ]
+ },
+ "R02": {
+  "split": "dev",
+  "text": "Prints stop at random heights with a 'move out of range' error.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "filament_runout_sensor",
+   "firmware_config_macros"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "controller_board"
+  ]
+ },
+ "R03": {
+  "split": "dev",
+  "text": "Klipper refuses to start; error says a pin is reserved for SPI.",
+  "primary": "hotend_thermistor",
+  "ok": [
+   "firmware_config_macros",
+   "hotend_thermistor"
+  ],
+  "llm_top3": [
+   "firmware_config_macros"
+  ]
+ },
+ "R04": {
+  "split": "dev",
+  "text": "Long prints fail halfway with 'lost communication with mcu'; short prints are fine; only power cycling recovers.",
+  "primary": "power_supply",
+  "ok": [
+   "host_computer",
+   "power_supply"
+  ],
+  "llm_top3": [
+   "host_computer",
+   "dc_power_wiring",
+   "controller_board"
+  ]
+ },
+ "R05": {
+  "split": "dev",
+  "text": "First layer good at the front but clearly too high at the back, even after bed mesh.",
+  "primary": "bed_plate_carrier",
+  "ok": [
+   "bed_plate_carrier",
+   "z_rails"
+  ],
+  "llm_top3": [
+   "bed_plate_carrier",
+   "z_endstop",
+   "z_rails"
+  ]
+ },
+ "R06": {
+  "split": "dev",
+  "text": "Cold printer shows hotend about 15 degrees above room temperature.",
+  "primary": "hotend_thermistor",
+  "ok": [
+   "hotend_thermistor"
+  ],
+  "llm_top3": [
+   "hotend_thermistor",
+   "umbilical_wiring",
+   "firmware_config_macros"
+  ]
+ },
+ "R07": {
+  "split": "dev",
+  "text": "Loud knocking noise each time the toolhead changes direction; prints look fine.",
+  "primary": "extruder_motor",
+  "ok": [
+   "extruder_gears_guidler",
+   "extruder_motor"
+  ],
+  "llm_top3": [
+   "toolhead",
+   "xy_pulleys_idlers",
+   "xy_belts"
+  ]
+ },
+ "R08": {
+  "split": "dev",
+  "text": "Both part cooling fans turn a few times, stop, and repeat; hotend fan is fine.",
+  "primary": "part_cooling_fan",
+  "ok": [
+   "part_cooling_fan"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "part_cooling_fan",
+   "power_supply"
+  ]
+ },
+ "R09": {
+  "split": "dev",
+  "text": "After restart the printer treats wherever the toolhead is as the home position.",
+  "primary": "xy_motors_drivers",
+  "ok": [
+   "xy_motors_drivers"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "umbilical_wiring",
+   "controller_board"
+  ]
+ },
+ "R10": {
+  "split": "dev",
+  "text": "First layer has a band of bad squish along X near the front; alternate lines differ in height.",
+  "primary": "x_linear_rail",
+  "ok": [
+   "toolhead",
+   "x_linear_rail"
+  ],
+  "llm_top3": [
+   "z_motor_leadscrew",
+   "z_rails",
+   "bed_plate_carrier"
+  ]
+ },
+ "R11": {
+  "split": "dev",
+  "text": "Hotend temperature graph shows sudden spikes and dips; prints sometimes stop with temperature errors.",
+  "primary": "umbilical_wiring",
+  "ok": [
+   "hotend_thermistor",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "hotend_thermistor",
+   "controller_board"
+  ]
+ },
+ "R12": {
+  "split": "dev",
+  "text": "Horizontal bands on only one face of a test cube; follows printer orientation.",
+  "primary": "slicer_settings",
+  "ok": [
+   "slicer_settings"
+  ],
+  "llm_top3": [
+   "slicer_settings",
+   "y_linear_rails",
+   "x_linear_rail"
+  ]
+ },
+ "R13": {
+  "split": "dev",
+  "text": "Neither controller board starts (no green LEDs) unless reset buttons are pressed.",
+  "primary": "host_computer",
+  "ok": [
+   "host_computer",
+   "power_supply"
+  ],
+  "llm_top3": [
+   "power_supply",
+   "mains_power_input",
+   "dc_power_wiring"
+  ]
+ },
+ "R14": {
+  "split": "dev",
+  "text": "None of the toolhead fans spin, although continuity is fine and the MCU fan works.",
+  "primary": "umbilical_wiring",
+  "ok": [
+   "hotend_fan",
+   "part_cooling_fan",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "umbilical_wiring",
+   "part_cooling_fan"
+  ]
+ },
+ "C01": {
+  "split": "dev",
+  "text": "Every print looks thin and weak; walls have gaps; top layers not closed.",
+  "primary": "extruder_motor",
+  "ok": [
+   "extruder_gears_guidler",
+   "extruder_motor"
+  ],
+  "llm_top3": [
+   "extruder_gears_guidler",
+   "nozzle",
+   "slicer_settings"
+  ]
+ },
+ "C02": {
+  "split": "dev",
+  "text": "Printer stops shortly after heating starts with 'ADC out of range' for the hotend.",
+  "primary": "hotend_thermistor",
+  "ok": [
+   "hotend_thermistor",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "hotend_thermistor",
+   "umbilical_wiring",
+   "controller_board"
+  ]
+ },
+ "C03": {
+  "split": "dev",
+  "text": "Hotend heats very slowly then printer stops with 'heater not heating at expected rate'.",
+  "primary": "hotend_heater",
+  "ok": [
+   "hotend_heater"
+  ],
+  "llm_top3": [
+   "hotend_heater",
+   "umbilical_wiring",
+   "part_cooling_fan"
+  ]
+ },
+ "C04": {
+  "split": "dev",
+  "text": "Bed temperature reads a nonsense value and Klipper shuts down when the bed is turned on.",
+  "primary": "bed_thermistor",
+  "ok": [
+   "bed_thermistor"
+  ],
+  "llm_top3": [
+   "bed_thermistor",
+   "firmware_config_macros",
+   "controller_board"
+  ]
+ },
+ "C05": {
+  "split": "dev",
+  "text": "Bed never warms up; prints come loose; bed temperature stays at room temperature.",
+  "primary": "bed_heater",
+  "ok": [
+   "bed_heater",
+   "controller_board"
+  ],
+  "llm_top3": [
+   "bed_thermistor",
+   "bed_thermal_fuse",
+   "bed_heater"
+  ]
+ },
+ "C06": {
+  "split": "dev",
+  "text": "First layer is laid down from too high and does not stick anywhere on the bed.",
+  "primary": "z_endstop",
+  "ok": [
+   "z_endstop"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "bed_plate_carrier",
+   "z_endstop"
+  ]
+ },
+ "C07": {
+  "split": "dev",
+  "text": "First layer height changes from print to print without any setting change.",
+  "primary": "z_endstop",
+  "ok": [
+   "z_endstop"
+  ],
+  "llm_top3": [
+   "bed_plate_carrier",
+   "z_endstop",
+   "z_motor_leadscrew"
+  ]
+ },
+ "C08": {
+  "split": "dev",
+  "text": "Layers shift diagonally partway through prints; parts measure wrong in one diagonal.",
+  "primary": "xy_belts",
+  "ok": [
+   "xy_belts"
+  ],
+  "llm_top3": [
+   "xy_belts",
+   "xy_pulleys_idlers",
+   "xy_motors_drivers"
+  ]
+ },
+ "C09": {
+  "split": "dev",
+  "text": "Random layer shifts in one direction, more at high speed; clicking near a motor.",
+  "primary": "xy_pulleys_idlers",
+  "ok": [
+   "xy_belts",
+   "xy_pulleys_idlers"
+  ],
+  "llm_top3": [
+   "xy_pulleys_idlers",
+   "xy_motors_drivers",
+   "xy_belts"
+  ]
+ },
+ "C10": {
+  "split": "dev",
+  "text": "Layer shifts only on fast moves or high acceleration.",
+  "primary": "xy_motors_drivers",
+  "ok": [
+   "xy_motors_drivers"
+  ],
+  "llm_top3": [
+   "xy_motors_drivers",
+   "xy_pulleys_idlers",
+   "xy_belts"
+  ]
+ },
+ "C11": {
+  "split": "dev",
+  "text": "Overhangs droop and bridges sag; small details melt.",
+  "primary": "part_cooling_fan",
+  "ok": [
+   "part_cooling_fan",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "part_cooling_fan",
+   "slicer_settings",
+   "hotend_fan"
+  ]
+ },
+ "C12": {
+  "split": "dev",
+  "text": "Printing starts fine, then after some minutes extrusion stops and the extruder clicks.",
+  "primary": "hotend_fan",
+  "ok": [
+   "heatbreak_ptfe",
+   "hotend_fan"
+  ],
+  "llm_top3": [
+   "hotend_fan",
+   "heatbreak_ptfe",
+   "umbilical_wiring"
+  ]
+ },
+ "C13": {
+  "split": "dev",
+  "text": "Lines are thin and patchy across all prints; filament comes out curling.",
+  "primary": "nozzle",
+  "ok": [
+   "nozzle"
+  ],
+  "llm_top3": [
+   "nozzle",
+   "heatbreak_ptfe",
+   "slicer_settings"
+  ]
+ },
+ "C14": {
+  "split": "dev",
+  "text": "Under-extrusion starts after the enclosure gets warm; filament shows little bite marks.",
+  "primary": "extruder_gears_guidler",
+  "ok": [
+   "extruder_gears_guidler",
+   "extruder_motor"
+  ],
+  "llm_top3": [
+   "hotend_fan",
+   "extruder_gears_guidler",
+   "extruder_motor"
+  ]
+ },
+ "C15": {
+  "split": "held",
+  "text": "When loading filament the extruder pulls it back out instead of feeding it in.",
+  "primary": "extruder_motor",
+  "ok": [
+   "extruder_motor"
+  ],
+  "llm_top3": [
+   "extruder_motor",
+   "firmware_config_macros",
+   "extruder_gears_guidler"
+  ]
+ },
+ "C16": {
+  "split": "held",
+  "text": "On homing Z the bed moves the wrong way and grinds at the end.",
+  "primary": "z_motor_leadscrew",
+  "ok": [
+   "z_motor_leadscrew"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "z_endstop",
+   "z_motor_leadscrew"
+  ]
+ },
+ "C17": {
+  "split": "held",
+  "text": "First layer squished on one side and too thin on the other.",
+  "primary": "bed_plate_carrier",
+  "ok": [
+   "bed_plate_carrier"
+  ],
+  "llm_top3": [
+   "bed_plate_carrier",
+   "z_endstop",
+   "z_rails"
+  ]
+ },
+ "C18": {
+  "split": "held",
+  "text": "Regular horizontal lines on all walls at the same height spacing.",
+  "primary": "z_motor_leadscrew",
+  "ok": [
+   "z_motor_leadscrew",
+   "z_rails"
+  ],
+  "llm_top3": [
+   "z_motor_leadscrew",
+   "z_rails",
+   "toolhead"
+  ]
+ },
+ "C19": {
+  "split": "held",
+  "text": "Klipper will not start after a fresh setup; config error about the extruder sensor.",
+  "primary": "hotend_thermistor",
+  "ok": [
+   "firmware_config_macros",
+   "hotend_thermistor"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "hotend_thermistor"
+  ]
+ },
+ "C20": {
+  "split": "held",
+  "text": "Hotend temperature swings up and down by several degrees during prints.",
+  "primary": "hotend_heater",
+  "ok": [
+   "firmware_config_macros",
+   "hotend_heater"
+  ],
+  "llm_top3": [
+   "hotend_thermistor",
+   "firmware_config_macros",
+   "part_cooling_fan"
+  ]
+ },
+ "C21": {
+  "split": "held",
+  "text": "Ghost echoes next to sharp corners and letters.",
+  "primary": "toolhead",
+  "ok": [
+   "firmware_config_macros",
+   "toolhead"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "xy_belts",
+   "toolhead"
+  ]
+ },
+ "C22": {
+  "split": "held",
+  "text": "Trying to load filament, the extruder refuses to move and shows an error.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "extruder_motor",
+   "firmware_config_macros",
+   "hotend_heater"
+  ],
+  "llm_top3": [
+   "extruder_motor",
+   "nozzle",
+   "umbilical_wiring"
+  ]
+ },
+ "C23": {
+  "split": "held",
+  "text": "Printing ABS at 260 C fails; printer shuts down saying the extruder is above its maximum.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros",
+   "hotend_heater",
+   "hotend_thermistor"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "hotend_thermistor",
+   "umbilical_wiring"
+  ]
+ },
+ "C24": {
+  "split": "held",
+  "text": "On homing X the toolhead hits the end and keeps grinding without stopping.",
+  "primary": "controller_board",
+  "ok": [
+   "controller_board",
+   "xy_motors_drivers"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "x_linear_rail",
+   "xy_belts"
+  ]
+ },
+ "C25": {
+  "split": "held",
+  "text": "Stringing and occasional jams; molten plastic leaks near the top of the hotend.",
+  "primary": "heatbreak_ptfe",
+  "ok": [
+   "heatbreak_ptfe"
+  ],
+  "llm_top3": [
+   "heatbreak_ptfe",
+   "nozzle",
+   "slicer_settings"
+  ]
+ },
+ "C26": {
+  "split": "held",
+  "text": "Hotend fan, part fan and temperature all cut out at the same time, intermittently.",
+  "primary": "umbilical_wiring",
+  "ok": [
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "controller_board",
+   "dc_power_wiring"
+  ]
+ },
+ "C27": {
+  "split": "held",
+  "text": "Prints pause by themselves even though filament is still loaded.",
+  "primary": "filament_runout_sensor",
+  "ok": [
+   "filament_runout_sensor"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "filament_runout_sensor",
+   "filament_material"
+  ]
+ },
+ "C28": {
+  "split": "held",
+  "text": "Popping sounds while printing, rough surface and lots of stringing with a new spool.",
+  "primary": "filament_material",
+  "ok": [
+   "filament_material"
+  ],
+  "llm_top3": [
+   "filament_material",
+   "slicer_settings",
+   "nozzle"
+  ]
+ },
+ "R15": {
+  "split": "held",
+  "text": "During fast travel moves the print pauses by itself at random points, although filament is still loaded.",
+  "primary": "filament_runout_sensor",
+  "ok": [
+   "filament_runout_sensor",
+   "firmware_config_macros"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "controller_board",
+   "filament_runout_sensor"
+  ]
+ },
+ "R16": {
+  "split": "held",
+  "text": "Strong ghosting on prints that input shaping cannot remove; the Y resonance chart shows a large spike that looks like it belongs to X.",
+  "primary": "x_linear_rail",
+  "ok": [
+   "x_linear_rail",
+   "y_linear_rails"
+  ],
+  "llm_top3": [
+   "x_linear_rail",
+   "toolhead",
+   "xy_pulleys_idlers"
+  ]
+ },
+ "R17": {
+  "split": "held",
+  "text": "Sometimes when the hotend starts heating the whole power supply switches off and the printer restarts.",
+  "primary": "hotend_heater",
+  "ok": [
+   "hotend_heater",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "hotend_heater",
+   "power_supply"
+  ]
+ },
+ "R18": {
+  "split": "held",
+  "text": "After about 100 hours, toolhead functions drop out at random: the hotend temperature reading jumps and the hotend fan stops when the head moves.",
+  "primary": "umbilical_wiring",
+  "ok": [
+   "hotend_fan",
+   "hotend_thermistor",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "hotend_thermistor",
+   "hotend_fan"
+  ]
+ },
+ "R19": {
+  "split": "held",
+  "text": "Layer shifts appear late in the print, and the X/Y motors are very hot to the touch.",
+  "primary": "slicer_settings",
+  "ok": [
+   "firmware_config_macros",
+   "slicer_settings",
+   "xy_motors_drivers"
+  ],
+  "llm_top3": [
+   "xy_motors_drivers",
+   "y_linear_rails",
+   "x_linear_rail"
+  ]
+ },
+ "R20": {
+  "split": "held",
+  "text": "When homing or jogging one axis the other axis also moves; prints come out skewed and the head crashes into the frame.",
+  "primary": "xy_motors_drivers",
+  "ok": [
+   "firmware_config_macros",
+   "xy_motors_drivers"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "xy_belts",
+   "xy_pulleys_idlers"
+  ]
+ },
+ "R21": {
+  "split": "held",
+  "text": "X shows strong ringing and a much worse resonance result than Y.",
+  "primary": "umbilical_wiring",
+  "ok": [
+   "toolhead",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "toolhead",
+   "x_linear_rail",
+   "xy_pulleys_idlers"
+  ]
+ },
+ "R22": {
+  "split": "held",
+  "text": "On the first heat-up the extruder jams and the hotend mounting adapter has melted.",
+  "primary": "hotend_fan",
+  "ok": [
+   "heatbreak_ptfe",
+   "hotend_fan",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "hotend_thermistor",
+   "umbilical_wiring",
+   "hotend_heater"
+  ]
+ },
+ "R23": {
+  "split": "held",
+  "text": "Z homes once, moves away from the switch, then makes a loud ratcheting noise and will not move further; it grinds after a few millimetres.",
+  "primary": "z_motor_leadscrew",
+  "ok": [
+   "firmware_config_macros",
+   "z_motor_leadscrew",
+   "z_rails"
+  ],
+  "llm_top3": [
+   "xy_pulleys_idlers",
+   "z_motor_leadscrew",
+   "z_rails"
+  ]
+ },
+ "R24": {
+  "split": "held",
+  "text": "Print stopped mid-way; afterwards the extruder makes a loud rattle and the gears only twitch back and forth instead of turning.",
+  "primary": "umbilical_wiring",
+  "ok": [
+   "extruder_motor",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "filament_material",
+   "extruder_gears_guidler",
+   "nozzle"
+  ]
+ },
+ "R25": {
+  "split": "held",
+  "text": "Z homing fails with 'endstop z still triggered after retract'; the motor sounds like it is turning but the bed does not move up off the switch.",
+  "primary": "z_rails",
+  "ok": [
+   "z_endstop",
+   "z_motor_leadscrew",
+   "z_rails"
+  ],
+  "llm_top3": [
+   "z_motor_leadscrew",
+   "z_rails",
+   "z_endstop"
+  ]
+ },
+ "R26": {
+  "split": "held",
+  "text": "At start-up X homing fails with 'No trigger on x after full movement' and the head keeps pushing into the rear right corner.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros",
+   "xy_motors_drivers"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "xy_pulleys_idlers",
+   "xy_belts"
+  ]
+ },
+ "R27": {
+  "split": "held",
+  "text": "About two out of three prints stop with driver errors: extruder 'reset' and X or Y 'undervoltage' GSTAT messages, usually 30+ minutes into the print.",
+  "primary": "power_supply",
+  "ok": [
+   "controller_board",
+   "extruder_motor",
+   "power_supply"
+  ],
+  "llm_top3": [
+   "power_supply",
+   "dc_power_wiring",
+   "xy_motors_drivers"
+  ]
+ },
+ "R28": {
+  "split": "held",
+  "text": "Prints fail with hotend 'temperature out of range' errors; the temperature graph shows sharp dips and spikes even after replacing heater and thermistor.",
+  "primary": "umbilical_wiring",
+  "ok": [
+   "hotend_thermistor",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "hotend_thermistor",
+   "controller_board"
+  ]
+ },
+ "R29": {
+  "split": "held",
+  "text": "The extruder cannot grip the filament: filament slides through and gets no teeth marks even with full tension.",
+  "primary": "extruder_gears_guidler",
+  "ok": [
+   "extruder_gears_guidler",
+   "extruder_motor"
+  ],
+  "llm_top3": [
+   "extruder_gears_guidler",
+   "filament_material",
+   "extruder_motor"
+  ]
+ },
+ "R30": {
+  "split": "held",
+  "text": "Input-shaper calibration does not work: the accelerometer on the umbilical board gives no usable measurement.",
+  "primary": "host_computer",
+  "ok": [
+   "firmware_config_macros",
+   "host_computer",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "controller_board",
+   "firmware_config_macros"
+  ]
+ },
+ "H01": {
+  "split": "held",
+  "text": "Prints keep stopping with 'Heater extruder not heating at expected rate'. I already replaced the whole extruder unit and it still happens.",
+  "primary": "umbilical_wiring",
+  "ok": [
+   "hotend_heater",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "hotend_heater",
+   "umbilical_wiring",
+   "firmware_config_macros"
+  ]
+ },
+ "H02": {
+  "split": "held",
+  "text": "The hotend heater randomly cuts out during prints and Klipper stops with 'heater extruder not heating at expected rate'.",
+  "primary": "umbilical_wiring",
+  "ok": [
+   "hotend_heater",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "hotend_heater",
+   "hotend_thermistor"
+  ]
+ },
+ "H03": {
+  "split": "held",
+  "text": "Klipper shuts down with 'ADC out of range'. I changed the heater cartridge but nothing changed.",
+  "primary": "hotend_thermistor",
+  "ok": [
+   "hotend_thermistor",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "hotend_thermistor",
+   "umbilical_wiring",
+   "firmware_config_macros"
+  ]
+ },
+ "H04": {
+  "split": "held",
+  "text": "Since I replaced the mainboard I get 'heater_bed not heating at expected rate' and the bed stays cold.",
+  "primary": "bed_heater",
+  "ok": [
+   "bed_heater",
+   "controller_board",
+   "dc_power_wiring"
+  ],
+  "llm_top3": [
+   "bed_heater",
+   "bed_thermistor",
+   "bed_thermal_fuse"
+  ]
+ },
+ "H05": {
+  "split": "held",
+  "text": "My new build under-extrudes; walls are thin and have gaps even after calibrating.",
+  "primary": "extruder_gears_guidler",
+  "ok": [
+   "extruder_gears_guidler",
+   "extruder_motor"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "extruder_gears_guidler",
+   "nozzle"
+  ]
+ },
+ "H06": {
+  "split": "held",
+  "text": "Since I added bed mesh the nozzle digs into the bed at the start of the print, and in the wrong place.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "bed_plate_carrier",
+   "z_endstop"
+  ]
+ },
+ "H07": {
+  "split": "held",
+  "text": "There is a strange vibration and buzzing noise on Y moves, and the extrusion looks bad too.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros",
+   "xy_belts",
+   "xy_motors_drivers"
+  ],
+  "llm_top3": [
+   "slicer_settings",
+   "toolhead",
+   "xy_belts"
+  ]
+ },
+ "H08": {
+  "split": "held",
+  "text": "When I push the gantry by hand along Y it feels tight and catches in places.",
+  "primary": "y_linear_rails",
+  "ok": [
+   "xy_pulleys_idlers",
+   "y_linear_rails"
+  ],
+  "llm_top3": [
+   "y_linear_rails",
+   "xy_pulleys_idlers",
+   "xy_belts"
+  ]
+ },
+ "H09": {
+  "split": "held",
+  "text": "The temperature readings are wrong, the hotend shows a value far from the real temperature even when cold.",
+  "primary": "hotend_thermistor",
+  "ok": [
+   "bed_thermistor",
+   "hotend_thermistor"
+  ],
+  "llm_top3": [
+   "hotend_thermistor",
+   "firmware_config_macros",
+   "umbilical_wiring"
+  ]
+ },
+ "H10": {
+  "split": "held",
+  "text": "Neither part cooling fan turns on. They make about 5 revolutions, then halt, and repeat that every 2-3 seconds. I can spin them by hand. The hotend fan is fine.",
+  "primary": "part_cooling_fan",
+  "ok": [
+   "part_cooling_fan"
+  ],
+  "llm_top3": [
+   "part_cooling_fan",
+   "umbilical_wiring",
+   "host_computer"
+  ]
+ },
+ "H11": {
+  "split": "held",
+  "text": "Whenever I set a hotend temperature it immediately does an mcu disconnect. Everything else works. I tried another power supply for the Pi and a different USB cable, no difference.",
+  "primary": "hotend_fan",
+  "ok": [
+   "hotend_fan",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "hotend_heater",
+   "umbilical_wiring",
+   "dc_power_wiring"
+  ]
+ },
+ "H12": {
+  "split": "held",
+  "text": "I started warming up for a print today and found that the bed wasn't heating. It worked before.",
+  "primary": "bed_thermal_fuse",
+  "ok": [
+   "bed_thermal_fuse"
+  ],
+  "llm_top3": [
+   "bed_heater",
+   "bed_thermal_fuse",
+   "bed_thermistor"
+  ]
+ },
+ "H13": {
+  "split": "held",
+  "text": "The filament will go through the extruder, the gears just don't have any grip, it will not feed. The tension screw is screwed all the way in.",
+  "primary": "extruder_gears_guidler",
+  "ok": [
+   "extruder_gears_guidler"
+  ],
+  "llm_top3": [
+   "extruder_gears_guidler",
+   "filament_material",
+   "extruder_motor"
+  ]
+ },
+ "H14": {
+  "split": "held",
+  "text": "It has an intermittent issue where it stops extruding and the extruder motor gets very hot.",
+  "primary": "extruder_gears_guidler",
+  "ok": [
+   "extruder_gears_guidler",
+   "extruder_motor"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "nozzle",
+   "extruder_gears_guidler"
+  ]
+ },
+ "H15": {
+  "split": "held",
+  "text": "Severe and continuous layer shift in +x and +y after a couple of layers. It can start on the 2nd or the 15th layer, and once it starts it keeps drifting. I can hear skipping where the belt skips on one of the motors. It worked fine for 60 hours and started suddenly.",
+  "primary": "xy_belts",
+  "ok": [
+   "xy_belts",
+   "xy_pulleys_idlers"
+  ],
+  "llm_top3": [
+   "xy_pulleys_idlers",
+   "xy_belts",
+   "xy_motors_drivers"
+  ]
+ },
+ "H16": {
+  "split": "held",
+  "text": "New build. On my first print the printhead skipped about 15 mm along X and along Y when printing the third layer, always at the same spot. I checked the grub screws on all motors and re-tensioned the belts, no change.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "extruder_motor",
+   "firmware_config_macros"
+  ],
+  "llm_top3": [
+   "xy_motors_drivers",
+   "x_linear_rail",
+   "y_linear_rails"
+  ]
+ },
+ "H17": {
+  "split": "held",
+  "text": "I get random 'Timeout with MCU mcu', sometimes after a couple of minutes, sometimes after 24 hours, mostly in the middle of prints but once in standby. I tried different power supplies for the Raspberry, different USB cables and another SD card.",
+  "primary": "host_computer",
+  "ok": [
+   "host_computer"
+  ],
+  "llm_top3": [
+   "controller_board",
+   "dc_power_wiring",
+   "power_supply"
+  ]
+ },
+ "H18": {
+  "split": "held",
+  "text": "Small parts print fine, but as soon as we print a longer flat layer we get gaps in the layer. We already cleaned the hotend and replaced the nozzle, the heater, the thermistor and the extruder motor.",
+  "primary": "hotend_fan",
+  "ok": [
+   "heatbreak_ptfe",
+   "hotend_fan"
+  ],
+  "llm_top3": [
+   "heatbreak_ptfe",
+   "hotend_heater",
+   "slicer_settings"
+  ]
+ },
+ "H19": {
+  "split": "held",
+  "text": "When homing Z the bed fails to retract and I get the error 'Endstop z still triggered after retract'. I can hear the switch click and the bed stops, the motor makes the right noise as though it tries to retract but nothing happens. With the motor off I can wind it by hand and it moves normally.",
+  "primary": "z_rails",
+  "ok": [
+   "z_motor_leadscrew",
+   "z_rails"
+  ],
+  "llm_top3": [
+   "z_motor_leadscrew",
+   "z_rails",
+   "z_endstop"
+  ]
+ },
+ "H20": {
+  "split": "held",
+  "text": "Sometimes when the hotend temperature is set to start heating, the power supply seems to go into a failsafe restart, as if it detects a short. It happens whether or not the bed is heating. If I unclip and reclip the connector of the hotend cable it seems to work again for a while.",
+  "primary": "hotend_heater",
+  "ok": [
+   "hotend_heater",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "hotend_heater",
+   "power_supply"
+  ]
+ },
+ "H21": {
+  "split": "held",
+  "text": "It was printing fine, but all of a sudden the hotend temperature reading randomly spikes to 600 C and then I get an error. The temperature does not really reach that. I made sure there is no broken wire, and the same hotend works without spikes on my other printer.",
+  "primary": "umbilical_wiring",
+  "ok": [
+   "hotend_thermistor",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "hotend_fan",
+   "umbilical_wiring",
+   "hotend_thermistor"
+  ]
+ },
+ "H22": {
+  "split": "held",
+  "text": "The lead screw for the Z axis is not moving during homing. X and Y work fine. The Z motor only goes into hold at the end of the homing and does not buzz in the stepper test. The endstops read correctly.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "controller_board",
+   "firmware_config_macros"
+  ],
+  "llm_top3": [
+   "z_motor_leadscrew",
+   "dc_power_wiring",
+   "firmware_config_macros"
+  ]
+ },
+ "H23": {
+  "split": "held",
+  "text": "My first layer is irregular in a band that runs across X near the front of the bed. In that band every other line is squished well and every other line bulges up, depending on the direction the head moves. The middle of the bed prints fine. The bed is clean and level and the extruder is calibrated.",
+  "primary": "x_linear_rail",
+  "ok": [
+   "x_linear_rail"
+  ],
+  "llm_top3": [
+   "slicer_settings",
+   "z_motor_leadscrew",
+   "z_rails"
+  ]
+ },
+ "H24": {
+  "split": "held",
+  "text": "New build. The Z stepper moves down, contacts the Z endstop, moves away from it, then makes a terrible ratcheting sound and will not move anymore. I can command it 1 mm at a time for 5 or 10 mm, then it just grinds.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros",
+   "z_motor_leadscrew",
+   "z_rails"
+  ],
+  "llm_top3": [
+   "z_motor_leadscrew",
+   "z_rails",
+   "z_endstop"
+  ]
+ },
+ "H25": {
+  "split": "held",
+  "text": "Prints are perfect, but after 1-2 hours of printing the nozzle gets clogged. When I heat the hotend I can push the filament through by hand and it is unclogged again. The hotend fan is running and the filament tube has no kinks.",
+  "primary": "heatbreak_ptfe",
+  "ok": [
+   "heatbreak_ptfe",
+   "hotend_fan"
+  ],
+  "llm_top3": [
+   "hotend_fan",
+   "heatbreak_ptfe",
+   "filament_material"
+  ]
+ },
+ "H26": {
+  "split": "held",
+  "text": "The extruder skips and makes clicking noises, but only when the print head is in the front half of the bed. In the back half it extrudes fine, also when not printing. I already swapped the extruder gears and the motor, replaced the nozzle and the filament tube, tried other filaments and checked the crimps.",
+  "primary": "umbilical_wiring",
+  "ok": [
+   "extruder_motor",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "filament_material",
+   "toolhead"
+  ]
+ },
+ "H27": {
+  "split": "held",
+  "text": "The printer did not start up anymore. The Raspberry Pi stopped booting, just like that, right after I fitted a fan to it. The SD card itself reads fine in my computer.",
+  "primary": "host_computer",
+  "ok": [
+   "host_computer"
+  ],
+  "llm_top3": [
+   "power_supply",
+   "host_computer",
+   "mains_power_input"
+  ]
+ },
+ "H28": {
+  "split": "held",
+  "text": "The top layer of my ABS prints is a little rough, I need to sand the parts to get a good fit. Changing the top layer flow did not help.",
+  "primary": "nozzle",
+  "ok": [
+   "nozzle",
+   "slicer_settings"
+  ],
+  "llm_top3": [
+   "filament_material",
+   "slicer_settings",
+   "nozzle"
+  ]
+ },
+ "H29": {
+  "split": "held",
+  "text": "The web interface reports a hotend temperature about 15 degrees above room temperature on a cold machine that was just powered up. The hotend reaches its target and is stable, but after heating is off it cools down to 15 degrees above ambient again.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros",
+   "hotend_thermistor"
+  ],
+  "llm_top3": [
+   "hotend_thermistor",
+   "umbilical_wiring",
+   "firmware_config_macros"
+  ]
+ },
+ "H30": {
+  "split": "held",
+  "text": "In certain moves I hear a really loud noise that sounds like step skipping. Watching the belts, the belt at the B drive moves up until it scratches the printed housing. It happens when the head is near the front right corner and on quick moves from there.",
+  "primary": "xy_pulleys_idlers",
+  "ok": [
+   "xy_belts",
+   "xy_pulleys_idlers"
+  ],
+  "llm_top3": [
+   "xy_pulleys_idlers",
+   "xy_belts"
+  ]
+ },
+ "H31": {
+  "split": "held",
+  "text": "New build. When I try to extrude filament Klipper shuts down and reports that the extruder motor driver is shorted. Everything else works fine.",
+  "primary": "extruder_motor",
+  "ok": [
+   "extruder_motor",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "extruder_motor",
+   "firmware_config_macros"
+  ]
+ },
+ "H32": {
+  "split": "held",
+  "text": "My bed heats in stair steps instead of smoothly. It reaches 60 C but does not get to 105 C, and then Klipper stops with 'not heating at expected rate'. I double checked the bed thermistor connections. It worked before I took the printer apart to replace panels.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "bed_heater",
+   "firmware_config_macros"
+  ],
+  "llm_top3": [
+   "bed_heater",
+   "bed_thermistor",
+   "bed_plate_carrier"
+  ]
+ },
+ "H33": {
+  "split": "held",
+  "text": "There is a low spot on the bed that seems to wander around, and the bed meshes look terrible and change from one print to the next.",
+  "primary": "bed_plate_carrier",
+  "ok": [
+   "bed_plate_carrier"
+  ],
+  "llm_top3": [
+   "bed_plate_carrier",
+   "z_endstop",
+   "z_motor_leadscrew"
+  ]
+ },
+ "H34": {
+  "split": "held",
+  "text": "Only about 1 in 3 prints completes. 30 minutes or more into a print I get TMC GSTAT errors: the extruder driver reports a reset and the X or Y driver reports undervoltage. I already replaced the controller board and the power supply, lowered the motor currents and removed the LEDs.",
+  "primary": "dc_power_wiring",
+  "ok": [
+   "dc_power_wiring",
+   "power_supply"
+  ],
+  "llm_top3": [
+   "dc_power_wiring",
+   "umbilical_wiring",
+   "xy_motors_drivers"
+  ]
+ },
+ "H35": {
+  "split": "held",
+  "text": "I keep getting plastic oozing through the threads and down the outside of the nozzle. The manufacturer sent me a new heater block but that did not fix it.",
+  "primary": "nozzle",
+  "ok": [
+   "heatbreak_ptfe",
+   "nozzle"
+  ],
+  "llm_top3": [
+   "nozzle",
+   "heatbreak_ptfe",
+   "slicer_settings"
+  ]
+ },
+ "H36": {
+  "split": "held",
+  "text": "Since I switched from ABS to PLA the extrusion is inconsistent and I hear clicking. I replaced the hotend and nozzle without improvement. When I open the extruder the gear teeth are filled with ground filament.",
+  "primary": "extruder_gears_guidler",
+  "ok": [
+   "extruder_gears_guidler"
+  ],
+  "llm_top3": [
+   "heatbreak_ptfe",
+   "slicer_settings",
+   "extruder_gears_guidler"
+  ]
+ },
+ "H37": {
+  "split": "held",
+  "text": "On tall prints, at around 8 inches height, the layers start to look like they are splitting. When I extrude by hand the line starts thick and smooth and then gets thin and rough, and the filament tube jerks.",
+  "primary": "filament_material",
+  "ok": [
+   "filament_material"
+  ],
+  "llm_top3": [
+   "hotend_fan",
+   "heatbreak_ptfe",
+   "slicer_settings"
+  ]
+ },
+ "H38": {
+  "split": "held",
+  "text": "The printer randomly freezes during prints, after 20, 35, 60 or 80 minutes. The web page and the screen stop responding, only a power cycle helps. There are no errors in any log. I changed USB cables, ports and the Pi power supply.",
+  "primary": "host_computer",
+  "ok": [
+   "firmware_config_macros",
+   "host_computer"
+  ],
+  "llm_top3": [
+   "power_supply",
+   "host_computer",
+   "dc_power_wiring"
+  ]
+ },
+ "H39": {
+  "split": "held",
+  "text": "After long prints I found blobs of old filament color getting deposited on new prints. Under the silicone sock there is a large blob of plastic around the heater block and the thermistor.",
+  "primary": "nozzle",
+  "ok": [
+   "heatbreak_ptfe",
+   "nozzle"
+  ],
+  "llm_top3": [
+   "heatbreak_ptfe",
+   "hotend_fan",
+   "hotend_heater"
+  ]
+ },
+ "H40": {
+  "split": "held",
+  "text": "My V0.2 was running fine, but after I moved it and plugged it back in there is 0 V on the +V terminal of the Meanwell 24 V supply and its green LED stays off. I didn't see any smoke, but there's a smell like cooked epoxy. I swapped in a brand-new PSU and it does exactly the same thing.",
+  "primary": "mains_power_input",
+  "ok": [
+   "mains_power_input",
+   "power_supply"
+  ],
+  "llm_top3": [
+   "mains_power_input",
+   "power_supply",
+   "dc_power_wiring"
+  ]
+ },
+ "H41": {
+  "split": "held",
+  "text": "Some prints come out crooked, leaning toward +X and -Y more and more as they get taller, while other prints of the same part are perfectly straight. A/B belt tension is matched, I swapped the A and B TMC drivers, raised and lowered motor current, re-checked the motion system and tried a fresh slicer profile, and none of it helped.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "controller_board",
+   "firmware_config_macros"
+  ],
+  "llm_top3": [
+   "xy_belts",
+   "z_rails",
+   "xy_pulleys_idlers"
+  ]
+ },
+ "H42": {
+  "split": "held",
+  "text": "The printer stops dead at random points in a print (sometimes after 20 minutes, sometimes after 2 hours) and only a power cycle brings it back. The logs show \"mcu 'mcu': Timeout on connect\" and \"Lost communication with MCU 'mcu'\", and the Pi's system log shows both USB boards disconnecting at the same moment. Better ventilation, matching firmware versions, a separate 5 V supply for the Pi, a new USB cable, UART instead of USB, a Pi 5, and turning off the camera and display have not stopped it.",
+  "primary": "power_supply",
+  "ok": [
+   "dc_power_wiring",
+   "power_supply"
+  ],
+  "llm_top3": [
+   "power_supply",
+   "dc_power_wiring",
+   "mains_power_input"
+  ]
+ },
+ "H43": {
+  "split": "held",
+  "text": "The slicer preview shows 2 walls and 15% cubic infill printed normally, but on the printer the part prints bottom first and then walls, only one wall comes out, and there is a gap between walls and infill. Near the top of the model (a Cali dragon) the walls are missing completely and only infill prints.",
+  "primary": "slicer_settings",
+  "ok": [
+   "slicer_settings"
+  ],
+  "llm_top3": [
+   "slicer_settings",
+   "hotend_fan",
+   "extruder_motor"
+  ]
+ },
+ "H44": {
+  "split": "held",
+  "text": "When printing PLA, after about 20-30 minutes the extruder starts to stick or under-extrude. Pushing the filament by hand gets it going for a few minutes, then it happens again, and the filament shows a worn spot from the drive gears. I replaced both PTFE tubes and the extruder gears, set retraction to zero and tried different hotend temperatures without success. The printer is fully enclosed, and with the top cover off it seems to happen less.",
+  "primary": "filament_material",
+  "ok": [
+   "filament_material",
+   "heatbreak_ptfe",
+   "hotend_fan"
+  ],
+  "llm_top3": [
+   "hotend_fan",
+   "heatbreak_ptfe",
+   "slicer_settings"
+  ]
+ },
+ "H45": {
+  "split": "held",
+  "text": "I just swapped my SKR Mini E3 V2 for a V3.0 and now the extruder motor never turns, although homing and the rest of a print run normally. The motor is definitely in the right connector, the hotend heats and passed PID tuning, min extrude temp is set to 0, and I can push filament through the nozzle by hand. I built the new printer.cfg using my old one as a reference.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "extruder_motor",
+   "firmware_config_macros"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "umbilical_wiring",
+   "extruder_motor"
+  ]
+ },
+ "H46": {
+  "split": "held",
+  "text": "Freshly wired LDO V0.2: no 5 V comes out of the Picobilical frame PCB for the Pi. The SKR Pico gets 24 V and I measure 24 V at the cable going to the Picobilical; it's wired exactly as the LDO docs show, with no sparks or smoke. I got the board flashed once, but afterwards couldn't get anything out of it again.",
+  "primary": "dc_power_wiring",
+  "ok": [
+   "dc_power_wiring",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "power_supply",
+   "controller_board",
+   "umbilical_wiring"
+  ]
+ },
+ "H47": {
+  "split": "held",
+  "text": "Bringing up my V0.1, the only movement it makes is diagonal. STEPPER_BUZZ on stepper_x and on stepper_y both work properly.",
+  "primary": "xy_pulleys_idlers",
+  "ok": [
+   "xy_belts",
+   "xy_pulleys_idlers"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "xy_belts"
+  ]
+ },
+ "H48": {
+  "split": "held",
+  "text": "Since building my V0.1 I've only had about 116-117 mm of Y travel before the carriage hits the front idler blocks, so I limit Y to 115 mm. I assumed the endstop setup was to blame and switched to sensorless homing, but I still can't get the full travel.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros",
+   "xy_motors_drivers"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "xy_belts",
+   "xy_pulleys_idlers"
+  ]
+ },
+ "H49": {
+  "split": "held",
+  "text": "First build, now setting it up. STEPPER_BUZZ for stepper_x and stepper_y turns each motor clockwise and back correctly, but when I home the printer the toolhead moves off diagonally toward the front-left. I've checked against the V0 motor configuration diagram.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros"
+  ],
+  "llm_top3": [
+   "xy_belts",
+   "firmware_config_macros",
+   "xy_pulleys_idlers"
+  ]
+ },
+ "H50": {
+  "split": "held",
+  "text": "I get occasional layer shifts on my V0.1 printing ABS: several good prints, then repeated shifts on later prints, more often with several parts on the bed. Speeds are at most 240 mm/s with 3000 mm/s\u00b2 acceleration, stepper run current is 0.75 A from the motor rating, rails run smoothly, and everything in the Ellis checks looks fine.",
+  "primary": "xy_motors_drivers",
+  "ok": [
+   "xy_motors_drivers"
+  ],
+  "llm_top3": [
+   "xy_motors_drivers",
+   "slicer_settings",
+   "xy_belts"
+  ]
+ },
+ "H51": {
+  "split": "held",
+  "text": "Printing ABS at 245/110 \u00b0C, some prints keep failing late in the job with full heat creep all the way up the heatsink, and it's more likely after a couple of prints that day. The hotend fan is new and never seems to slow. Switching from a Dragon HF to an SF and then a Dragonfly with a 3010 fan, and printing faster, only helped a little. It started after I changed to the LGX toolhead.",
+  "primary": "heatbreak_ptfe",
+  "ok": [
+   "heatbreak_ptfe",
+   "hotend_fan"
+  ],
+  "llm_top3": [
+   "hotend_fan",
+   "part_cooling_fan",
+   "heatbreak_ptfe"
+  ]
+ },
+ "H52": {
+  "split": "held",
+  "text": "On my first V0.1 build the toolhead is very hard to move by hand, even with the belts so loose they almost fall off. The rails feel smooth as long as the belt isn't running past the stepper motors, and the frame is square. Another V0.1 I have access to has much tighter belts and still moves easily.",
+  "primary": "xy_belts",
+  "ok": [
+   "xy_belts",
+   "xy_pulleys_idlers"
+  ],
+  "llm_top3": [
+   "xy_belts",
+   "xy_pulleys_idlers",
+   "x_linear_rail"
+  ]
+ },
+ "H53": {
+  "split": "held",
+  "text": "With rotation_distance at the usual value, a commanded 100 mm move on X or Y only travels about 80 mm. I tuned the rotation distance down to about 32 for each axis, but Y still falls a few mm short of full travel and both axes seem to lose steps.",
+  "primary": "xy_pulleys_idlers",
+  "ok": [
+   "firmware_config_macros",
+   "xy_pulleys_idlers"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "xy_motors_drivers",
+   "xy_belts"
+  ]
+ },
+ "H54": {
+  "split": "held",
+  "text": "Since I rebuilt the extruder with new helical gears, walls facing the front print cleanly, but the back-facing walls show a diagonal wavy pattern tied to the Y direction. It also shows up on a vase-mode cylinder. I have already calibrated e-steps, pressure advance, flow and input shaper.",
+  "primary": "extruder_gears_guidler",
+  "ok": [
+   "extruder_gears_guidler"
+  ],
+  "llm_top3": [
+   "y_linear_rails",
+   "xy_pulleys_idlers",
+   "xy_belts"
+  ]
+ },
+ "H55": {
+  "split": "held",
+  "text": "New build: QUERY_ENDSTOPS always reports X as triggered, whether the switch is pressed or not, so the printer cannot home. The X switch is wired through the toolhead board. Stepper directions are already corrected, and everything else on that board (heater, temperature, LEDs) works.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "firmware_config_macros",
+   "controller_board"
+  ]
+ },
+ "H56": {
+  "split": "held",
+  "text": "While homing, Y now moves fine, but on X the motors just grind and the toolhead does not travel toward the endstop. When I disconnect one motor at a time, each motor seems to turn correctly on its own.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros",
+   "xy_motors_drivers"
+  ],
+  "llm_top3": [
+   "xy_belts",
+   "x_linear_rail",
+   "firmware_config_macros"
+  ]
+ },
+ "H57": {
+  "split": "held",
+  "text": "The part cooling fan sometimes jumps to 100% during a print even though I set 0% cooling in the slicer. I searched the G-code and found no fan commands. It seems to happen mostly on long prints of 8 hours or more.",
+  "primary": "slicer_settings",
+  "ok": [
+   "part_cooling_fan",
+   "slicer_settings"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "part_cooling_fan",
+   "host_computer"
+  ]
+ },
+ "H58": {
+  "split": "held",
+  "text": "Most of the time the Pi hangs at startup on the login prompt before Klipper starts: Mainsail is unreachable and a USB keyboard does nothing. I tried isolating the USB 5 V line, a separate power supply for the Pi and a fresh install. It only boots reliably if the Pi gets power before the controller board.",
+  "primary": "host_computer",
+  "ok": [
+   "host_computer"
+  ],
+  "llm_top3": [
+   "host_computer",
+   "controller_board",
+   "dc_power_wiring"
+  ]
+ },
+ "H59": {
+  "split": "held",
+  "text": "Small prints in the middle of the bed are fine, but on large or full-plate prints a high-pitched sound starts at random moments and the axes skip. I have thread-locked the pulley grub screws, re-tensioned the belts, raised motor current and confirmed stealthChop is off. The motors are only lukewarm.",
+  "primary": "slicer_settings",
+  "ok": [
+   "slicer_settings",
+   "xy_motors_drivers"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "xy_belts",
+   "x_linear_rail"
+  ]
+ },
+ "H60": {
+  "split": "held",
+  "text": "The hotend keeps clogging, mostly around the heat block and heatsink, and it seems to happen when filament is retracted. I already replaced the hotend fan and added an unload macro, but I still have to strip the toolhead every time.",
+  "primary": "heatbreak_ptfe",
+  "ok": [
+   "heatbreak_ptfe"
+  ],
+  "llm_top3": [
+   "hotend_fan",
+   "heatbreak_ptfe",
+   "slicer_settings"
+  ]
+ },
+ "H61": {
+  "split": "held",
+  "text": "Prints keep stopping with \"Heater extruder not heating at expected rate\", always at the same point in a given file, so anything longer than an hour or two fails. I already ran PID calibration, resliced in two different slicers, changed layer height and speed and turned off pressure advance, with no change. The part fan does not seem to pull the temperature down, and the block has a silicone sock.",
+  "primary": "hotend_heater",
+  "ok": [
+   "hotend_heater"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "hotend_heater",
+   "hotend_fan"
+  ]
+ },
+ "H62": {
+  "split": "held",
+  "text": "After hundreds of hours of good printing, the printer now stops mid-print with \"extruder not heating at expected rate\". I replaced the thermistor and heater cartridge, re-ran PID, and then rewired everything, but the error came back on the next print. The log also seems to show the bed losing heat.",
+  "primary": "firmware_config_macros",
+  "ok": [
+   "firmware_config_macros",
+   "part_cooling_fan"
+  ],
+  "llm_top3": [
+   "power_supply",
+   "dc_power_wiring",
+   "controller_board"
+  ]
+ },
+ "H63": {
+  "split": "held",
+  "text": "Since I fitted a new hotend, overnight prints shut down with \"Heater Extruder Not Heating At Expected Rate\". The temperature graph shows several sharp short dips downward. I ran PID tuning with the cooling fans both on and off and still get the error.",
+  "primary": "umbilical_wiring",
+  "ok": [
+   "hotend_thermistor",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "hotend_thermistor",
+   "hotend_heater"
+  ]
+ },
+ "H64": {
+  "split": "held",
+  "text": "A few minutes into every print, Klipper stops with \"Heater extruder not heating at expected rate\". I already put in a new thermistor and a new heating element and still get the same error, even though the temperature curve looks stable to me.",
+  "primary": "host_computer",
+  "ok": [
+   "host_computer"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "part_cooling_fan",
+   "firmware_config_macros"
+  ]
+ },
+ "H65": {
+  "split": "held",
+  "text": "After I stripped and reassembled the hotend to clear a clog, the extruder motor only clicks back and forth and does not feed filament. When I move it to another driver socket, the fault stays with this motor. A different driver, a brand-new motor and a clean reinstall of Klipper and the config made no difference. The motor turns freely out of the extruder.",
+  "primary": "umbilical_wiring",
+  "ok": [
+   "extruder_motor",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "heatbreak_ptfe",
+   "nozzle",
+   "extruder_gears_guidler"
+  ]
+ },
+ "H66": {
+  "split": "held",
+  "text": "When homing starts, the X endstop goes to triggered right away and stays that way until I power-cycle; a firmware restart does not clear it. Homing ends with \"endstop still triggered after retract\", even with no switch plugged in. Inverting the pin, a short USB cable, a fresh config and reflashing the MCU did not help, and other endstop ports behave the same once that axis homes.",
+  "primary": "controller_board",
+  "ok": [
+   "controller_board",
+   "firmware_config_macros"
+  ],
+  "llm_top3": [
+   "firmware_config_macros",
+   "controller_board",
+   "dc_power_wiring"
+  ]
+ },
+ "H67": {
+  "split": "held",
+  "text": "After rebuilding the printer (new 24 V supply, new controller board, new hotend and bed) I got one short successful print. Since then, every print ends after 3 to 5 layers with Klipper saying it lost the connection to the MCU.",
+  "primary": "power_supply",
+  "ok": [
+   "host_computer",
+   "power_supply"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "host_computer",
+   "dc_power_wiring"
+  ]
+ },
+ "H68": {
+  "split": "held",
+  "text": "I only have control of the part cooling fans about one time in ten. M106 S255 is accepted but nothing spins, and sometimes a firmware restart or replugging USB brings them back. It happens with different slicers and directly from the dashboard. Bending and wiggling the fan wires while printing does not make them start.",
+  "primary": "part_cooling_fan",
+  "ok": [
+   "part_cooling_fan",
+   "umbilical_wiring"
+  ],
+  "llm_top3": [
+   "controller_board",
+   "part_cooling_fan",
+   "umbilical_wiring"
+  ]
+ },
+ "H69": {
+  "split": "held",
+  "text": "On a new build, the toolhead blower fan only buzzes and does not spin when commanded on, while the hotend fan works. I swapped the toolhead daughter board, re-crimped and checked that voltage reaches the connector, confirmed the board's fan jumper is set to 24 V, and tried several new blowers; one burned out and the others still just buzz.",
+  "primary": "part_cooling_fan",
+  "ok": [
+   "part_cooling_fan",
+   "toolhead"
+  ],
+  "llm_top3": [
+   "umbilical_wiring",
+   "part_cooling_fan",
+   "controller_board"
+  ]
+ },
+ "H70": {
+  "split": "held",
+  "text": "Now and then the printer stops mid-print with \"MCU shutdown: Timer too close\", and it also happened while running input shaper calibration. The web interface sometimes freezes or drops the connection, and longer prints fail more often. The webcam was unplugged during the tests, the 5 V buck output reads a steady 5.05 V, and I shielded the serial link to the board.",
+  "primary": "host_computer",
+  "ok": [
+   "host_computer"
+  ],
+  "llm_top3": [
+   "host_computer",
+   "controller_board",
+   "dc_power_wiring"
+  ]
+ },
+ "H71": {
+  "split": "held",
+  "text": "I have severe, uneven under-extrusion with both PLA and PETG. The extruder calibration gives roughly 100 mm, and I fitted new nozzles, a whole new hotend assembly, checked the bowden tube for blockages and confirmed 1.75 mm filament in the slicer. Printing hotter and slower made it worse, and the problem also shows up when I go back to the old firmware.",
+  "primary": "extruder_gears_guidler",
+  "ok": [
+   "extruder_gears_guidler"
+  ],
+  "llm_top3": []
+ }
+}

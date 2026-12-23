@@ -1,0 +1,18 @@
+{
+ "PR001": {
+  "split": "dev",
+  "text": "Owner's FIRST post only, copied as written (no later replies, no solution).",
+  "primary": "part_id_of_the_confirmed_fault",
+  "ok": ["part_id_of_the_confirmed_fault", "other_accepted_part_id_if_the_thread_accepts_it"],
+  "source": "URL or thread id",
+  "llm_top3": []
+ },
+ "PR002": {
+  "split": "held",
+  "text": "...",
+  "primary": "...",
+  "ok": ["..."],
+  "source": "...",
+  "llm_top3": []
+ }
+}
